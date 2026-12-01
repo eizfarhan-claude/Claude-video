@@ -43,11 +43,18 @@ def boundary(i):
 end_word = cfg['end_word']
 cuts = []
 for c in cfg['cuts']:
-    i, j, expect = c
+    i, j, expect = c[:3]
+    anchors = c[3] if len(c) > 3 else 'words'
     got = ' '.join(x['text'] for x in words[i:j + 1])
     if got != expect:
         sys.exit(f'cut {i}-{j}: expected "{expect}" got "{got}"')
-    cuts.append((boundary(i), boundary(j + 1)))
+    if anchors is None:  # Whisper phantom/duplicate: drop from subtitles only, audio untouched
+        continue
+    if anchors == 'words':
+        cuts.append((boundary(i), boundary(j + 1)))
+    else:  # DTW onsets of the first removed word and of the first kept word after the cut
+        A, B = anchors
+        cuts.append((0.0 if A <= 0 else quietest(A - 0.25, A + 0.02), quietest(B - 0.25, B + 0.02)))
 start = boundary(cfg['start_word'])
 end = boundary(end_word + 1)
 end = min(end, words[end_word]['end'] + 0.35)
@@ -158,7 +165,8 @@ def remap_clamp(t):
 
 fix = [(re.compile(p, re.I), r) for p, r in cfg['fixes']]
 cut_words = set()
-for i, j, _ in cfg['cuts']:
+for c in cfg['cuts']:
+    i, j = c[:2]
     cut_words.update(range(i, j + 1))
 kept = []
 for i in range(cfg['start_word'], end_word + 1):
