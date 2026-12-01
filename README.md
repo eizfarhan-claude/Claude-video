@@ -27,3 +27,11 @@ npm run render                            # FINAL (full res) -> out/final.mp4
 - `scripts/recaption.py <id> t0 t1` re-transcribes one window of the edited voice into captions.json
 - config edges written as `"96.70!"` are exact (not snapped to silence)
 - `scripts/prep-vivid.sh <id> raw.mov` – high-saturation, sharper grade (used for v7 final)
+
+## v11–v15 (Disember 2026 batch, raw IMG_9305/9307/9309/9313/9315)
+- v11 `TahniahDisember` — bulan terakhir 2026, tahniah yang konsisten (122s raw → 79.5s)
+- v12 `ChecklistDisember` — semak checklist simpanan, 2027 tukar kaedah (152s → 85.6s)
+- v13 `AkaunGap` — apa itu akaun emas GAP (108s → 95.2s)
+- v14 `ZakatEmas` — hujung tahun: semak zakat emas, nisab 85g + haul (131s → 63.6s)
+- v15 `DividenAsb` — dividen ASB: kekal atau tukar ke emas (116s → 78.4s)
+- card/SFX anchors use the edited-voice captions (`makeTimeline({...edl, words: captions})`) for tighter sync
