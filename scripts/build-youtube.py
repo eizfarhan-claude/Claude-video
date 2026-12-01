@@ -53,8 +53,9 @@ for c in cfg['cuts']:
     if anchors == 'words':
         cuts.append((boundary(i), boundary(j + 1)))
     else:  # DTW onsets of the first removed word and of the first kept word after the cut
-        A, B = anchors
-        cuts.append((0.0 if A <= 0 else quietest(A - 0.25, A + 0.02), quietest(B - 0.25, B + 0.02)))
+        A, B = anchors  # a value written as "123.45!" is used as-is (not snapped to silence)
+        snap = lambda t: float(t[:-1]) if isinstance(t, str) else quietest(t - 0.25, t + 0.02)
+        cuts.append((0.0 if A == 0 else snap(A), snap(B)))
 start = boundary(cfg['start_word'])
 end = boundary(end_word + 1)
 end = min(end, words[end_word]['end'] + 0.35)
