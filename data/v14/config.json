@@ -1,0 +1,69 @@
+{
+ "id": "v14",
+ "title": "Hujung Tahun: Semak Zakat Emas",
+ "ranges": [
+  [
+   "hook",
+   6.9,
+   8.95
+  ],
+  [
+   "hook",
+   "15.36!",
+   18.2
+  ],
+  [
+   "syarat1",
+   20.3,
+   38.45
+  ],
+  [
+   "syarat2",
+   66.1,
+   74.1
+  ],
+  [
+   "tahniah",
+   86.9,
+   95.4
+  ],
+  [
+   "rujuk",
+   95.4,
+   "99.22!"
+  ],
+  [
+   "berkat",
+   "102.15!",
+   114.7
+  ],
+  [
+   "kaya",
+   117.75,
+   119.75
+  ],
+  [
+   "kaya",
+   124.9,
+   129.05
+  ],
+  [
+   "outro",
+   129.05,
+   130.6
+  ]
+ ],
+ "cuts": [],
+ "fix": {
+  "cadar": "kadar",
+  "menampung": "menabung",
+  "tampar": "tambah",
+  "hau": "haul",
+  "pembayar": "pembayaran",
+  "simpak": "simpan",
+  "account": "akaun",
+  "gap,": "GAP,"
+ },
+ "drop": [],
+ "pad_out": 0.24
+}

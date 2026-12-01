@@ -1,0 +1,68 @@
+{
+ "id": "v15",
+ "title": "Dividen ASB ke Emas?",
+ "ranges": [
+  [
+   "hook",
+   1.55,
+   "15.86!"
+  ],
+  [
+   "jawab",
+   "15.98!",
+   22.45
+  ],
+  [
+   "satu",
+   22.5,
+   26.7
+  ],
+  [
+   "satu",
+   28.5,
+   33.1
+  ],
+  [
+   "satu",
+   "34.56!",
+   38.0
+  ],
+  [
+   "dua",
+   "47.6!",
+   "57.9!"
+  ],
+  [
+   "beza",
+   "66.16!",
+   "84.55!"
+  ],
+  [
+   "pesan",
+   "87.38!",
+   93.7
+  ],
+  [
+   "pilih",
+   "106.75!",
+   114.5
+  ],
+  [
+   "outro",
+   114.5,
+   115.9
+  ]
+ ],
+ "cuts": [],
+ "fix": {
+  "gata": "gatal",
+  "-gata": "-gatal",
+  "reform": "duit",
+  "ASP": "ASB",
+  "ESP": "ASB",
+  "penyimpanan": "penyimpan",
+  "dividend": "dividen"
+ },
+ "drop": [],
+ "pad_out": 0.24
+}
