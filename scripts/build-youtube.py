@@ -173,15 +173,24 @@ for c in cfg['cuts']:
     i, j = c[:2]
     cut_words.update(range(i, j + 1))
 kept = []
-cut_spans = sorted(cuts)
-in_cut = lambda t: any(a <= t <= b for a, b in cut_spans)
+# true-case: a capitalised word mid-sentence is lower-cased when the transcript mostly writes it lower-case
+low, cap = {}, {}
+for x in words:
+    t = x['text'].strip('.,?!')
+    if t[:1].isupper(): cap[t.lower()] = cap.get(t.lower(), 0) + 1
+    elif t[:1].islower(): low[t.lower()] = low.get(t.lower(), 0) + 1
+prev_end = True
 for i in range(cfg['start_word'], end_word + 1):
-    if i in cut_words or in_cut((words[i]['start'] + words[i]['end']) / 2):
+    if i in cut_words:
         continue
     wd = dict(words[i])
     wd['text'] = cfg.get('word_fix', {}).get(str(i), wd['text'])
     if not wd['text']:
         continue
+    k = wd['text'].strip('.,?!').lower()
+    if not prev_end and wd['text'][:1].isupper() and low.get(k, 0) >= cap.get(k, 0) and str(i) not in cfg.get('word_fix', {}):
+        wd['text'] = wd['text'][:1].lower() + wd['text'][1:]
+    prev_end = wd['text'][-1] in '.?!'
     s, e = remap_clamp(wd['start']), remap_clamp(wd['end'])
     if kept:
         s = max(s, kept[-1]['s'] + 0.02)
