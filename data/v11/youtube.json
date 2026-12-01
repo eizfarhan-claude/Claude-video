@@ -1,5 +1,5 @@
 {
- "words": "data/v11/words_dtw.json",
+ "words": "data/v11/words_aligned.json",
  "fps": 25,
  "start_word": 0,
  "end_word": 3031,
@@ -1972,5 +1972,5 @@
   "1312": "fully",
   "834": "Then"
  },
- "boundary": "onset"
+ "boundary": "aligned"
 }

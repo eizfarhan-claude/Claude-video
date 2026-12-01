@@ -66,7 +66,8 @@ for c in cfg['cuts']:
         cuts.append((0.0 if A == 0 else snap(A), snap(B)))
 start = boundary(cfg['start_word'])
 end = boundary(end_word + 1)
-end = min(end, words[end_word]['end'] + 0.35)
+end = min(end, words[end_word].get('a_end', words[end_word]['end']) + 0.35)
+end = max(end, words[end_word].get('a_end', 0) + 0.25)
 
 keep = []
 t = start
