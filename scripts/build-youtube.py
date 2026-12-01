@@ -34,6 +34,9 @@ def boundary(i):
         return 0.0
     if i >= len(words):
         return words[-1]['end'] + 0.3
+    if cfg.get('boundary') == 'onset':  # DTW word list: starts are onsets, cut just before the onset
+        o = words[i]['start']
+        return quietest(o - 0.22, o + 0.03)
     pe, ns = words[i - 1]['end'], words[i]['start']
     lo, hi = min(pe, ns), max(pe, ns)
     return quietest(lo - 0.12, hi + 0.12)
