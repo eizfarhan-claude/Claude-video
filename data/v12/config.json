@@ -1,0 +1,77 @@
+{
+ "id": "v12",
+ "title": "Semak Checklist Simpanan Disember",
+ "ranges": [
+  [
+   "hook",
+   11.6,
+   32.1
+  ],
+  [
+   "jawapan",
+   32.1,
+   39.5
+  ],
+  [
+   "bocor",
+   40.2,
+   54.9
+  ],
+  [
+   "target",
+   "59.45!",
+   62.95
+  ],
+  [
+   "cadangan",
+   63.2,
+   66.55
+  ],
+  [
+   "kalis",
+   68.35,
+   71.75
+  ],
+  [
+   "kalis",
+   75.1,
+   80.85
+  ],
+  [
+   "kaedah",
+   80.85,
+   "85.0!"
+  ],
+  [
+   "tahun",
+   87.0,
+   89.4
+  ],
+  [
+   "tahun",
+   94.5,
+   97.5
+  ],
+  [
+   "tahun",
+   101.95,
+   105.3
+  ],
+  [
+   "cta",
+   "136.7!",
+   150.7
+  ]
+ ],
+ "cuts": [],
+ "fix": {
+  "cek": "check",
+  "bocu": "bocor",
+  "carangan": "cadangan",
+  "Menabur": "Menabung",
+  "Desember": "Disember",
+  "pakai": "habis"
+ },
+ "drop": [],
+ "pad_out": 0.24
+}

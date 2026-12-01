@@ -1,0 +1,70 @@
+{
+ "id": "v11",
+ "title": "Tahniah — Bulan Terakhir 2026",
+ "ranges": [
+  [
+   "hook",
+   0.3,
+   15.2
+  ],
+  [
+   "dinar",
+   15.4,
+   23.4
+  ],
+  [
+   "tahniah",
+   35.3,
+   "47.1!"
+  ],
+  [
+   "target",
+   "50.9!",
+   57.7
+  ],
+  [
+   "panjang",
+   57.85,
+   "60.3!"
+  ],
+  [
+   "panjang",
+   "68.34!",
+   78.0
+  ],
+  [
+   "duit",
+   82.45,
+   86.8
+  ],
+  [
+   "syukur",
+   86.8,
+   "90.0!"
+  ],
+  [
+   "hasil",
+   "95.72!",
+   "100.5!"
+  ],
+  [
+   "tukar",
+   105.0,
+   114.75
+  ],
+  [
+   "cta",
+   "118.8!",
+   122.1
+  ]
+ ],
+ "cuts": [],
+ "fix": {
+  "gerak": "gram",
+  "Sampai": "Siapa",
+  "Matamak": "Matlamat",
+  "matamak": "matlamat"
+ },
+ "drop": [],
+ "pad_out": 0.24
+}
