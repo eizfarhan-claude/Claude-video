@@ -318,14 +318,8 @@
 "section": "syarat1"
 },
 {
-"text": "RM80.",
+"text": "85",
 "start": 19.06,
-"end": 19.62,
-"section": "syarat1"
-},
-{
-"text": "5",
-"start": 19.98,
 "end": 20.22,
 "section": "syarat1"
 },
@@ -450,13 +444,13 @@
 "section": "syarat2"
 },
 {
-"text": "how",
+"text": "haul",
 "start": 27.52,
 "end": 27.68,
 "section": "syarat2"
 },
 {
-"text": "kebelum",
+"text": "ke belum",
 "start": 27.68,
 "end": 28.2,
 "section": "syarat2"
@@ -714,7 +708,7 @@
 "section": "berkat"
 },
 {
-"text": "pembayar",
+"text": "pembayaran",
 "start": 44.66,
 "end": 45.12,
 "section": "berkat"
@@ -852,7 +846,7 @@
 "section": "berkat"
 },
 {
-"text": "pembayar",
+"text": "pembayaran",
 "start": 52.88,
 "end": 53.36,
 "section": "berkat"
@@ -966,7 +960,7 @@
 "section": "kaya"
 },
 {
-"text": "pembayar",
+"text": "pembayaran",
 "start": 61.88,
 "end": 62.7,
 "section": "kaya"
