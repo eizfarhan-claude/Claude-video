@@ -173,8 +173,10 @@ for c in cfg['cuts']:
     i, j = c[:2]
     cut_words.update(range(i, j + 1))
 kept = []
+cut_spans = sorted(cuts)
+in_cut = lambda t: any(a <= t <= b for a, b in cut_spans)
 for i in range(cfg['start_word'], end_word + 1):
-    if i in cut_words:
+    if i in cut_words or in_cut((words[i]['start'] + words[i]['end']) / 2):
         continue
     wd = dict(words[i])
     wd['text'] = cfg.get('word_fix', {}).get(str(i), wd['text'])

@@ -1,0 +1,879 @@
+{
+ "words": "data/v11/transcript.json",
+ "fps": 25,
+ "start_word": 0,
+ "end_word": 3109,
+ "silence_db": -50,
+ "max_pause": 0.4,
+ "pause_head": 0.18,
+ "pause_tail": 0.2,
+ "cuts": [
+  [
+   0,
+   4,
+   "Okay. Recording. All right. So",
+   [
+    0,
+    5.08
+   ]
+  ],
+  [
+   23,
+   24,
+   "All right.",
+   [
+    13.62,
+    14.26
+   ]
+  ],
+  [
+   31,
+   32,
+   "All right.",
+   null
+  ],
+  [
+   45,
+   57,
+   "Sekarang masih student ke? Ya betul. All right. Student boleh share tentang nama,",
+   [
+    22.96,
+    30.04
+   ]
+  ],
+  [
+   82,
+   87,
+   "UATM? Pematang Pau. Pematang Pau, Penang.",
+   [
+    43.85,
+    46.69
+   ]
+  ],
+  [
+   98,
+   99,
+   "All right.",
+   [
+    52.45,
+    53.05
+   ]
+  ],
+  [
+   104,
+   105,
+   "All right.",
+   null
+  ],
+  [
+   125,
+   131,
+   "Okey. So sebelum kita start saya akan",
+   [
+    59.58,
+    62.36
+   ]
+  ],
+  [
+   142,
+   143,
+   "All right.",
+   [
+    65.15,
+    65.39
+   ]
+  ],
+  [
+   155,
+   156,
+   "Selaku untuk",
+   [
+    68.96,
+    70.76
+   ]
+  ],
+  [
+   199,
+   209,
+   "Nanti saya akan share satu persatu. Satu step seterusnya. All right.",
+   [
+    84.43,
+    87.85
+   ]
+  ],
+  [
+   215,
+   237,
+   "Sekejap. So Cik Farhana boleh nampak ke slide saya? Okey boleh nampak ke? Saya loading lagi. Loading je. Sekejap. Tak apa. Okey baik.",
+   [
+    89.9,
+    127.39
+   ]
+  ],
+  [
+   260,
+   261,
+   "All right.",
+   null
+  ],
+  [
+   287,
+   287,
+   "Okey.",
+   null
+  ],
+  [
+   345,
+   346,
+   "All right.",
+   [
+    166.96,
+    167.56
+   ]
+  ],
+  [
+   350,
+   351,
+   "dalam je",
+   [
+    169.24,
+    169.9
+   ]
+  ],
+  [
+   432,
+   434,
+   "100 ni maksudnya",
+   [
+    200.32,
+    201.08
+   ]
+  ],
+  [
+   451,
+   453,
+   "Okey. All right.",
+   [
+    206.49,
+    207.37
+   ]
+  ],
+  [
+   586,
+   595,
+   "Okey. Hanyalah kita hanya bantu untuk. 1,000 penyimpan emas. Okey.",
+   [
+    261.57,
+    267.41
+   ]
+  ],
+  [
+   601,
+   601,
+   "Okey.",
+   [
+    269.92,
+    270.6
+   ]
+  ],
+  [
+   623,
+   625,
+   "andai kata lah.",
+   [
+    279.62,
+    280.58
+   ]
+  ],
+  [
+   653,
+   660,
+   "Kita akan dapat total sales kita. 5,000. Sorry.",
+   [
+    292.94,
+    296.98
+   ]
+  ],
+  [
+   718,
+   731,
+   "Empat benda yang public goods sediakan. Yang ni saya nak share dengan Encik Farhana.",
+   [
+    319.42,
+    323.46
+   ]
+  ],
+  [
+   958,
+   960,
+   "Masih lagi student.",
+   [
+    411.43,
+    412.45
+   ]
+  ],
+  [
+   972,
+   978,
+   "Kalau dia habis belajar fresh grad pun.",
+   [
+    416.45,
+    418.15
+   ]
+  ],
+  [
+   1043,
+   1043,
+   "tak",
+   null
+  ],
+  [
+   1082,
+   1082,
+   "income",
+   null
+  ],
+  [
+   1108,
+   1117,
+   "Time freedom ni maksudnya bukan ada masa yang sia-sia tak.",
+   [
+    464.44,
+    468.28
+   ]
+  ],
+  [
+   1248,
+   1248,
+   "Haa.",
+   [
+    518.22,
+    518.6
+   ]
+  ],
+  [
+   1260,
+   1265,
+   "tahun lepas. Eh, tahun lepas apa?",
+   [
+    523.66,
+    525.44
+   ]
+  ],
+  [
+   1269,
+   1276,
+   "Okey. Bulan 8 lepas saya dapat ke Budapest.",
+   [
+    527.36,
+    530.6
+   ]
+  ],
+  [
+   1289,
+   1294,
+   "Dah kita hanya bawa pakaian sahaja.",
+   [
+    536.84,
+    539.42
+   ]
+  ],
+  [
+   1308,
+   1313,
+   "Budapest macam saya lah pergi ke",
+   [
+    543.22,
+    544.68
+   ]
+  ],
+  [
+   1330,
+   1335,
+   "Yang ni kita naik cruise. Okey.",
+   [
+    551.75,
+    553.25
+   ]
+  ],
+  [
+   1532,
+   1536,
+   "tu adalah income terakhir beliau",
+   [
+    631.48,
+    633.42
+   ]
+  ],
+  [
+   1541,
+   1544,
+   "setahun selepas dia buat",
+   [
+    635.22,
+    636.66
+   ]
+  ],
+  [
+   1547,
+   1550,
+   "income dia paling tinggi",
+   [
+    637.33,
+    638.43
+   ]
+  ],
+  [
+   1682,
+   1682,
+   "Income.",
+   [
+    689.5,
+    690.1
+   ]
+  ],
+  [
+   1757,
+   1757,
+   "kakak",
+   null
+  ],
+  [
+   1759,
+   1759,
+   "yang",
+   [
+    719.3,
+    719.88
+   ]
+  ],
+  [
+   1799,
+   1799,
+   "Yang",
+   null
+  ],
+  [
+   1813,
+   1816,
+   "Kita tak jual emas.",
+   [
+    742.62,
+    743.52
+   ]
+  ],
+  [
+   1850,
+   1851,
+   "Tak ada.",
+   [
+    752.68,
+    753.06
+   ]
+  ],
+  [
+   1893,
+   1893,
+   "okey",
+   [
+    769.48,
+    770.4
+   ]
+  ],
+  [
+   2042,
+   2043,
+   "nak buat",
+   [
+    831.54,
+    832.22
+   ]
+  ],
+  [
+   2049,
+   2069,
+   "Okey. Tinggal nak kongsikan kepada masyarakat sahaja dah lah kita fokus ilmu. Okey. Nak share kepada masyarakat kita sediakan everything. Alright.",
+   [
+    834.53,
+    842.67
+   ]
+  ],
+  [
+   2121,
+   2123,
+   "berkongsi nak nak",
+   [
+    860.65,
+    862.09
+   ]
+  ],
+  [
+   2190,
+   2193,
+   "Okey. Circle kita lah",
+   [
+    884.64,
+    885.86
+   ]
+  ],
+  [
+   2204,
+   2205,
+   "Last kali.",
+   [
+    889.65,
+    890.21
+   ]
+  ],
+  [
+   2319,
+   2319,
+   "tanpa",
+   [
+    933.67,
+    934.67
+   ]
+  ],
+  [
+   2332,
+   2335,
+   "kita kata yang sangat",
+   [
+    939.42,
+    941.32
+   ]
+  ],
+  [
+   2379,
+   2381,
+   "yang pertama adalah",
+   [
+    "955.38!",
+    956.81
+   ]
+  ],
+  [
+   2390,
+   2398,
+   "sangat orang kata sangat mudah ataupun sangat jalan yang",
+   [
+    960.12,
+    964.1
+   ]
+  ],
+  [
+   2404,
+   2404,
+   "dalam",
+   null
+  ],
+  [
+   2425,
+   2425,
+   "bulan",
+   null
+  ],
+  [
+   2453,
+   2460,
+   "NDO kita akan buat minggu kedua setiap bulan.",
+   null
+  ],
+  [
+   2519,
+   2557,
+   "Okey. By the way saya lupa nak tanya. Cik Farhana memang stay dekat Penang ke? Maksudnya stay. Maksudnya tinggal. Tinggal dekat Penang ke? Rumah dekat Tengganu. Rumah dekat Tengganu saya belajar dekat sini. Rumah dekat Tengganu? Ya. Okey. Baik.",
+   [
+    1006.43,
+    1029.65
+   ]
+  ],
+  [
+   2587,
+   2595,
+   "Masih lingkungan lapan belas hingga dua puluh lima. kan?",
+   [
+    1041.9,
+    1045.34
+   ]
+  ],
+  [
+   2735,
+   2742,
+   "sebulan sekali PLTNDO Seminggu sekali. Sorry. Saya salah.",
+   [
+    1097.85,
+    1102.67
+   ]
+  ],
+  [
+   2811,
+   2816,
+   "Okey. Pada bulan April tahun depan",
+   [
+    1133.41,
+    1134.69
+   ]
+  ],
+  [
+   2845,
+   2845,
+   "sedang",
+   null
+  ],
+  [
+   2943,
+   2951,
+   "yang ketiga skill set, yang keempat mentorship. Eh circle.",
+   [
+    "1192.18!",
+    1195.42
+   ]
+  ],
+  [
+   2976,
+   2978,
+   "jalan yang kata",
+   [
+    1204.36,
+    1205.06
+   ]
+  ],
+  [
+   3026,
+   3030,
+   "Okey, itu kita punya target.",
+   [
+    1222.91,
+    1224.71
+   ]
+  ],
+  [
+   3037,
+   3037,
+   "eh",
+   null
+  ],
+  [
+   3085,
+   3085,
+   "aa",
+   null
+  ],
+  [
+   3094,
+   3097,
+   "Okey ada ada berikutnya.",
+   [
+    1246.48,
+    1246.88
+   ]
+  ],
+  [
+   3099,
+   3099,
+   "ada",
+   null
+  ]
+ ],
+ "fixes": [
+  [
+   "\\bsimpan mas\\b",
+   "simpan emas"
+  ],
+  [
+   "\\bCik Adam\\b",
+   "Cik Farhana"
+  ],
+  [
+   "\\bEncik Farhana?\\b",
+   "Cik Farhana"
+  ],
+  [
+   "\\bUATM\\b",
+   "UiTM"
+  ],
+  [
+   "Pematang Pau\\b",
+   "Permatang Pauh"
+  ],
+  [
+   "\\bpublic go(al|ods?|ld)\\b",
+   "Public Gold"
+  ],
+  [
+   "\\bPak Bigo\\b",
+   "Public Gold"
+  ],
+  [
+   "\\bperdapatan\\b",
+   "pendapatan"
+  ],
+  [
+   "\\bSatunya\\b",
+   "Seterusnya"
+  ],
+  [
+   "Tuan Haji Muhammad Zulkifli Syafiq",
+   "Tuan Mohd Zulkifli Shafie"
+  ],
+  [
+   "Tuan Muhammad Zulkifli Syafiq",
+   "Tuan Mohd Zulkifli Shafie"
+  ],
+  [
+   "Tuan Muhammad Kifli Syafi'i",
+   "Tuan Mohd Zulkifli Shafie"
+  ],
+  [
+   "\\bMisi buku emas\\b",
+   "Ini buku emas"
+  ],
+  [
+   "\\b1\\.1 penyimpan\\b",
+   "1.1 juta penyimpan"
+  ],
+  [
+   "\\bdina\\b",
+   "dinar"
+  ],
+  [
+   "\\bsendah\\b",
+   "sebanyak"
+  ],
+  [
+   "\\bG-100\\b",
+   "G100"
+  ],
+  [
+   "\\bpersyarah\\b",
+   "pensyarah"
+  ],
+  [
+   "\\bjurawat\\b",
+   "jururawat"
+  ],
+  [
+   "\\b8,500\\b",
+   "8 to 5"
+  ],
+  [
+   "\\bpenyimpat\\b",
+   "penyimpan"
+  ],
+  [
+   "\\bpandai ke\\b",
+   "pandaikan"
+  ],
+  [
+   "Semilah hari\\. Pula malam",
+   "Sembilan hari lapan malam"
+  ],
+  [
+   "\\bdiwari risik\\b",
+   "diwarisi"
+  ],
+  [
+   "\\bdelay-delay\\b",
+   "dealer-dealer"
+  ],
+  [
+   "\\bdelay\\b",
+   "dealer"
+  ],
+  [
+   "\\bZuntuk\\b",
+   "Z untuk"
+  ],
+  [
+   "\\bberpulih puluh-puluh\\b",
+   "berpuluh-puluh"
+  ],
+  [
+   "\\btunggu padang\\b",
+   "turun padang"
+  ],
+  [
+   "\\b300 akademi\\b",
+   "G100 Academy"
+  ],
+  [
+   "\\btour set\\b",
+   "tool set"
+  ],
+  [
+   "\\bJihandra Apparentice\\b",
+   "G100 Apprentice"
+  ],
+  [
+   "\\bPLTNDO\\b",
+   "PLT dan NDO"
+  ],
+  [
+   "\\bpunjalah\\b",
+   "punya lah"
+  ],
+  [
+   "\\bsepuluhan\\b",
+   "sebulan"
+  ],
+  [
+   "\\bmasih lagi\\b",
+   "masih lagi"
+  ],
+  [
+   "\\bSelaku\\b",
+   "Maksudnya"
+  ],
+  [
+   "\\bdua ribu dua puluh tujuh\\b",
+   "2027"
+  ],
+  [
+   "\\bbulan dua belas\\b",
+   "bulan 12"
+  ],
+  [
+   "\\btiga puluh gram\\b",
+   "30 gram"
+  ],
+  [
+   "\\blapan belas hingga dua puluh lima\\b",
+   "18 hingga 25"
+  ],
+  [
+   "\\bdua ribu lima ratus ringgit\\b",
+   "RM2,500"
+  ],
+  [
+   "\\blima ribu ringgit\\b",
+   "RM5,000"
+  ],
+  [
+   "\\bdua puluh lima tahun\\b",
+   "25 tahun"
+  ],
+  [
+   "\\btiga ribu dealer\\b",
+   "3,000 dealer"
+  ],
+  [
+   "\\bdua puluh empat bulan\\b",
+   "24 bulan"
+  ],
+  [
+   "\\btiga puluh tahun\\b",
+   "30 tahun"
+  ],
+  [
+   "\\bsepuluh ribu\\b",
+   "RM10,000"
+  ],
+  [
+   "\\bTengganu\\b",
+   "Terengganu"
+  ],
+  [
+   "\\bOkay\\b",
+   "Okey"
+  ],
+  [
+   "\\bAll right\\b",
+   "Alright"
+  ],
+  [
+   "\\bempat 11\\.0\\b",
+   "MDC 11.0"
+  ],
+  [
+   "\\bbonder(nya)?\\b",
+   "waris\\1"
+  ],
+  [
+   "emas tahun 2027",
+   "emas tahun 2017"
+  ],
+  [
+   "saya update sebagai",
+   "saya upgrade sebagai"
+  ],
+  [
+   "tentang nama\\. student",
+   "tentang nama, student"
+  ],
+  [
+   "Cik Farhana\\. maksudnya",
+   "Cik Farhana. Maksudnya"
+  ],
+  [
+   "share slide\\. inilah",
+   "share slide. Inilah"
+  ],
+  [
+   "\\bBulan 8 lepas",
+   "bulan 8 lepas"
+  ],
+  [
+   "hakiki\\. yang kedua",
+   "hakiki. Yang kedua"
+  ],
+  [
+   "ada sepanjang soalan",
+   "ada apa-apa soalan"
+  ],
+  [
+   "Sanggup payah",
+   "Sanggup bayar"
+  ]
+ ],
+ "layout": [
+  [
+   0,
+   119.1,
+   "head"
+  ],
+  [
+   119.1,
+   1158.6,
+   "share"
+  ],
+  [
+   1158.6,
+   99999,
+   "head"
+  ]
+ ],
+ "head_crop": [
+  2736,
+  1538,
+  0,
+  142
+ ],
+ "share_crop": [
+  2736,
+  1668,
+  0,
+  12
+ ],
+ "style": {
+  "font": "Liberation Sans",
+  "size": 58,
+  "outline": 3.5,
+  "shadow": 1.5,
+  "margin_v": 56
+ },
+ "max_chars": 44,
+ "word_fix": {
+  "288": "keenam",
+  "626": "andai",
+  "602": "kukuhkan",
+  "449": "10,000",
+  "450": "sebulan.",
+  "2743": "seminggu",
+  "2952": "yang",
+  "542": "pun",
+  "1765": "customer-customer",
+  "1766": "",
+  "286": "saya"
+ }
+}
