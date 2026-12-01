@@ -34,6 +34,11 @@ def boundary(i):
         return 0.0
     if i >= len(words):
         return words[-1]['end'] + 0.3
+    if cfg.get('boundary') == 'aligned':  # CTC forced-aligned word spans (a_start / a_end)
+        pe, ns = words[i - 1]['a_end'], words[i]['a_start']
+        if ns - pe >= 0.03:
+            return quietest(pe + 0.01, ns - 0.01)
+        return quietest(min(pe, ns) - 0.03, max(pe, ns) + 0.03)
     if cfg.get('boundary') == 'onset':  # DTW word list: starts are onsets, cut just before the onset
         o = words[i]['start']
         return quietest(o - 0.22, o + 0.03)
@@ -191,7 +196,7 @@ for i in range(cfg['start_word'], end_word + 1):
     if not prev_end and wd['text'][:1].isupper() and low.get(k, 0) >= cap.get(k, 0) and str(i) not in cfg.get('word_fix', {}):
         wd['text'] = wd['text'][:1].lower() + wd['text'][1:]
     prev_end = wd['text'][-1] in '.?!'
-    s, e = remap_clamp(wd['start']), remap_clamp(wd['end'])
+    s, e = remap_clamp(wd.get('a_start', wd['start'])), remap_clamp(wd.get('a_end', wd['end']))
     if kept:
         s = max(s, kept[-1]['s'] + 0.02)
     kept.append({'t': wd['text'], 's': s, 'e': max(e, s + 0.05)})

@@ -3,7 +3,7 @@ from the DTW word list data/v11/words_dtw.json.
 usage: python3 scripts/v11-cuts.py"""
 import json, re
 
-ws = json.load(open('data/v11/words_dtw.json'))
+ws = json.load(open('data/v11/words_aligned.json'))
 base = json.load(open('data/v11/youtube.json'))
 norm = lambda t: re.sub(r'[^\w-]', '', t.lower())
 N = len(ws)
@@ -49,12 +49,16 @@ for i in range(end_word + 1):
 if run:
     cuts.append(run)
 cfg = dict(base)
-cfg.update({'words': 'data/v11/words_dtw.json', 'boundary': 'onset', 'start_word': 0, 'end_word': end_word,
+cfg.update({'words': 'data/v11/words_aligned.json', 'boundary': 'aligned', 'start_word': 0, 'end_word': end_word,
             'max_pause': 0.28, 'pause_head': 0.1, 'pause_tail': 0.12})
 cfg['cuts'] = [[i, j, ' '.join(x['text'] for x in ws[i:j + 1]), 'words'] for i, j in cuts]
 # explicit audio cuts where Whisper merged a spoken repeat into one phrase (verified in round 1)
 for a, b in json.load(open('data/v11/audio_only_cuts.json')):
     cfg['cuts'].append([0, -1, '', [a, b]])
 cfg['word_fix'] = json.load(open('data/v11/word_fix_dtw.json'))
+for f in [[r"\bpublic go\b", "Public Gold"], [r"\bpenyipat\b", "penyimpan"], [r"\btoolset\b", "tool set"],
+          [r"\bpertamalah\b", "pertama lah"], [r"\bsayalah\b", "saya lah"], [r"\bdiorang\b", "dia orang"]]:
+    if f not in cfg['fixes']:
+        cfg['fixes'].append(f)
 json.dump(cfg, open('data/v11/youtube.json', 'w'), ensure_ascii=False, indent=1)
 print(len(cfg['cuts']), 'cuts;', len(drop), 'words dropped; end word', end_word, ws[end_word])
