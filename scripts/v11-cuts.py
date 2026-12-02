@@ -38,6 +38,12 @@ for i, j, exp in MANUAL:
     drop.update(range(i, j + 1))
 for i in json.load(open('data/v11/keep_words.json')):
     drop.discard(i)
+# Cik Farhana's dialogue is kept in full: no word or audio cut inside these word ranges
+PROTECT = json.load(open('data/v11/protect.json'))
+P_T = []
+for a, b, _ in PROTECT:
+    drop.difference_update(range(a, b + 1))
+    P_T.append((ws[a]['a_start'] - 0.05, ws[b]['a_end'] + 0.02))
 
 # merge to ranges
 cuts, run = [], None
@@ -53,7 +59,10 @@ cfg.update({'words': 'data/v11/words_aligned.json', 'boundary': 'aligned', 'star
             'max_pause': 0.28, 'pause_head': 0.1, 'pause_tail': 0.12})
 cfg['cuts'] = [[i, j, ' '.join(x['text'] for x in ws[i:j + 1]), 'words'] for i, j in cuts]
 # explicit audio cuts where Whisper merged a spoken repeat into one phrase (verified in round 1)
+tf = lambda v: float(str(v).rstrip('!'))
 for a, b in json.load(open('data/v11/audio_only_cuts.json')):
+    if any(tf(a) < y and tf(b) > x for x, y in P_T):
+        print('skip audio cut inside protected dialogue', a, b); continue
     cfg['cuts'].append([0, -1, '', [a, b]])
 cfg['word_fix'] = json.load(open('data/v11/word_fix_dtw.json'))
 for f in [[r"\bpublic go\b", "Public Gold"], [r"\bpenyipat\b", "penyimpan"], [r"\btoolset\b", "tool set"],
