@@ -3,6 +3,7 @@ import React from 'react';
 import edlJson from './edl.json';
 import captionsJson from './captions.json';
 import {Edit, EditProps, Sfx, VideoDef} from '../../engine/Edit';
+import {IntroFlash, TitleIntro} from '../../engine/kit2';
 import {Edl, makeTimeline, Word} from '../../engine/timeline';
 import {ChecklistCard, Choices, CtaCard, GItem, IconGift, Schedule, Subtitles, TitleCard, motionBusy} from '../../engine/kit';
 import {IconBank, IconCoin, IconTarget} from '../../engine/ui';
@@ -20,11 +21,7 @@ const M = {
   bezanya: at('apa', 'bezanya'),
   rm: at('beza', 'rm'),
   gram: at('beza', 'gram'),
-  mudah: S('mudah'),
-  rm100: at('mudah', 'rm100'),
-  konsisten: at('mudah', 'konsisten'),
-  tanpa: at('mudah', 'tanpa'),
-  keluar: at('mudah', 'dah'),
+  keluar: S('keluar'),
   half: at('keluar', '0.5'),
   ada1g: at('keluar', 'ada', 1),
   ada1d: at('keluar', 'ada', 2),
@@ -40,8 +37,8 @@ const M = {
 };
 
 const ITEMS: GItem[] = [
-  {from: M.hook, to: E('hook') + 0.15, render: (d, r) => (
-    <TitleCard dur={d} icon={<IconCoin size={88} />} label="Dah nak masuk 2027" title="AKAUN EMAS GAP" size={72} sub="jom saya terangkan" subAt={r(M.jom)} shine />
+  {from: 0.0, to: E('hook') + 0.15, render: (d) => (
+    <TitleIntro dur={d} tag="Menjelang 2027" line1="APA ITU" line2="AKAUN EMAS GAP?" l2At={14} />
   )},
   {from: M.apa + 0.05, to: M.bezanya - 0.1, render: (d, r) => (
     <TitleCard dur={d} icon={<IconTarget size={80} />} label="Platform paling mudah menabung emas" title="SEDIKIT DEMI SEDIKIT" size={54} sub="sama macam menabung di bank" subAt={r(M.sama)} />
@@ -50,13 +47,6 @@ const ITEMS: GItem[] = [
     <Choices dur={d} items={[
       {top: 'Akaun bank', main: 'DALAM RM', at: r(M.rm)},
       {top: 'Akaun GAP', main: 'GRAM EMAS', sub: 'ikut harga semasa', at: r(M.gram), good: true},
-    ]} />
-  )},
-  {from: M.mudah + 0.05, to: M.keluar - 0.1, render: (d, r) => (
-    <ChecklistCard dur={d} label="Akaun GAP sangat mudah" rows={[
-      {text: 'Menabung serendah RM100', at: r(M.rm100)},
-      {text: 'Konsisten setiap bulan', at: r(M.konsisten)},
-      {text: 'Tanpa komitmen bulanan', at: r(M.tanpa)},
     ]} />
   )},
   {from: M.keluar - 0.1, to: M.ada1g - 0.1, render: (d, r) => (
@@ -81,18 +71,16 @@ const ITEMS: GItem[] = [
 ];
 
 const SFX: Sfx[] = [
-  {t: M.hook, f: 'whoosh_cine', v: 0.45},
-  {t: M.hook + 0.05, f: 'impact_deep', v: 0.26},
-  {t: M.jom, f: 'pop_msg', v: 0.34},
+  {t: 0.0, f: 'whoosh_impact', v: 0.26},
+  {t: 0.1, f: 'tech_slide', v: 0.12},
+  {t: 0.2, f: 'zoom_impact', v: 0.18},
+  {t: 0.47, f: 'impact_deep', v: 0.13},
+  {t: 0.7, f: 'sparkle', v: 0.12},
   {t: M.apa + 0.05, f: 'whoosh_pop', v: 0.38},
   {t: M.sama, f: 'pop_msg', v: 0.32},
   {t: M.bezanya - 0.1, f: 'whoosh_small', v: 0.3},
   {t: M.rm, f: 'pop_hard', v: 0.32},
   {t: M.gram, f: 'coins', v: 0.32},
-  {t: M.mudah + 0.05, f: 'whoosh_small', v: 0.28},
-  {t: M.rm100 + 0.15, f: 'click_select', v: 0.36},
-  {t: M.konsisten + 0.15, f: 'click_select', v: 0.36},
-  {t: M.tanpa + 0.15, f: 'click_select', v: 0.36},
   {t: M.keluar - 0.1, f: 'whoosh_cine', v: 0.3},
   {t: M.half, f: 'sparkle', v: 0.26},
   {t: M.ada1g - 0.1, f: 'whoosh_small', v: 0.28},
@@ -110,6 +98,7 @@ const SFX: Sfx[] = [
 
 const Overlays: React.FC<{hq: boolean}> = () => (
   <>
+    <IntroFlash />
     <Schedule items={ITEMS} total={tl.total} />
     <Subtitles words={captionsJson as Word[]} busy={motionBusy(ITEMS, SFX)} />
   </>
@@ -117,8 +106,9 @@ const Overlays: React.FC<{hq: boolean}> = () => (
 
 export const v26: VideoDef = {
   id: 'v26', tl, Overlays, sfx: SFX,
-  punches: [M.akaun, M.gram, M.rm100, M.half, M.ada100, M.sekitar, M.bajet],
-  zoom: {hook: [1.12, 1.0], apa: [1.0, 1.06], beza: [1.07], mudah: [1.0, 1.06], keluar: [1.0, 1.07], jual: [1.06], senang: [1.0, 1.07], cta: [1.06]},
-  music: {file: 'bgm.mp3', startAt: 80},
+  punches: [M.gram, M.half, M.ada100, M.sekitar, M.bajet],
+  zoom: {hook: [1.0], hook2: [1.08, 1.0], apa: [1.0, 1.06], beza: [1.07], keluar: [1.0, 1.07], jual: [1.06], senang: [1.0, 1.07], cta: [1.06]},
+  music: {file: 'bgm.mp3', startAt: 80, gain: 0.5},
+  focus: {to: E('hook') + 0.15},
 };
 export const AkaunGap: React.FC<EditProps> = (p) => <Edit def={v26} {...p} />;

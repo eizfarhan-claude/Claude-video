@@ -3,6 +3,7 @@ import React from 'react';
 import edlJson from './edl.json';
 import captionsJson from './captions.json';
 import {Edit, EditProps, Sfx, VideoDef} from '../../engine/Edit';
+import {IntroFlash, TitleIntro} from '../../engine/kit2';
 import {Edl, makeTimeline, Word} from '../../engine/timeline';
 import {ChecklistCard, Choices, CtaCard, GItem, GoldProgress, IconCalendar, IconGift, IconRepeat, Schedule, Subtitles, TitleCard, motionBusy} from '../../engine/kit';
 import {IconCoin, IconTarget} from '../../engine/ui';
@@ -13,10 +14,9 @@ const {at, sectionStart: S, sectionEnd: E} = tl;
 
 const M = {
   hook: 0.05,
-  terakhir: at('hook', 'terakhir'),
-  tahniah0: at('hook', 'tahniah'),
-  g11: at('hook', '11'),
-  rm5700: at('hook', 'rm5,700'),
+  tahniah0: S('hook2'),
+  g11: at('hook2', '11'),
+  rm5700: at('hook2', 'rm5,700'),
   dinar: S('dinar'),
   d11: at('dinar', '11'),
   rm24k: at('dinar', 'rm24,000'),
@@ -41,10 +41,10 @@ const M = {
 };
 
 const ITEMS: GItem[] = [
-  {from: M.hook, to: M.tahniah0 - 0.1, render: (d, r) => (
-    <TitleCard dur={d} icon={<IconCalendar size={84} />} label="Disember 2026" title="BULAN TERAKHIR" size={70} sub="bagi tahun ini" subAt={r(M.terakhir)} />
+  {from: 0.0, to: E('hook') + 0.15, render: (d) => (
+    <TitleIntro dur={d} tag="Disember 2026" line1="BULAN TERAKHIR" line2="DAH CAPAI TARGET?" l2At={14} />
   )},
-  {from: M.tahniah0 - 0.1, to: E('dinar') + 0.2, render: (d, r) => (
+  {from: M.tahniah0 + 0.05, to: E('dinar') + 0.2, render: (d, r) => (
     <Choices dur={d} items={[
       {top: '1 gram / bulan', main: '11 GRAM', sub: '≈ RM5,700', at: r(M.g11)},
       {top: '1 dinar / bulan', main: '11 DINAR', sub: '≈ RM24,000', at: r(M.d11), good: true},
@@ -80,10 +80,12 @@ const ITEMS: GItem[] = [
 ];
 
 const SFX: Sfx[] = [
-  {t: M.hook, f: 'whoosh_cine', v: 0.45},
-  {t: M.hook + 0.05, f: 'impact_deep', v: 0.26},
-  {t: M.terakhir, f: 'pop_msg', v: 0.34},
-  {t: M.tahniah0 - 0.1, f: 'whoosh_small', v: 0.3},
+  {t: 0.0, f: 'whoosh_impact', v: 0.26},
+  {t: 0.1, f: 'tech_slide', v: 0.12},
+  {t: 0.2, f: 'zoom_impact', v: 0.18},
+  {t: 0.47, f: 'impact_deep', v: 0.13},
+  {t: 0.7, f: 'sparkle', v: 0.12},
+  {t: M.tahniah0 + 0.05, f: 'whoosh_small', v: 0.3},
   {t: M.g11, f: 'coins', v: 0.32},
   {t: M.d11, f: 'gold_prize', v: 0.3},
   {t: M.tahniah + 0.05, f: 'sparkle', v: 0.28},
@@ -106,6 +108,7 @@ const SFX: Sfx[] = [
 
 const Overlays: React.FC<{hq: boolean}> = () => (
   <>
+    <IntroFlash />
     <Schedule items={ITEMS} total={tl.total} />
     <Subtitles words={captionsJson as Word[]} busy={motionBusy(ITEMS, SFX)} />
   </>
@@ -113,8 +116,9 @@ const Overlays: React.FC<{hq: boolean}> = () => (
 
 export const v24: VideoDef = {
   id: 'v24', tl, Overlays, sfx: SFX,
-  punches: [M.terakhir, M.g11, M.d11, M.angka, M.g12, M.majoriti, M.y2027],
-  zoom: {hook: [1.12], dinar: [1.0], tahniah: [1.06], target: [1.0], panjang: [1.07, 1.0], duit: [1.0], syukur: [1.08], hasil: [1.0, 1.06], tukar: [1.06], cta: [1.0]},
-  music: {file: 'bgm.mp3', startAt: 120},
+  punches: [M.g11, M.d11, M.angka, M.g12, M.majoriti, M.y2027],
+  zoom: {hook: [1.0], hook2: [1.08, 1.0], dinar: [1.0], tahniah: [1.06], target: [1.0], panjang: [1.07, 1.0], duit: [1.0], syukur: [1.08], hasil: [1.0, 1.06], tukar: [1.06], cta: [1.0]},
+  music: {file: 'bgm.mp3', startAt: 120, gain: 0.5},
+  focus: {to: E('hook') + 0.15},
 };
 export const TahniahDisember: React.FC<EditProps> = (p) => <Edit def={v24} {...p} />;

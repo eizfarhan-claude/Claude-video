@@ -3,6 +3,7 @@ import React from 'react';
 import edlJson from './edl.json';
 import captionsJson from './captions.json';
 import {Edit, EditProps, Sfx, VideoDef} from '../../engine/Edit';
+import {IntroFlash, TitleIntro} from '../../engine/kit2';
 import {Edl, makeTimeline, Word} from '../../engine/timeline';
 import {Choices, GItem, IconCalendar, IconChat, IconGift, IconRepeat, IconX, Schedule, StepCard, Subtitles, TitleCard, motionBusy} from '../../engine/kit';
 import {IconArrowUp, IconCoin} from '../../engine/ui';
@@ -12,9 +13,8 @@ const {at, sectionStart: S, sectionEnd: E} = tl;
 
 const M = {
   hook: 0.05,
-  dividen0: at('hook', 'dividen'),
-  soalan: at('hook', 'soalan'),
-  emas0: at('hook', 'emas'),
+  soalan: S('soalan'),
+  emas0: at('soalan', 'emas'),
   jawab: S('jawab'),
   tahniah: at('jawab', 'tahniah'),
   satu: S('satu'),
@@ -36,10 +36,10 @@ const M = {
 };
 
 const ITEMS: GItem[] = [
-  {from: M.hook, to: M.soalan - 0.15, render: (d, r) => (
-    <TitleCard dur={d} icon={<IconCalendar size={84} />} label="Benda besar bulan 12" title="DIVIDEN ASB" size={76} shine />
+  {from: 0.0, to: E('hook') + 0.15, render: (d) => (
+    <TitleIntro dur={d} tag="Dividen ASB 2026" line1="ALIH DIVIDEN ASB" line2="KE EMAS?" l2At={14} />
   )},
-  {from: M.soalan - 0.15, to: E('hook') + 0.15, render: (d, r) => (
+  {from: M.soalan + 0.05, to: E('soalan') + 0.15, render: (d, r) => (
     <TitleCard dur={d} icon={<IconRepeat size={80} />} label="Soalan setiap tahun" title="ALIH DIVIDEN KE EMAS?" size={56} />
   )},
   {from: M.jawab + 0.05, to: E('jawab') + 0.15, render: (d, r) => (
@@ -78,10 +78,12 @@ const ITEMS: GItem[] = [
 ];
 
 const SFX: Sfx[] = [
-  {t: M.hook, f: 'whoosh_cine', v: 0.45},
-  {t: M.hook + 0.05, f: 'impact_deep', v: 0.26},
-  {t: M.dividen0, f: 'coins', v: 0.3},
-  {t: M.soalan - 0.15, f: 'whoosh_small', v: 0.3},
+  {t: 0.0, f: 'whoosh_impact', v: 0.26},
+  {t: 0.1, f: 'tech_slide', v: 0.12},
+  {t: 0.2, f: 'zoom_impact', v: 0.18},
+  {t: 0.47, f: 'impact_deep', v: 0.13},
+  {t: 0.7, f: 'sparkle', v: 0.12},
+  {t: M.soalan + 0.05, f: 'whoosh_small', v: 0.3},
   {t: M.emas0, f: 'pop_hard', v: 0.32},
   {t: M.jawab + 0.05, f: 'whoosh_pop', v: 0.38},
   {t: M.tahniah, f: 'sparkle', v: 0.26},
@@ -103,6 +105,7 @@ const SFX: Sfx[] = [
 
 const Overlays: React.FC<{hq: boolean}> = () => (
   <>
+    <IntroFlash />
     <Schedule items={ITEMS} total={tl.total} />
     <Subtitles words={captionsJson as Word[]} busy={motionBusy(ITEMS, SFX)} />
   </>
@@ -110,8 +113,9 @@ const Overlays: React.FC<{hq: boolean}> = () => (
 
 export const v28: VideoDef = {
   id: 'v28', tl, Overlays, sfx: SFX,
-  punches: [M.dividen0, M.emas0, M.compounding, M.habis, M.positif, M.bonus, M.tukarkan],
-  zoom: {hook: [1.12, 1.0], jawab: [1.06], satu: [1.0, 1.06, 1.0], dua: [1.07], beza: [1.0, 1.06], pesan: [1.08], pilih: [1.0], outro: [1.06]},
-  music: {file: 'bgm.mp3', startAt: 10},
+  punches: [M.emas0, M.compounding, M.habis, M.positif, M.bonus, M.tukarkan],
+  zoom: {hook: [1.0], soalan: [1.08], jawab: [1.06], satu: [1.0, 1.06, 1.0], dua: [1.07], beza: [1.0, 1.06], pesan: [1.08], pilih: [1.0], outro: [1.06]},
+  music: {file: 'bgm.mp3', startAt: 10, gain: 0.5},
+  focus: {to: E('hook') + 0.15},
 };
 export const DividenAsb: React.FC<EditProps> = (p) => <Edit def={v28} {...p} />;
