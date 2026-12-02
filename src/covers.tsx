@@ -38,6 +38,11 @@ export const COVERS: Record<string, CoverBProps> = {
   v21: {id: 'v21', frame: 540, kicker: 'Bila sebut tentang menabung', white: 'TAK SEMUA ORANG', gold: 'SUKA MENABUNG', sub: 'Tapi inilah cara bina kekayaan'},
   v22: {id: 'v22', frame: 300, kicker: 'Gaji besar atau kecil', white: 'NAK JADI KAYA?', gold: 'BINA SIMPANAN', sub: 'Kaya bukan sebab gaji besar'},
   v23: {id: 'v23', frame: 1260, kicker: 'Akaun Emas GAP', white: 'KONSISTEN MENABUNG', gold: '10 GRAM PERCUMA', sub: 'Senarai pemenang Okt 2026'},
+  v24: {id: 'v24', frame: 1260, kicker: 'Disember 2026', white: 'BULAN TERAKHIR', gold: 'DAH CAPAI TARGET?', sub: 'Tahniah yang konsisten menabung'},
+  v25: {id: 'v25', frame: 3360, kicker: 'Simpanan 2026', white: 'SEMAK CHECKLIST', gold: 'ADA ATAU TAK ADA?', sub: 'RM100 sebulan = RM1,200 setahun'},
+  v26: {id: 'v26', frame: 270, kicker: 'Menjelang 2027', white: 'APA ITU', gold: 'AKAUN EMAS GAP?', sub: 'Menabung emas serendah RM100'},
+  v27: {id: 'v27', frame: 1920, kicker: 'Hujung tahun', white: 'PENYIMPAN EMAS', gold: 'SEMAK ZAKAT!', sub: 'Nisab 85 gram + cukup haul'},
+  v28: {id: 'v28', frame: 2250, kicker: 'Dividen ASB 2026', white: 'ALIH DIVIDEN ASB', gold: 'KE EMAS?', sub: 'Jawapannya senang sahaja'},
 };
 
 export const CoverStills: React.FC = () => (

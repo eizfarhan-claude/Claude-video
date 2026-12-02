@@ -50,3 +50,9 @@ Owner's timestamps ("0.58", "1.01") are m.ss on the delivered video = output sec
 ## Rendering
 - Montserrat has no "±" glyph (renders like "2") — write "sekitar" or drop it.
 - Intro-focus renders need `--timeout=180000` (two video decoders); stills `--timeout=120000`.
+
+## Lessons from owner review (v24–v28, Disember 2026 batch)
+- Face too yellow under the warm lamp → `COOL=1 scripts/prep-natural.sh <id> raw.mov` (cooler colour balance, saturation 1.0).
+- Background music too loud → `music: {..., gain: 0.5}` in the VideoDef (scales the ducked bed).
+- Check the first second of every hook for a false start ("Sekarang anda… Sekarang dah bulan Disember").
+- Leftover "okey" / "ya" / breaths between takes count as "awkward sound" — start at the next clear word.

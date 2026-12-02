@@ -25,7 +25,7 @@ const M = {
   half: at('keluar', '0.5'),
   ada1g: at('keluar', 'ada', 1),
   ada1d: at('keluar', 'ada', 2),
-  ada100: at('keluar', '100'),
+  ada100: at('keluar', 'anda'),
   jual: S('jual'),
   sekitar: at('jual', 'sekitar'),
   senang: S('senang'),
