@@ -3,7 +3,7 @@ import React from 'react';
 import edlJson from './edl.json';
 import captionsJson from './captions.json';
 import {Edit, EditProps, Sfx, VideoDef} from '../../engine/Edit';
-import {IntroFlash, TitleIntro} from '../../engine/kit2';
+import {BrollCut, IntroFlash, TitleIntro} from '../../engine/kit2';
 import {Edl, makeTimeline, Word} from '../../engine/timeline';
 import {ChecklistCard, Choices, CtaCard, GItem, IconGift, Schedule, Subtitles, TitleCard, motionBusy} from '../../engine/kit';
 import {IconBank, IconCoin, IconTarget} from '../../engine/ui';
@@ -26,6 +26,7 @@ const M = {
   ada1g: at('keluar', 'ada', 1),
   ada1d: at('keluar', 'ada', 2),
   ada100: at('keluar', 'anda'),
+  ada10: at('keluar', 'ada', 3),
   jual: S('jual'),
   sekitar: at('jual', 'sekitar'),
   senang: S('senang'),
@@ -96,11 +97,20 @@ const SFX: Sfx[] = [
   {t: M.isi, f: 'pop_msg', v: 0.35},
 ];
 
+// physical-gold B-roll (owner's clips): bars on 'terus keluarkan emas fizikal', coins/dinar on '1 gram … 1 dinar',
+// bars again on '10 gram … 100 gram 1 keping, 50 gram 2 keping'. Cards stay on top.
+const BROLL: {src: string; from: number; to: number; srcStart: number}[] = [
+  {src: 'v26/broll/bars.mp4', from: M.keluar + 0.6, to: M.ada1g - 0.05, srcStart: 1.0},
+  {src: 'v26/broll/coins.mp4', from: M.ada1g - 0.05, to: M.ada10 - 0.05, srcStart: 0.5},
+  {src: 'v26/broll/bars.mp4', from: M.ada10 - 0.05, to: E('keluar') + 0.1, srcStart: 10.0},
+];
+
 const Overlays: React.FC<{hq: boolean}> = () => (
   <>
     <IntroFlash />
+    {BROLL.map((b, i) => <BrollCut key={i} {...b} />)}
     <Schedule items={ITEMS} total={tl.total} />
-    <Subtitles words={captionsJson as Word[]} busy={motionBusy(ITEMS, SFX)} />
+    <Subtitles words={captionsJson as Word[]} busy={motionBusy(ITEMS, SFX, BROLL.map((b) => [b.from - 0.1, b.from + 0.4] as [number, number]))} />
   </>
 );
 
