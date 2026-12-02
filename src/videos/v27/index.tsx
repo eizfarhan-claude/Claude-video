@@ -3,6 +3,7 @@ import React from 'react';
 import edlJson from './edl.json';
 import captionsJson from './captions.json';
 import {Edit, EditProps, Sfx, VideoDef} from '../../engine/Edit';
+import {IntroFlash, TitleIntro} from '../../engine/kit2';
 import {Edl, makeTimeline, Word} from '../../engine/timeline';
 import {GItem, GoldProgress, IconCalendar, IconShield, Schedule, StepCard, Subtitles, TitleCard, motionBusy} from '../../engine/kit';
 import {IconClock, IconCoin, IconTarget} from '../../engine/ui';
@@ -34,11 +35,8 @@ const M = {
 };
 
 const ITEMS: GItem[] = [
-  {from: M.hook, to: M.apaLagi - 0.1, render: (d) => (
-    <TitleCard dur={d} icon={<IconCalendar size={84} />} label="Hujung tahun ni" title="PENYIMPAN EMAS BUAT APA?" size={52} />
-  )},
-  {from: M.apaLagi - 0.1, to: E('hook') + 0.15, render: (d, r) => (
-    <TitleCard dur={d} icon={<IconShield size={84} />} label="Apa lagi?" title="SEMAK ZAKAT EMAS" size={64} sub="kadar zakat masing-masing" subAt={r(M.zakat)} shine />
+  {from: 0.0, to: E('hook') + 0.15, render: (d) => (
+    <TitleIntro dur={d} tag="Hujung tahun" line1="PENYIMPAN EMAS" line2="SEMAK ZAKAT!" l2At={14} />
   )},
   {from: M.syarat1 + 0.05, to: M.tambah - 0.1, render: (d, r) => (
     <StepCard dur={d} n={1} total={2} title="SEMAK GRAM ANDA" sub="dalam akaun GAP + fizikal" subAt={r(M.berapa)} icon={<IconCoin size={76} />} />
@@ -61,10 +59,11 @@ const ITEMS: GItem[] = [
 ];
 
 const SFX: Sfx[] = [
-  {t: M.hook, f: 'whoosh_cine', v: 0.45},
-  {t: M.hook + 0.05, f: 'impact_deep', v: 0.26},
-  {t: M.apaLagi - 0.1, f: 'whoosh_pop', v: 0.38},
-  {t: M.zakat, f: 'sparkle', v: 0.26},
+  {t: 0.0, f: 'whoosh_impact', v: 0.26},
+  {t: 0.1, f: 'tech_slide', v: 0.12},
+  {t: 0.2, f: 'zoom_impact', v: 0.18},
+  {t: 0.47, f: 'impact_deep', v: 0.13},
+  {t: 0.7, f: 'sparkle', v: 0.12},
   {t: M.syarat1 + 0.05, f: 'whoosh_pop', v: 0.4},
   {t: M.berapa, f: 'pop_msg', v: 0.32},
   {t: M.tambah - 0.1, f: 'whoosh_small', v: 0.28},
@@ -83,6 +82,7 @@ const SFX: Sfx[] = [
 
 const Overlays: React.FC<{hq: boolean}> = () => (
   <>
+    <IntroFlash />
     <Schedule items={ITEMS} total={tl.total} />
     <Subtitles words={captionsJson as Word[]} busy={motionBusy(ITEMS, SFX)} />
   </>
@@ -90,8 +90,9 @@ const Overlays: React.FC<{hq: boolean}> = () => (
 
 export const v27: VideoDef = {
   id: 'v27', tl, Overlays, sfx: SFX,
-  punches: [M.zakat, M.g85, M.haul, M.pct, M.keberkatan, M.kayaW],
-  zoom: {hook: [1.12, 1.0], syarat1: [1.0, 1.06], syarat2: [1.07], tahniah: [1.0], rujuk: [1.06], berkat: [1.0, 1.06], kaya: [1.08, 1.0], outro: [1.06]},
-  music: {file: 'bgm.mp3', startAt: 200},
+  punches: [M.g85, M.haul, M.pct, M.keberkatan, M.kayaW],
+  zoom: {hook: [1.0], syarat1: [1.0, 1.06], syarat2: [1.07], tahniah: [1.0], rujuk: [1.06], berkat: [1.0, 1.06], kaya: [1.08, 1.0], outro: [1.06]},
+  music: {file: 'bgm.mp3', startAt: 200, gain: 0.5},
+  focus: {to: E('hook') + 0.15},
 };
 export const ZakatEmas: React.FC<EditProps> = (p) => <Edit def={v27} {...p} />;

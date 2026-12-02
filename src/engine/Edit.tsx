@@ -13,7 +13,7 @@ export type VideoDef = {
   sfx: Sfx[];
   punches: number[];                  // output seconds of quick zoom punch-ins
   zoom: Record<string, number[]>;     // per-section base zoom pattern, alternates per cut
-  music: {file: string; startAt: number};
+  music: {file: string; startAt: number; gain?: number};  // gain scales the ducked bed (default 1)
   /** intro "focus": background blurs, speaker (cut-out from public/<id>/fg/<srcFrame>.webp) pushes forward. Output seconds. */
   focus?: {to: number};
 };
@@ -113,7 +113,7 @@ export const Edit: React.FC<EditProps & {def: VideoDef}> = ({def, preview, showS
       <Audio
         src={staticFile(`music/${def.music.file}`)}
         startFrom={sec(def.music.startAt)}
-        volume={(f) => duck[Math.min(f, duck.length - 1)] * interpolate(f, [total - 40, total], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})}
+        volume={(f) => (def.music.gain ?? 1) * duck[Math.min(f, duck.length - 1)] * interpolate(f, [total - 40, total], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})}
       />
       {def.sfx.map((s, i) => (
         <Sequence key={i} from={Math.max(0, sec(s.t))} durationInFrames={sec(4.5)} layout="none">

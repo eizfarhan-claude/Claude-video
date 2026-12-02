@@ -2,18 +2,56 @@
  "id": "v26",
  "title": "Apa Itu Akaun Emas GAP",
  "ranges": [
-  ["hook", 0.35, 7.6],
-  ["apa", 7.6, 19.5],
-  ["beza", 19.5, 27.7],
-  ["mudah", 27.7, 41.6],
-  ["keluar", 48.8, "73.3!"],
-  ["jual", 73.25, 81.45],
-  ["senang", 81.45, 82.55],
-  ["senang", "86.72!", 101.0],
-  ["cta", 101.0, 108.1]
+  [
+   "hook",
+   0.35,
+   7.6
+  ],
+  [
+   "apa",
+   7.6,
+   19.5
+  ],
+  [
+   "beza",
+   19.5,
+   27.7
+  ],
+  [
+   "keluar",
+   48.8,
+   "73.36!"
+  ],
+  [
+   "jual",
+   "73.98!",
+   81.45
+  ],
+  [
+   "senang",
+   81.45,
+   82.55
+  ],
+  [
+   "senang",
+   "86.72!",
+   101.0
+  ],
+  [
+   "cta",
+   101.0,
+   108.1
+  ]
  ],
  "cuts": [],
- "fix": {"gap": "GAP", "Ekonomi": "Akaun", "masjid": "GAP", "JAB": "GAP", "kemimbungan": "komitmen", "pen": "pin"},
+ "fix": {
+  "gap": "GAP",
+  "Ekonomi": "Akaun",
+  "masjid": "GAP",
+  "JAB": "GAP",
+  "kemimbungan": "komitmen",
+  "pen": "pin"
+ },
  "drop": [],
  "pad_out": 0.24
 }
