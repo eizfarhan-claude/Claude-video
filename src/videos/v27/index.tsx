@@ -1,4 +1,4 @@
-/* v14 — Hujung tahun: penyimpan emas semak zakat (nisab 85g + haul) */
+/* v27 — Hujung tahun: penyimpan emas semak zakat (nisab 85g + haul) */
 import React from 'react';
 import edlJson from './edl.json';
 import captionsJson from './captions.json';
@@ -88,10 +88,10 @@ const Overlays: React.FC<{hq: boolean}> = () => (
   </>
 );
 
-export const v14: VideoDef = {
-  id: 'v14', tl, Overlays, sfx: SFX,
+export const v27: VideoDef = {
+  id: 'v27', tl, Overlays, sfx: SFX,
   punches: [M.zakat, M.g85, M.haul, M.pct, M.keberkatan, M.kayaW],
   zoom: {hook: [1.12, 1.0], syarat1: [1.0, 1.06], syarat2: [1.07], tahniah: [1.0], rujuk: [1.06], berkat: [1.0, 1.06], kaya: [1.08, 1.0], outro: [1.06]},
   music: {file: 'bgm.mp3', startAt: 200},
 };
-export const ZakatEmas: React.FC<EditProps> = (p) => <Edit def={v14} {...p} />;
+export const ZakatEmas: React.FC<EditProps> = (p) => <Edit def={v27} {...p} />;

@@ -1,4 +1,4 @@
-/* v13 — Apa itu akaun emas GAP (explainer, menjelang 2027) */
+/* v26 — Apa itu akaun emas GAP (explainer, menjelang 2027) */
 import React from 'react';
 import edlJson from './edl.json';
 import captionsJson from './captions.json';
@@ -115,10 +115,10 @@ const Overlays: React.FC<{hq: boolean}> = () => (
   </>
 );
 
-export const v13: VideoDef = {
-  id: 'v13', tl, Overlays, sfx: SFX,
+export const v26: VideoDef = {
+  id: 'v26', tl, Overlays, sfx: SFX,
   punches: [M.akaun, M.gram, M.rm100, M.half, M.ada100, M.sekitar, M.bajet],
   zoom: {hook: [1.12, 1.0], apa: [1.0, 1.06], beza: [1.07], mudah: [1.0, 1.06], keluar: [1.0, 1.07], jual: [1.06], senang: [1.0, 1.07], cta: [1.06]},
   music: {file: 'bgm.mp3', startAt: 80},
 };
-export const AkaunGap: React.FC<EditProps> = (p) => <Edit def={v13} {...p} />;
+export const AkaunGap: React.FC<EditProps> = (p) => <Edit def={v26} {...p} />;

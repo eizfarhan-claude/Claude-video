@@ -1,4 +1,4 @@
-/* v15 — Dividen ASB: kekal atau tukar ke emas? */
+/* v28 — Dividen ASB: kekal atau tukar ke emas? */
 import React from 'react';
 import edlJson from './edl.json';
 import captionsJson from './captions.json';
@@ -108,10 +108,10 @@ const Overlays: React.FC<{hq: boolean}> = () => (
   </>
 );
 
-export const v15: VideoDef = {
-  id: 'v15', tl, Overlays, sfx: SFX,
+export const v28: VideoDef = {
+  id: 'v28', tl, Overlays, sfx: SFX,
   punches: [M.dividen0, M.emas0, M.compounding, M.habis, M.positif, M.bonus, M.tukarkan],
   zoom: {hook: [1.12, 1.0], jawab: [1.06], satu: [1.0, 1.06, 1.0], dua: [1.07], beza: [1.0, 1.06], pesan: [1.08], pilih: [1.0], outro: [1.06]},
   music: {file: 'bgm.mp3', startAt: 10},
 };
-export const DividenAsb: React.FC<EditProps> = (p) => <Edit def={v15} {...p} />;
+export const DividenAsb: React.FC<EditProps> = (p) => <Edit def={v28} {...p} />;

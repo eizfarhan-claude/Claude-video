@@ -11,11 +11,11 @@ import {Checkpoint, v7} from './videos/v7';
 import {HargaJatuh, v8} from './videos/v8';
 import {SatuGram, v9} from './videos/v9';
 import {TigaRisiko, v10} from './videos/v10';
-import {TahniahDisember, v11} from './videos/v11';
-import {ChecklistDisember, v12} from './videos/v12';
-import {AkaunGap, v13} from './videos/v13';
-import {ZakatEmas, v14} from './videos/v14';
-import {DividenAsb, v15} from './videos/v15';
+import {TahniahDisember, v24} from './videos/v24';
+import {ChecklistDisember, v25} from './videos/v25';
+import {AkaunGap, v26} from './videos/v26';
+import {ZakatEmas, v27} from './videos/v27';
+import {DividenAsb, v28} from './videos/v28';
 
 const defaults: EditProps = {preview: false, showSafeZones: false, hq: false};
 const common = {width: 1080, height: 1920, fps: 30, defaultProps: defaults};
@@ -32,10 +32,10 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="HargaJatuh" component={HargaJatuh} durationInFrames={v8.tl.total} {...common} />
     <Composition id="SatuGram" component={SatuGram} durationInFrames={v9.tl.total} {...common} />
     <Composition id="TigaRisiko" component={TigaRisiko} durationInFrames={v10.tl.total} {...common} />
-    <Composition id="TahniahDisember" component={TahniahDisember} durationInFrames={v11.tl.total} {...common} />
-    <Composition id="ChecklistDisember" component={ChecklistDisember} durationInFrames={v12.tl.total} {...common} />
-    <Composition id="AkaunGap" component={AkaunGap} durationInFrames={v13.tl.total} {...common} />
-    <Composition id="ZakatEmas" component={ZakatEmas} durationInFrames={v14.tl.total} {...common} />
-    <Composition id="DividenAsb" component={DividenAsb} durationInFrames={v15.tl.total} {...common} />
+    <Composition id="TahniahDisember" component={TahniahDisember} durationInFrames={v24.tl.total} {...common} />
+    <Composition id="ChecklistDisember" component={ChecklistDisember} durationInFrames={v25.tl.total} {...common} />
+    <Composition id="AkaunGap" component={AkaunGap} durationInFrames={v26.tl.total} {...common} />
+    <Composition id="ZakatEmas" component={ZakatEmas} durationInFrames={v27.tl.total} {...common} />
+    <Composition id="DividenAsb" component={DividenAsb} durationInFrames={v28.tl.total} {...common} />
   </>
 );

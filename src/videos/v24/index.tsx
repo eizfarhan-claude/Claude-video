@@ -1,4 +1,4 @@
-/* v11 — Disember 2026: tahniah yang konsisten, bulan terakhir capai target */
+/* v24 — Disember 2026: tahniah yang konsisten, bulan terakhir capai target */
 import React from 'react';
 import edlJson from './edl.json';
 import captionsJson from './captions.json';
@@ -111,10 +111,10 @@ const Overlays: React.FC<{hq: boolean}> = () => (
   </>
 );
 
-export const v11: VideoDef = {
-  id: 'v11', tl, Overlays, sfx: SFX,
+export const v24: VideoDef = {
+  id: 'v24', tl, Overlays, sfx: SFX,
   punches: [M.terakhir, M.g11, M.d11, M.angka, M.g12, M.majoriti, M.y2027],
   zoom: {hook: [1.12], dinar: [1.0], tahniah: [1.06], target: [1.0], panjang: [1.07, 1.0], duit: [1.0], syukur: [1.08], hasil: [1.0, 1.06], tukar: [1.06], cta: [1.0]},
   music: {file: 'bgm.mp3', startAt: 120},
 };
-export const TahniahDisember: React.FC<EditProps> = (p) => <Edit def={v11} {...p} />;
+export const TahniahDisember: React.FC<EditProps> = (p) => <Edit def={v24} {...p} />;

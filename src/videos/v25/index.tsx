@@ -1,4 +1,4 @@
-/* v12 — Disember: semak checklist simpanan, 2027 tukar kaedah */
+/* v25 — Disember: semak checklist simpanan, 2027 tukar kaedah */
 import React from 'react';
 import edlJson from './edl.json';
 import captionsJson from './captions.json';
@@ -125,10 +125,10 @@ const Overlays: React.FC<{hq: boolean}> = () => (
   </>
 );
 
-export const v12: VideoDef = {
-  id: 'v12', tl, Overlays, sfx: SFX,
+export const v25: VideoDef = {
+  id: 'v25', tl, Overlays, sfx: SFX,
   punches: [M.rm6000, M.bijak, M.terbocor, M.takkan, M.emas, M.berbeza, M.rm100b],
   zoom: {hook: [1.12], jawapan: [1.0], bocor: [1.06, 1.0], target: [1.07], cadangan: [1.0], kalis: [1.06, 1.0], kaedah: [1.08], tahun: [1.0, 1.06, 1.0], cta: [1.06]},
   music: {file: 'bgm.mp3', startAt: 40},
 };
-export const ChecklistDisember: React.FC<EditProps> = (p) => <Edit def={v12} {...p} />;
+export const ChecklistDisember: React.FC<EditProps> = (p) => <Edit def={v25} {...p} />;
