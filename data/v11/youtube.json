@@ -33,9 +33,9 @@
    "words"
   ],
   [
-   43,
-   52,
-   "Sekarang masih student ke? Ya betul Alright, student operasi tertanama",
+   49,
+   49,
+   "Alright,",
    "words"
   ],
   [
@@ -88,8 +88,26 @@
   ],
   [
    199,
+   199,
+   "So",
+   "words"
+  ],
+  [
+   207,
+   207,
+   "Okey",
+   "words"
+  ],
+  [
+   215,
+   215,
+   "sekejap",
+   "words"
+  ],
+  [
    241,
-   "So Encik Farhan boleh nampak ke slide sahaja? Okey boleh nampak ke Saya loading lagi Loading sekejap sekejap tak apa Itu kan setelah saya dah keluar dekat skrin Saya nak boleh nampak ke? Ketengah masih lagi gelap Saya nampak-nampak Nampak, okey baik So",
+   241,
+   "So",
    "words"
   ],
   [
@@ -892,14 +910,26 @@
   ],
   [
    2469,
-   2504,
-   "Okey. By the way saya lupa nak tanya. Cik Farhana memang stay dekat Penang ke? Maksudnya stay Maksudnya tinggal Tinggal dekat Penang ke Rumah dekat Tengganu Saya belajar dekat sini Rumah dekat Tengganu Okay baik So",
+   2469,
+   "Okey.",
    "words"
   ],
   [
-   2531,
+   2487,
+   2487,
+   "tinggal",
+   "words"
+  ],
+  [
+   2504,
+   2504,
+   "So",
+   "words"
+  ],
+  [
    2538,
-   "Masih dalam lingkungan 18 hingga 25 kan? Ok.",
+   2538,
+   "Ok.",
    "words"
   ],
   [
@@ -1075,15 +1105,6 @@
    -1,
    "",
    [
-    22.96,
-    30.04
-   ]
-  ],
-  [
-   0,
-   -1,
-   "",
-   [
     43.85,
     46.69
    ]
@@ -1131,15 +1152,6 @@
    [
     84.43,
     87.85
-   ]
-  ],
-  [
-   0,
-   -1,
-   "",
-   [
-    89.9,
-    127.39
    ]
   ],
   [
@@ -1455,24 +1467,6 @@
    [
     960.12,
     964.1
-   ]
-  ],
-  [
-   0,
-   -1,
-   "",
-   [
-    1006.43,
-    1029.65
-   ]
-  ],
-  [
-   0,
-   -1,
-   "",
-   [
-    1041.9,
-    1045.34
    ]
   ],
   [
