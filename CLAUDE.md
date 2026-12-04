@@ -7,6 +7,9 @@
 - The top band height is approved as is (`TOP_BAND.y = 232`, just under TikTok's search bar) — do not move it; it stays above the head; graphics never cover the face.
 - Before a final render, check a still with `--props='{"showSafeZones":true}'`: the cyan vertical line marks the centre.
 
+# Main procedure
+For every face-to-camera ("tunjuk muka") video follow `.claude/skills/edit-video/SKILL.md` (owner's main editing skill).
+
 # Every video must have (owner's standing request)
 - **Animated hook title intro** from frame 0: `TitleIntro` + `IntroFlash` (`src/engine/kit2.tsx`), soft intro SFX
   (whoosh_impact .26, tech_slide .12, zoom_impact .18, impact_deep .13, sparkle .12), and **intro focus**
