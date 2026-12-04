@@ -1,0 +1,20 @@
+{
+ "id": "v34",
+ "title": "Sebelum beli kereta",
+ "ranges": [
+  [
+   "hook",
+   "3.46!",
+   "7.40!"
+  ]
+ ],
+ "cuts": [],
+ "fix": {},
+ "drop": [
+  [
+   2.74,
+   "Jadi"
+  ]
+ ],
+ "pad_out": 0.24
+}

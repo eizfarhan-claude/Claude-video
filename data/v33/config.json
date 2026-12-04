@@ -1,0 +1,21 @@
+{
+ "id": "v33",
+ "title": "Beli kereta ikut gaji",
+ "note": "source = IMG_9361 (0-140.0) + IMG_9363 appended at 140.0 (retake: 'sebelum kita beli kereta')",
+ "ranges": [
+  ["hook", "3.50!", "7.12!"],
+  ["sebab", "13.30!", "23.94!"],
+  ["gaji", "143.04!", "147.40!"],
+  ["contoh", "42.56!", "54.24!"],
+  ["rasio", "65.14!", "71.46!"],
+  ["akibat", "78.16!", "82.04!"],
+  ["akibat", "96.82!", "99.84!"],
+  ["pesan", "109.32!", "111.90!"],
+  ["pesan", "122.12!", "129.12!"],
+  ["impian", "134.70!", "138.48!"]
+ ],
+ "cuts": [],
+ "fix": {"berkenal": "berkenan", "resu": "rasio", "berpadu": "berpada"},
+ "drop": [],
+ "pad_out": 0.24
+}

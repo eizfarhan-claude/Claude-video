@@ -1,0 +1,19 @@
+{
+ "id": "v29",
+ "title": "Harga emas jatuh: 2 kesilapan",
+ "ranges": [
+  ["hook", "3.94!", "8.56!"],
+  ["satu", "8.72!", "28.40!"],
+  ["dua", "48.80!", "55.90!"],
+  ["akibat", "55.90!", "62.14!"],
+  ["konsep", "66.38!", "84.70!"],
+  ["untung", "87.16!", "98.56!"],
+  ["peluang", "102.66!", "111.16!"],
+  ["cta", "111.26!", "114.02!"],
+  ["cta", "117.76!", "124.94!"]
+ ],
+ "cuts": [],
+ "fix": {"emak": "emas", "pemerataan": "purata", "hagemas": "harga emas", "parasta": "paras", "setiasa": "sentiasa", "sendas": "serendah", "akun": "akaun", "grant": "gram"},
+ "drop": [],
+ "pad_out": 0.24
+}
