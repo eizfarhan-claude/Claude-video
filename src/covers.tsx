@@ -42,7 +42,7 @@ export const COVERS: Record<string, CoverBProps> = {
   v25: {id: 'v25', frame: 3360, kicker: 'Simpanan 2026', white: 'SEMAK CHECKLIST', gold: 'ADA ATAU TAK ADA?', sub: 'RM100 sebulan = RM1,200 setahun'},
   v26: {id: 'v26', frame: 270, kicker: 'Menjelang 2027', white: 'APA ITU', gold: 'AKAUN EMAS GAP?', sub: 'Menabung emas serendah RM100'},
   v27: {id: 'v27', frame: 1920, kicker: 'Hujung tahun', white: 'PENYIMPAN EMAS', gold: 'SEMAK ZAKAT!', sub: 'Nisab 85 gram + cukup haul'},
-  v28: {id: 'v28', frame: 2250, kicker: 'Dividen ASB 2026', white: 'ALIH DIVIDEN ASB', gold: 'KE EMAS?', sub: 'Jawapannya senang sahaja'},
+  v28: {id: 'v28', frame: 2872, kicker: 'Dividen ASB 2026', white: 'ALIH DIVIDEN ASB', gold: 'KE EMAS?', sub: 'Jawapannya senang sahaja'},
 };
 
 export const CoverStills: React.FC = () => (
