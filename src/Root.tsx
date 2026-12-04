@@ -24,6 +24,11 @@ import {ChecklistDisember, v25} from './videos/v25';
 import {AkaunGap, v26} from './videos/v26';
 import {ZakatEmas, v27} from './videos/v27';
 import {DividenAsb, v28} from './videos/v28';
+import {DuaKesilapan, v29} from './videos/v29';
+import {DuitKahwin, v30} from './videos/v30';
+import {KayaDulu, v31} from './videos/v31';
+import {Azam2027, v32} from './videos/v32';
+import {BeliKereta, v33} from './videos/v33';
 
 const defaults: EditProps = {preview: false, showSafeZones: false, hq: false};
 const common = {width: 1080, height: 1920, fps: 30, defaultProps: defaults};
@@ -53,5 +58,10 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="AkaunGap" component={AkaunGap} durationInFrames={v26.tl.total} {...common} />
     <Composition id="ZakatEmas" component={ZakatEmas} durationInFrames={v27.tl.total} {...common} />
     <Composition id="DividenAsb" component={DividenAsb} durationInFrames={v28.tl.total} {...common} />
+    <Composition id="DuaKesilapan" component={DuaKesilapan} durationInFrames={v29.tl.total} {...common} />
+    <Composition id="DuitKahwin" component={DuitKahwin} durationInFrames={v30.tl.total} {...common} />
+    <Composition id="KayaDulu" component={KayaDulu} durationInFrames={v31.tl.total} {...common} />
+    <Composition id="Azam2027" component={Azam2027} durationInFrames={v32.tl.total} {...common} />
+    <Composition id="BeliKereta" component={BeliKereta} durationInFrames={v33.tl.total} {...common} />
   </>
 );

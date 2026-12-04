@@ -43,6 +43,11 @@ export const COVERS: Record<string, CoverBProps> = {
   v26: {id: 'v26', frame: 270, kicker: 'Menjelang 2027', white: 'APA ITU', gold: 'AKAUN EMAS GAP?', sub: 'Menabung emas serendah RM100'},
   v27: {id: 'v27', frame: 1920, kicker: 'Hujung tahun', white: 'PENYIMPAN EMAS', gold: 'SEMAK ZAKAT!', sub: 'Nisab 85 gram + cukup haul'},
   v28: {id: 'v28', frame: 45, kicker: 'Dividen ASB 2026', white: 'ALIH DIVIDEN ASB', gold: 'KE EMAS?', sub: 'Jawapannya senang sahaja'},
+  v29: {id: 'v29', frame: 1514, kicker: 'Harga emas jatuh', white: '2 KESILAPAN', gold: 'YANG MERUGIKAN', sub: 'Panik jual & tunggu harga terendah'},
+  v30: {id: 'v30', frame: 3985, kicker: 'Dana kahwin', white: '5 TAHUN KUMPUL', gold: 'TAK CUKUP?', sub: 'Kesilapan simpan di tempat senang akses'},
+  v31: {id: 'v31', frame: 1279, kicker: 'Salah faham tentang emas', white: 'KENA KAYA DULU', gold: 'BARU BOLEH SIMPAN?', sub: 'Hari ini mula serendah RM100'},
+  v32: {id: 'v32', frame: 1296, kicker: 'Azam 2027', white: 'ELAK SKIM', gold: 'PELABURAN PELIK', sub: 'Kenal 2 ciri emas yang betul'},
+  v33: {id: 'v33', frame: 2355, kicker: 'Beli kereta tak salah', white: 'TAPI RAMAI', gold: 'SALAH CARA', sub: 'Tengok gaji dulu: rasio setahun gaji'},
 };
 
 export const CoverStills: React.FC = () => (
