@@ -8,6 +8,7 @@
 - Before a final render, check a still with `--props='{"showSafeZones":true}'`: the cyan vertical line marks the centre.
 
 # Main procedure
+New jobs (raw links, B-roll, style choices) come from the owner's **Video Editor** app — see `edit-video` skill §0b.
 For every face-to-camera ("tunjuk muka") video follow `.claude/skills/edit-video/SKILL.md` (owner's main editing skill).
 
 # Every video must have (owner's standing request)

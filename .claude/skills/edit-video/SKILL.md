@@ -17,6 +17,21 @@ apt-get update && apt-get install -y libegl1 libgles2 # mediapipe cut-outs (libE
 scripts/fetch-assets.sh                              # SFX, music beds, raw/selfie_multiclass.tflite
 ```
 
+## 0b. Job intake — "Video Editor" app (owner's upload system)
+Owner submits jobs in the Video Editor artifact: https://claude.ai/artifact/HWAxLnt7bxPh9FjAH3uJm3
+(slug `85a4ec1f-ac70-49d0-9b03-94ac0cef1cde`, source `intake/board.html`). When the owner says
+"edit job baru dari Video Editor" (or gives no links):
+- `db_query` collection `jobs` where `status == "baru"` (also check `semakan` for review comments in `review`).
+  Fields: `title`, `raw[]` (Drive links → step 1), `rawAssets[]` ({id,url} uploads ≤32 MB, served at `/_blob/<id>`),
+  `broll[]` (ids in collection `broll`: {name, link | asset}), `amount`, `settings` {grade, bg, music, vol, intro,
+  font, font2, sub, card, fx[], cta}, `notes`.
+- Map settings: grade cool → `COOL=1 prep-natural.sh`; vol → `music.gain`; intro title-focus → TitleIntro + focus;
+  fx unticked → leave that feature out. Defaults already match the owner's standing rules.
+- Progress: `db_write` op `update` (with `ifVersion`) — set `vid` + `status: "edit"` when you start,
+  `"preview"` when the preview is sent, `"final"` with `finalLink` (Drive/upload link), `coverTT`, `coverIG`
+  (asset/link) and `caption` (TikTok/IG caption text) when delivered. `review` "LULUS — render final" = owner approved.
+- Uploaded music/SFX: collection `media` ({kind: music|sfx, name, link | asset}).
+
 ## 1. Get the clips
 - Drive links (owner's own files): `curl -sSL --retry 4 -o raw/IMG_xxxx.MOV "https://drive.usercontent.google.com/download?id=<ID>&export=download&confirm=t"`
   (parallel `&` + `wait`). Check with `file` — an HTML page = private file → ask the owner to share "Anyone with the link".
