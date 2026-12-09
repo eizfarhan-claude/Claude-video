@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Video Editor</title>
+<meta name="claude:search" content="A phone-style video job app: paste or upload raw clips, pick B-roll, music, intro, fonts, subtitle style, card colour and effects, then press Start Create Video to queue an edit. A Library keeps finished videos with download, cover and caption buttons, plus B-roll, music and sound effect collections. Dark purple glass look with a bottom tab bar. Also called a video request form, edit queue or content pipeline.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;900&family=Anton&family=Bebas+Neue&family=DM+Serif+Display:ital@1&family=Playfair+Display:ital,wght@1,700&family=Lora:ital,wght@1,600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: friendly Malay creator app, short labels, one big action
+   IDEA: a phone video-editor app (owner's reference screenshots): option cards → Start Create Video → Library
+   PICTURE: the editor form itself with visual option tiles; the progress card with clapper
+   COLOUR and TYPE: night indigo #0b0a1f, violet glass cards, gold accent #e7c063, pink→cyan action gradient; Montserrat
+   LAYOUT: one 560px column, bottom tab bar (Editor, Template, Library, Setting), horizontal scrollers for tiles */
+:root{color-scheme:dark;--bg:#0b0a1f;--card:#17153a;--card2:#1f1c4a;--line:#3b3680;--ink:#f4f2ff;--mut:#a9a4d6;--gold:#e7c063;--red:#b3203e;--green:#1f7a4a}
+:root[data-theme=light]{color-scheme:light;--bg:#f2f0ff;--card:#fff;--card2:#ece9ff;--line:#c9c3f2;--ink:#1a1640;--mut:#5d5891}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:radial-gradient(120% 60% at 50% 0,#2a1f6b55,transparent 70%),var(--bg);color:var(--ink);font:15px/1.45 Montserrat,system-ui,sans-serif;overflow-x:clip;min-height:100vh}
+.app{max-width:560px;margin:0 auto;padding:18px 14px 110px}
+.hd{display:flex;gap:12px;align-items:center;margin-bottom:16px}
+.logo{width:52px;height:52px;border-radius:14px;background:linear-gradient(135deg,#7c5cff,#3a2bb0);display:grid;place-items:center;flex:none}
+.hd h1{margin:0;font-size:26px;font-weight:900;line-height:1.1}.hd p{margin:2px 0 0;color:var(--mut);font-size:13px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:16px;margin-bottom:14px;box-shadow:0 0 24px #5b4bff22}
+.sec{font-weight:800;font-size:16px;margin:0 0 10px}
+.lbl{color:var(--mut);font-size:14px;font-weight:600;margin:14px 0 6px}
+input,textarea,select{width:100%;font:16px Montserrat,sans-serif;padding:12px 14px;border-radius:14px;border:1px solid var(--line);background:var(--card2);color:var(--ink)}
+textarea{min-height:76px;resize:vertical}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.sc{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 2px 8px}
+.sc::-webkit-scrollbar{height:6px}.sc::-webkit-scrollbar-thumb{background:var(--line);border-radius:3px}
+.tile{flex:none;scroll-snap-align:start;border:2px solid var(--line);border-radius:16px;background:var(--card2);color:var(--ink);cursor:pointer;padding:12px;text-align:center;font:inherit;min-height:44px}
+.tile[aria-pressed=true]{border-color:var(--gold);box-shadow:0 0 14px #e7c06355}
+.tile small{display:block;color:var(--mut);font-size:12px;margin-top:6px}
+.bg{width:96px;height:150px;border-radius:12px;display:grid;place-items:center;font-size:12px;font-weight:700;color:#fff;text-shadow:0 1px 3px #000}
+.fnt{width:150px;padding:16px 8px}.fnt b{display:block;font-size:30px;line-height:1}
+.sub{width:150px;height:110px;display:grid;align-content:center;background:linear-gradient(#555,#333)}
+.sw{width:52px;height:52px;border-radius:10px;padding:0;background-image:linear-gradient(#fff3 1px,transparent 1px),linear-gradient(90deg,#fff3 1px,transparent 1px);background-size:13px 13px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:40px;padding:0 14px;border-radius:20px;border:1px solid var(--line);background:var(--card2);color:var(--ink);font:600 14px Montserrat,sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:linear-gradient(90deg,#6d5cff,#4a7dff);border-color:transparent;color:#fff}
+details{border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:var(--card2)}summary{cursor:pointer;font-weight:700}
+.ck{display:flex;gap:10px;align-items:center;padding:8px 0;font-size:14px}.ck input{width:20px;height:20px;accent-color:#7c5cff}
+.go{width:100%;min-height:64px;border:0;border-radius:32px;background:linear-gradient(90deg,#d34bff,#4fd1ff);color:#fff;font:900 21px Montserrat,sans-serif;cursor:pointer;margin:6px 0 14px;box-shadow:0 8px 28px #b04bff55}
+.go:disabled{opacity:.5}
+.prog{text-align:center;padding:26px 16px}
+.prog h3{margin:14px 0;font-size:17px}.bar{height:16px;border-radius:8px;background:var(--card2);overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,#d34bff,#4fd1ff);transition:width .6s}
+.pct{font-size:34px;font-weight:900;margin-top:10px}
+.btn{min-height:46px;border-radius:14px;border:1px solid var(--line);background:var(--card2);color:var(--ink);font:700 14px Montserrat,sans-serif;cursor:pointer;padding:0 12px;text-decoration:none;display:grid;place-items:center;text-align:center}
+.btn.gold{background:linear-gradient(135deg,#f2d27a,#c99a2e);color:#2a1d00;border:0}.btn.red{background:var(--red);border:0;color:#fff}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;margin-top:8px}
+.item{display:flex;gap:12px}.thumb{width:56px;height:96px;border-radius:10px;background:linear-gradient(160deg,#3a2bb0,#111);flex:none;display:grid;place-items:center;font-size:11px;color:var(--mut);overflow:hidden}.thumb img,.thumb video{width:100%;height:100%;object-fit:cover}
+.item h4{margin:2px 0 6px;font-size:16px}.badge{display:inline-block;font-size:12px;font-weight:700;padding:3px 10px;border-radius:10px;background:#3b3680;color:#fff}.badge.final{background:var(--green)}.badge.semakan{background:#a0491b}
+.meta{color:var(--mut);font-size:12px;margin-top:6px}
+.empty{color:var(--mut);text-align:center;padding:30px 10px}
+.st{color:var(--mut);font-size:13px;min-height:1.4em;text-align:center}
+nav{position:fixed;left:50%;bottom:10px;transform:translateX(-50%);width:min(540px,calc(100% - 20px));display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:#14123acc;backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:22px;padding:8px 4px}
+nav button{background:none;border:0;color:var(--mut);font:600 13px Montserrat,sans-serif;display:grid;justify-items:center;gap:4px;min-height:52px;cursor:pointer}
+nav button[aria-current=page]{color:#e58cff}nav svg{width:26px;height:26px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.hint{font-size:12px;color:var(--mut);margin:6px 0 0}
+@media(prefers-reduced-motion:no-preference){.clap{animation:bob 2.4s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-6px)}}}
+</style>
+</head>
+<body>
+<div class="app">
+<div class="hd"><div class="logo"><svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg></div><div><h1>Video Editor</h1><p>Video raw masuk, video siap keluar</p></div></div>
+<p class="st" id="st">Memuatkan…</p>
+
+<section id="p-editor">
+<div class="box">
+<p class="sec">🎬 Video raw</p>
+<div class="lbl">Tajuk / topik video</div><input id="title" placeholder="cth. Zakat emas hujung tahun">
+<div class="lbl">Link Google Drive (satu link satu baris)</div><textarea id="raw" placeholder="https://drive.google.com/file/d/…"></textarea>
+<p class="hint">Kongsi fail Drive sebagai “Anyone with the link”. Fail kecil (≤ 32 MB) boleh upload terus:</p>
+<input type="file" id="rawfile" accept="video/*" multiple style="margin-top:8px">
+<div class="lbl">B-roll untuk video ini</div><div class="chips" id="brpick"></div>
+<div class="lbl">Jumlah B-roll</div><select id="o-amount"><option>Tiada B-roll</option><option>Sikit B-roll</option><option selected>Sederhana</option><option>Banyak B-roll</option></select>
+</div>
+<div class="box" id="style"></div>
+<div class="box"><div class="lbl" style="margin-top:0">📝 Nota untuk editor (hook, CTA, ayat nak buang)</div><textarea id="notes" placeholder="cth. CTA: Isi BEG BIRU. Buang ayat 'caranya mudah saja'."></textarea></div>
+<button class="go" id="go">🚀 Start Create Video</button>
+<div class="box prog" id="prog"></div>
+</section>
+
+<section id="p-template" hidden>
+<div class="box"><p class="sec">💾 Simpan gaya semasa sebagai template</p><div class="two"><input id="tname" placeholder="Nama template"><button class="btn gold" id="tsave">Simpan</button></div></div>
+<div id="tlist"></div>
+</section>
+
+<section id="p-library" hidden>
+<div class="chips" id="ltabs" style="margin-bottom:14px"></div>
+<div id="lbody"></div>
+</section>
+
+<section id="p-setting" hidden>
+<div class="box"><p class="sec">⚙️ Cara sistem ini berfungsi</p>
+<ol style="margin:0;padding-left:20px;color:var(--mut)"><li>Isi video raw + pilih gaya, tekan <b>Start Create Video</b>. Job masuk barisan (status <b>Baru</b>).</li><li>Buka sesi Claude Code dan taip: <i>“Edit job baru dari Video Editor”</i>. Claude baca job ini, edit, dan kemas kini peratus di sini.</li><li>Preview dihantar untuk semakan. Tulis komen di kad video (Library → Hasil Video).</li><li>Bila final siap: video, cover TikTok/IG dan caption muncul di Library.</li></ol></div>
+<div class="box"><p class="sec">Tetapan lalai</p><div class="lbl">CTA lalai</div><input id="s-cta" placeholder="Tengok PIN VIDEO / Isi BEG BIRU"><div class="lbl">Tema</div><select id="s-theme"><option value="">Gelap</option><option value="light">Cerah</option></select><button class="btn gold" id="s-save" style="width:100%;margin-top:12px">Simpan tetapan</button></div>
+</div>
+</section>
+</div>
+
+<nav aria-label="Menu">
+<button data-p="editor" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></svg>Editor</button>
+<button data-p="template"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="4"/><rect x="7" y="7" width="4" height="4"/><rect x="13" y="7" width="4" height="4"/><rect x="7" y="13" width="4" height="4"/><rect x="13" y="13" width="4" height="4"/></svg>Template</button>
+<button data-p="library"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>Library</button>
+<button data-p="setting"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg>Setting</button>
+</nav>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safe=u=>/^https:\/\//.test(u||"")||/^\/_blob\//.test(u||"")?u:"";
+const lines=t=>t.split(/\s*\n\s*/).map(s=>s.trim()).filter(Boolean);
+const nid=p=>p+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+const st=$("st");
+const STAGE={baru:["Dalam barisan",0],edit:["Sedang diedit",40],preview:["Preview siap",70],semakan:["Menunggu semakan",80],final:["FINAL siap",100],posted:["Sudah posting",100]};
+// ---- style options (mapped to the Remotion engine in the repo) ----
+const OPT={
+ grade:{t:"🎨 Warna kulit",type:"chip",o:[["cool","Natural sejuk"],["asal","Asal"],["vivid","Vivid"]]},
+ bg:{t:"🏞️ Latar belakang (intro blur)",type:"bg",o:[["asal","Asal (bilik)","linear-gradient(160deg,#2b2a5a,#15143a)"],["blur","Blur lembut","linear-gradient(160deg,#7d6a5a,#3c3a52)"],["gelap","Gelap fokus","linear-gradient(160deg,#111,#2a2a2a)"],["emas","Kilau emas","linear-gradient(160deg,#c99a2e,#4a3500)"]]},
+ music:{t:"🎵 Muzik latar",type:"sel",o:[["bgm","Muzik latar asal"],["tiada","Tiada muzik"]]},
+ vol:{t:"🔉 Kuat muzik",type:"sel",o:[["0.5","Perlahan (disyorkan)"],["0.75","Sederhana"],["1","Kuat"]]},
+ intro:{t:"🎞️ Intro",type:"sel",o:[["title-focus","Tajuk + background blur"],["title","Tajuk sahaja"],["tiada","Tiada intro"]]},
+ font:{t:"🔤 Font utama (subtitle & tajuk)",type:"font",o:[["Montserrat","Montserrat Black","font:900 22px Montserrat;white-space:nowrap"],["Anton","Anton","font:30px Anton"],["Bebas Neue","Bebas Neue","font:34px 'Bebas Neue'"]]},
+ font2:{t:"✒️ Font kedua (perkataan penekanan)",type:"font2",o:[["DM Serif Display","DM Serif Italic","font:italic 28px 'DM Serif Display'"],["Playfair Display","Playfair Italic","font:italic 700 26px 'Playfair Display'"],["Lora","Lora Italic","font:italic 600 26px Lora"]]},
+ sub:{t:"💬 Gaya subtitle",type:"sub",o:[["kuning","Kuning TikTok"],["putih","Putih outline"],["dinamik","Dinamik emas"]]},
+ card:{t:"🟨 Warna kad / skrin formula",type:"sw",o:[["emas","#c99a2e"],["hijau","#1f9a4a"],["merah","#b3203e"],["biru","#2f5bd8"],["purple","#7c3aed"],["putih","#e9e9ee"]]}};
+const FX=["Tajuk intro animasi","Intro focus (background blur)","Punch-in zoom","Kad grafik (step, checklist, CTA)","B-roll potong ikut perkataan","Bunyi kesan lembut (auto)","Subtitle perkataan demi perkataan","Buang gagap & ayat berulang","Cover TikTok + Instagram","Caption TikTok/IG"];
+const DEF={grade:"cool",bg:"asal",music:"bgm",vol:"0.5",intro:"title-focus",font:"Montserrat",font2:"DM Serif Display",sub:"kuning",card:"emas",fx:FX.slice()};
+let S=JSON.parse(JSON.stringify(DEF));
+function drawStyle(){
+ let h='<p class="sec">🎨 Gaya video</p>';
+ const sels=Object.entries(OPT).filter(([,v])=>v.type==="sel");
+ for(const [k,v] of Object.entries(OPT)){
+  if(v.type==="sel"){continue}
+  h+=`<div class="lbl">${v.t}</div>`;
+  if(v.type==="chip")h+=`<div class="chips">${v.o.map(([id,l])=>`<button class="chip" data-k="${k}" data-v="${id}" aria-pressed="${S[k]===id}">${l}</button>`).join("")}</div>`;
+  if(v.type==="bg")h+=`<div class="sc">${v.o.map(([id,l,g])=>`<button class="tile" data-k="${k}" data-v="${id}" aria-pressed="${S[k]===id}" style="padding:6px"><div class="bg" style="background:${g}">${l}</div></button>`).join("")}</div>`;
+  if(v.type==="font")h+=`<div class="sc">${v.o.map(([id,l,f])=>`<button class="tile fnt" data-k="${k}" data-v="${id}" aria-pressed="${S[k]===id}"><b style="${f}">EMAS 999</b><small>${l}</small></button>`).join("")}</div>`;
+  if(v.type==="font2")h+=`<div class="sc">${v.o.map(([id,l,f])=>`<button class="tile fnt" data-k="${k}" data-v="${id}" aria-pressed="${S[k]===id}"><b style="${f}">simpan</b><small>${l}</small></button>`).join("")}</div>`;
+  if(v.type==="sub")h+=`<div class="sc">${v.o.map(([id,l])=>{const st=id==="kuning"?"color:#ffd400;-webkit-text-stroke:1px #000":id==="putih"?"color:#fff;-webkit-text-stroke:1px #000":"color:#fff";return `<button class="tile sub" data-k="${k}" data-v="${id}" aria-pressed="${S[k]===id}"><b style="font:900 22px ${S.font==="Montserrat"?"Montserrat":"'"+S.font+"'"};${st}">SIMPAN ${id==="dinamik"?'<span style="color:#e7c063">EMAS</span>':"EMAS"}</b><small style="color:#ddd">${l}</small></button>`}).join("")}</div>`;
+  if(v.type==="sw")h+=`<div class="chips">${v.o.map(([id,c])=>`<button class="tile sw" data-k="${k}" data-v="${id}" aria-pressed="${S[k]===id}" aria-label="${id}" style="background-color:${c}"></button>`).join("")}</div>`;
+  if(k==="bg")h+=`<div class="two">${sels.slice(0,2).map(([sk,sv])=>`<div><div class="lbl">${sv.t}</div><select data-sel="${sk}">${sv.o.map(([id,l])=>`<option value="${id}"${S[sk]===id?" selected":""}>${l}</option>`).join("")}</select></div>`).join("")}</div><div class="lbl">${OPT.intro.t}</div><select data-sel="intro">${OPT.intro.o.map(([id,l])=>`<option value="${id}"${S.intro===id?" selected":""}>${l}</option>`).join("")}</select><div class="lbl">🔊 Bunyi kesan</div><p class="hint" style="margin:0">Dipilih automatik dan lembut: whoosh untuk tukar babak, impact untuk hook & poin, ding untuk tick. Tiada bunyi meme.</p>`;
+ }
+ h+=`<div class="lbl">✨ Effect</div><details><summary>✨ ${S.fx.length} effect dipilih (tekan untuk ubah)</summary>${FX.map(f=>`<label class="ck"><input type="checkbox" data-fx="${esc(f)}"${S.fx.includes(f)?" checked":""}>${esc(f)}</label>`).join("")}</details>`;
+ $("style").innerHTML=h;
+}
+$("style").addEventListener("click",e=>{const b=e.target.closest("[data-k]");if(!b)return;S[b.dataset.k]=b.dataset.v;drawStyle()});
+$("style").addEventListener("change",e=>{const t=e.target;if(t.dataset.sel)S[t.dataset.sel]=t.value;if(t.dataset.fx){S.fx=[...$("style").querySelectorAll("[data-fx]:checked")].map(i=>i.dataset.fx);const s=$("style").querySelector("summary");if(s)s.textContent=`✨ ${S.fx.length} effect dipilih (tekan untuk ubah)`}});
+// ---- storage: shared db when available, else this browser only ----
+let db=null,assets=null;const data={jobs:[],broll:[],templates:[],media:[]};const subs={};
+const LS="ve-local";const loadLocal=()=>{try{return JSON.parse(localStorage.getItem(LS)||"{}")}catch{return{}}};
+function localPut(col,id,v){const all=loadLocal();all[col]=all[col]||{};if(v)all[col][id]=v;else delete all[col][id];try{localStorage.setItem(LS,JSON.stringify(all))}catch{}refreshLocal()}
+function refreshLocal(){const all=loadLocal();for(const c in data)data[c]=Object.entries(all[c]||{}).map(([id,v])=>({id,...v}));drawAll()}
+async function put(col,id,v){try{if(db){if(v)await db.doc(col+"/"+id).set(v);else await db.doc(col+"/"+id).delete()}else localPut(col,id,v);return true}catch(e){st.textContent="Gagal simpan: "+(e.message||e);return false}}
+const strip=o=>{const c={...o};delete c.id;return c};
+async function up(file){if(!assets)throw new Error("Upload hanya tersedia di claude.ai");if(file.size>32*1024*1024)throw new Error(file.name+" melebihi 32 MB, guna link Drive");const r=await assets.upload(file);return{id:r.id,url:r.url,name:file.name}}
+// ---- editor ----
+function drawPick(){$("brpick").innerHTML=data.broll.length?data.broll.map(b=>`<button class="chip" data-b="${esc(b.id)}" aria-pressed="${pickB.includes(b.id)}">${esc(b.name)}</button>`).join(""):'<span class="hint" style="margin:0">Belum ada B-roll. Tambah di Library → B-roll.</span>'}
+let pickB=[];
+$("brpick").addEventListener("click",e=>{const id=e.target.dataset.b;if(!id)return;pickB=pickB.includes(id)?pickB.filter(x=>x!==id):[...pickB,id];drawPick()});
+$("go").addEventListener("click",async()=>{
+ const raw=lines($("raw").value),files=[...$("rawfile").files];
+ if(!raw.length&&!files.length){st.textContent="Masukkan link Drive atau upload video raw dahulu.";$("raw").focus();return}
+ $("go").disabled=true;st.textContent="Menghantar…";
+ try{const ups=[];for(const f of files){st.textContent="Upload "+f.name+"…";ups.push(await up(f))}
+  const id=nid("j"),now=Date.now();
+  const ok=await put("jobs",id,{title:$("title").value.trim()||"Video tanpa tajuk",raw,rawAssets:ups,broll:pickB,amount:$("o-amount").value,settings:{...S,cta:SET.cta||""},notes:$("notes").value,status:"baru",vid:"",finalLink:"",finalAsset:"",coverTT:"",coverIG:"",caption:"",review:"",createdAt:now,updatedAt:now});
+  if(ok){lastJob=id;st.textContent="Job dihantar. Buka Claude dan taip: “Edit job baru dari Video Editor”.";$("raw").value="";$("rawfile").value="";$("title").value="";$("notes").value="";pickB=[];drawAll()}
+ }catch(e){st.textContent=e.message||String(e)}
+ $("go").disabled=false});
+let lastJob=null;
+function drawProg(){const j=data.jobs.find(x=>x.id===lastJob)||[...data.jobs].sort((a,b)=>(b.updatedAt||0)-(a.updatedAt||0))[0];
+ const [txt,p]=j?STAGE[j.status]||["",0]:["Sedia untuk edit. Pilih video raw dan B-roll di atas.",0];
+ $("prog").innerHTML=`<svg class="clap" width="150" height="96" viewBox="0 0 150 96"><ellipse cx="75" cy="60" rx="68" ry="20" fill="none" stroke="#7c5cff" stroke-width="3" opacity=".7"/><rect x="45" y="30" width="60" height="50" rx="8" fill="#2a2770" stroke="#8f86ff" stroke-width="2"/><path d="M68 44v22l18-11z" fill="#c9c2ff"/><g transform="rotate(-12 45 30)"><rect x="45" y="16" width="62" height="12" rx="2" fill="#fff"/><path d="M52 16l8 12M66 16l8 12M80 16l8 12M94 16l8 12" stroke="#222" stroke-width="5"/></g></svg>
+ <h3>${j?esc(j.title)+" — "+txt:txt}</h3><div class="bar"><i style="width:${p}%"></i></div><div class="pct">${p}%</div>`}
+// ---- templates ----
+$("tsave").addEventListener("click",async()=>{const n=$("tname").value.trim();if(!n){$("tname").focus();return}if(await put("templates",nid("t"),{name:n,settings:{...S},createdAt:Date.now()})){$("tname").value="";st.textContent="Template disimpan."}});
+function drawT(){$("tlist").innerHTML=data.templates.length?data.templates.map(t=>`<div class="box"><p class="sec">${esc(t.name)}</p><p class="meta">${esc([t.settings?.font,t.settings?.sub,t.settings?.card,(t.settings?.fx||[]).length+" effect"].join(" · "))}</p><div class="grid2"><button class="btn gold" data-use="${esc(t.id)}">Guna template</button><button class="btn red" data-tdel="${esc(t.id)}">Delete</button></div></div>`).join(""):'<div class="empty">Belum ada template. Pilih gaya di Editor, kemudian simpan di sini.</div>'}
+$("tlist").addEventListener("click",e=>{const u=e.target.dataset.use,d=e.target.dataset.tdel;if(u){S={...DEF,...data.templates.find(t=>t.id===u).settings};drawStyle();go("editor");st.textContent="Template digunakan."}if(d)confirm2(e.target,()=>put("templates",d,null))});
+function confirm2(b,fn){if(b.dataset.sure==="1")fn();else{b.dataset.sure="1";b.textContent="Tekan lagi"}}
+// ---- library ----
+const LT=[["hasil","🎬 Hasil Video"],["broll","🖼️ B-roll"],["music","🎵 Muzik"],["sfx","🔊 Sound Effect"]];let lt="hasil";
+function drawL(){$("ltabs").innerHTML=LT.map(([k,l])=>`<button class="chip" data-lt="${k}" aria-pressed="${lt===k}">${l}</button>`).join("");
+ let h="";
+ if(lt==="hasil"){const js=[...data.jobs].sort((a,b)=>(b.createdAt||0)-(a.createdAt||0));
+  h=js.length?js.map(j=>{const s=STAGE[j.status]||[j.status,0];const fin=safe(j.finalAsset?"/_blob/"+j.finalAsset:j.finalLink);const cov=safe(j.coverTT);
+   return `<div class="box"><div class="item"><div class="thumb">${cov?`<img src="${esc(cov)}" alt="">`:esc(j.vid||"raw")}</div><div style="flex:1"><h4>${esc(j.vid?j.vid+" · ":"")}${esc(j.title)}</h4><span class="badge ${esc(j.status)}">${esc(s[0])}</span><div class="meta">${new Date(j.createdAt||0).toLocaleString("ms-MY")} · ${(j.raw||[]).length+(j.rawAssets||[]).length} clip · ${(j.broll||[]).length} B-roll</div></div></div>
+   ${j.review?`<p class="hint">💬 ${esc(j.review)}</p>`:""}
+   <div class="grid3">${fin?`<a class="btn gold" href="${esc(fin)}" target="_blank" rel="noopener">⬇️ Video</a>`:`<span class="btn" style="opacity:.5">⬇️ Video</span>`}${cov?`<a class="btn" href="${esc(cov)}" target="_blank" rel="noopener">⬇️ Cover TT</a>`:`<span class="btn" style="opacity:.5">Cover TT</span>`}${safe(j.coverIG)?`<a class="btn" href="${esc(j.coverIG)}" target="_blank" rel="noopener">⬇️ Cover IG</a>`:`<span class="btn" style="opacity:.5">Cover IG</span>`}</div>
+   <div class="grid2"><button class="btn" data-cap="${esc(j.id)}"${j.caption?"":" disabled"}>📋 Copy caption</button><button class="btn" data-rev="${esc(j.id)}">💬 Komen semakan</button></div>
+   <div class="grid2"><button class="btn" data-ok="${esc(j.id)}">${j.status==="final"?"✅ Tanda sudah posting":"✅ Lulus → render final"}</button><button class="btn red" data-jdel="${esc(j.id)}">🗑️ Delete</button></div></div>`}).join(""):'<div class="empty">Belum ada video. Mula di tab Editor.</div>'}
+ else if(lt==="broll"){h=`<div class="box"><p class="sec">Tambah B-roll</p><input id="bn" placeholder="Nama, cth. Jongkong 100g dalam tangan"><div class="lbl">Link Drive</div><input id="bl" type="url" placeholder="https://drive.google.com/…"><div class="lbl">atau upload (≤ 32 MB)</div><input id="bf" type="file" accept="video/*,image/*"><button class="btn gold" id="badd" style="width:100%;margin-top:12px">Simpan B-roll</button></div>`+(data.broll.map(b=>{const u=safe(b.asset?"/_blob/"+b.asset:b.link);return `<div class="box"><div class="item"><div class="thumb">${b.asset?`<video src="${esc(u)}" muted playsinline preload="metadata"></video>`:"B-roll"}</div><div style="flex:1"><h4>${esc(b.name)}</h4><div class="meta">Digunakan dalam ${data.jobs.filter(j=>(j.broll||[]).includes(b.id)).length} video</div></div></div><div class="grid2">${u?`<a class="btn" href="${esc(u)}" target="_blank" rel="noopener">Buka</a>`:"<span></span>"}<button class="btn red" data-bdel="${esc(b.id)}">Delete</button></div></div>`}).join("")||'<div class="empty">Library B-roll kosong.</div>')}
+ else{const kind=lt;const items=data.media.filter(m=>m.kind===kind);
+  h=`<div class="box"><p class="sec">Tambah ${kind==="music"?"muzik":"sound effect"}</p><input id="mn" placeholder="Nama"><div class="lbl">Link atau upload audio</div><input id="ml" type="url" placeholder="https://…"><input id="mf" type="file" accept="audio/*" style="margin-top:8px"><button class="btn gold" id="madd" style="width:100%;margin-top:12px">Simpan</button></div>
+  <div class="box"><p class="sec">Sedia ada dalam projek</p><p class="meta">${kind==="music"?"bgm.mp3 — muzik latar asal (dikecilkan 50%)":"whoosh_impact, tech_slide, zoom_impact, impact_deep, sparkle, ding — dipilih automatik"}</p></div>`+items.map(m=>{const u=safe(m.asset?"/_blob/"+m.asset:m.link);return `<div class="box"><h4 style="margin:0 0 8px">${esc(m.name)}</h4>${m.asset?`<audio controls src="${esc(u)}" style="width:100%"></audio>`:u?`<a class="btn" href="${esc(u)}" target="_blank" rel="noopener">Buka</a>`:""}<button class="btn red" data-mdel="${esc(m.id)}" style="width:100%;margin-top:8px">Delete</button></div>`}).join("")}
+ $("lbody").innerHTML=h}
+$("ltabs").addEventListener("click",e=>{const k=e.target.dataset.lt;if(k){lt=k;drawL()}});
+$("lbody").addEventListener("click",async e=>{const t=e.target.closest("button");if(!t)return;const d=t.dataset;
+ if(d.cap){const j=data.jobs.find(x=>x.id===d.cap);try{await navigator.clipboard.writeText(j.caption);st.textContent="Caption disalin."}catch{st.textContent="Tidak dapat menyalin. Tekan lama pada caption."}}
+ if(d.rev){const j=data.jobs.find(x=>x.id===d.rev);const box=document.createElement("div");box.innerHTML=`<textarea placeholder="cth. 0.27 buang bunyi pelik">${esc(j.review||"")}</textarea><button class="btn gold" style="width:100%;margin-top:8px">Hantar komen</button>`;t.closest(".box").append(box);box.querySelector("button").onclick=()=>put("jobs",j.id,{...strip(j),review:box.querySelector("textarea").value,status:"semakan",updatedAt:Date.now()});t.disabled=true}
+ if(d.ok){const j=data.jobs.find(x=>x.id===d.ok);put("jobs",j.id,{...strip(j),status:j.status==="final"?"posted":"semakan",review:j.status==="final"?j.review:"LULUS — render final",updatedAt:Date.now()})}
+ if(d.jdel)confirm2(t,()=>put("jobs",d.jdel,null));
+ if(d.bdel)confirm2(t,()=>put("broll",d.bdel,null));
+ if(d.mdel)confirm2(t,()=>put("media",d.mdel,null));
+ if(t.id==="badd"||t.id==="madd"){const isB=t.id==="badd";const n=$(isB?"bn":"mn").value.trim(),l=$(isB?"bl":"ml").value.trim(),f=$(isB?"bf":"mf").files[0];
+  if(!n||(!l&&!f)){st.textContent="Isi nama dan link atau fail.";return}
+  t.disabled=true;try{const a=f?await up(f):null;await put(isB?"broll":"media",nid(isB?"b":"m"),{name:n,link:l,asset:a?a.id:"",kind:isB?"broll":lt,createdAt:Date.now()});st.textContent="Disimpan."}catch(err){st.textContent=err.message||String(err)}t.disabled=false}});
+// ---- settings ----
+let SET={};try{SET=JSON.parse(localStorage.getItem("ve-set")||"{}")}catch{}
+const applyTheme=()=>{if(SET.theme)document.documentElement.dataset.theme=SET.theme;else delete document.documentElement.dataset.theme};
+$("s-cta").value=SET.cta||"";$("s-theme").value=SET.theme||"";applyTheme();
+$("s-save").addEventListener("click",()=>{SET={cta:$("s-cta").value.trim(),theme:$("s-theme").value};try{localStorage.setItem("ve-set",JSON.stringify(SET))}catch{}applyTheme();st.textContent="Tetapan disimpan."});
+// ---- nav ----
+function go(p){for(const b of document.querySelectorAll("nav button"))b.toggleAttribute("aria-current",b.dataset.p===p),b.dataset.p===p&&b.setAttribute("aria-current","page");for(const s of ["editor","template","library","setting"])$("p-"+s).hidden=s!==p;scrollTo(0,0)}
+document.querySelector("nav").addEventListener("click",e=>{const b=e.target.closest("button");if(b)go(b.dataset.p)});
+function drawAll(){drawPick();drawProg();drawT();drawL()}
+drawStyle();refreshLocal();
+const timer=setTimeout(()=>{if(!db)st.textContent="Mod tempatan: data disimpan dalam pelayar ini sahaja."},10000);
+if(window.claude&&claude.use){
+ claude.use("assets").then(a=>{assets=a}).catch(()=>{});
+ claude.use("db").then(d=>{if(!d){clearTimeout(timer);st.textContent="Mod tempatan: log masuk ke claude.ai untuk simpan ke cloud.";return}db=d;
+  for(const c of Object.keys(data))d.collection(c).onSnapshot(s=>{clearTimeout(timer);data[c]=s.docs.map(x=>({id:x.id,...x.data()}));st.textContent="";drawAll()},err=>{clearTimeout(timer);st.textContent="Ralat: "+(err.message||err)});
+ }).catch(()=>{clearTimeout(timer);st.textContent="Mod tempatan: data disimpan dalam pelayar ini sahaja."});
+}else{clearTimeout(timer);st.textContent="Mod tempatan: data disimpan dalam pelayar ini sahaja."}
+}
+</script>
+</body>
+</html>
