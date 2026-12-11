@@ -44,15 +44,1072 @@
  "boundary": "aligned",
  "words": "data/v35/words_aligned.json",
  "start_word": 0,
- "end_word": -1,
- "cuts": [],
+ "end_word": 3650,
+ "cuts": [
+  [
+   0,
+   3,
+   "Untuk recording. Okey. So",
+   "words"
+  ],
+  [
+   22,
+   22,
+   "So",
+   "words"
+  ],
+  [
+   50,
+   50,
+   "Okey.",
+   "words"
+  ],
+  [
+   64,
+   64,
+   "Okey.",
+   "words"
+  ],
+  [
+   72,
+   72,
+   "Okey.",
+   "words"
+  ],
+  [
+   86,
+   86,
+   "Okey.",
+   "words"
+  ],
+  [
+   122,
+   122,
+   "So",
+   "words"
+  ],
+  [
+   137,
+   137,
+   "Okey",
+   "words"
+  ],
+  [
+   163,
+   163,
+   "Alright.",
+   "words"
+  ],
+  [
+   169,
+   192,
+   "Ya. Okey, cikgu KKD boleh nampak ke slag saya? Okey, cikgu KKD boleh nampak ke slag saya? Okey jap saya buka full screen. Okey",
+   "words"
+  ],
+  [
+   199,
+   200,
+   "Okey so",
+   "words"
+  ],
+  [
+   219,
+   219,
+   "So",
+   "words"
+  ],
+  [
+   227,
+   227,
+   "So",
+   "words"
+  ],
+  [
+   241,
+   242,
+   "Okay. So",
+   "words"
+  ],
+  [
+   268,
+   268,
+   "So",
+   "words"
+  ],
+  [
+   287,
+   287,
+   "So",
+   "words"
+  ],
+  [
+   296,
+   297,
+   "Alright, so",
+   "words"
+  ],
+  [
+   335,
+   335,
+   "So,",
+   "words"
+  ],
+  [
+   363,
+   364,
+   "Alright. So,",
+   "words"
+  ],
+  [
+   376,
+   376,
+   "So,",
+   "words"
+  ],
+  [
+   453,
+   453,
+   "So",
+   "words"
+  ],
+  [
+   462,
+   462,
+   "Okay",
+   "words"
+  ],
+  [
+   483,
+   483,
+   "So",
+   "words"
+  ],
+  [
+   497,
+   497,
+   "So",
+   "words"
+  ],
+  [
+   523,
+   524,
+   "Alright, so",
+   "words"
+  ],
+  [
+   546,
+   546,
+   "Okay,",
+   "words"
+  ],
+  [
+   564,
+   567,
+   "Okey, 1000 penyimpan emas.",
+   "words"
+  ],
+  [
+   575,
+   575,
+   "Okey,",
+   "words"
+  ],
+  [
+   600,
+   600,
+   "Okey,",
+   "words"
+  ],
+  [
+   605,
+   605,
+   "Okey,",
+   "words"
+  ],
+  [
+   639,
+   639,
+   "Okay.",
+   "words"
+  ],
+  [
+   666,
+   666,
+   "So",
+   "words"
+  ],
+  [
+   681,
+   682,
+   "Alright. So.",
+   "words"
+  ],
+  [
+   719,
+   719,
+   "So",
+   "words"
+  ],
+  [
+   726,
+   726,
+   "Okay",
+   "words"
+  ],
+  [
+   767,
+   767,
+   "So",
+   "words"
+  ],
+  [
+   786,
+   786,
+   "Okay,",
+   "words"
+  ],
+  [
+   795,
+   795,
+   "Okay,",
+   "words"
+  ],
+  [
+   822,
+   822,
+   "Alright?",
+   "words"
+  ],
+  [
+   842,
+   842,
+   "Haa,",
+   "words"
+  ],
+  [
+   844,
+   844,
+   "monthly",
+   "words"
+  ],
+  [
+   850,
+   851,
+   "Okay So,",
+   "words"
+  ],
+  [
+   859,
+   859,
+   "Okay,",
+   "words"
+  ],
+  [
+   875,
+   876,
+   "Okay Okay",
+   "words"
+  ],
+  [
+   884,
+   884,
+   "Okey,",
+   "words"
+  ],
+  [
+   907,
+   908,
+   "hanya kata...",
+   "words"
+  ],
+  [
+   914,
+   914,
+   "Okay",
+   "words"
+  ],
+  [
+   942,
+   942,
+   "Okay",
+   "words"
+  ],
+  [
+   952,
+   952,
+   "Okay",
+   "words"
+  ],
+  [
+   963,
+   963,
+   "Okay.",
+   "words"
+  ],
+  [
+   1012,
+   1012,
+   "Okay.",
+   "words"
+  ],
+  [
+   1025,
+   1026,
+   "Alright So",
+   "words"
+  ],
+  [
+   1039,
+   1039,
+   "Okay",
+   "words"
+  ],
+  [
+   1046,
+   1046,
+   "So",
+   "words"
+  ],
+  [
+   1054,
+   1054,
+   "Err",
+   "words"
+  ],
+  [
+   1070,
+   1075,
+   "Ok, sekitar 4 tahun, eh sorry,",
+   "words"
+  ],
+  [
+   1083,
+   1083,
+   "Alright,",
+   "words"
+  ],
+  [
+   1262,
+   1262,
+   "Okay",
+   "words"
+  ],
+  [
+   1277,
+   1277,
+   "Okay",
+   "words"
+  ],
+  [
+   1309,
+   1309,
+   "So",
+   "words"
+  ],
+  [
+   1312,
+   1312,
+   "Okay",
+   "words"
+  ],
+  [
+   1345,
+   1346,
+   "Alright, so",
+   "words"
+  ],
+  [
+   1405,
+   1405,
+   "So",
+   "words"
+  ],
+  [
+   1447,
+   1447,
+   "So",
+   "words"
+  ],
+  [
+   1466,
+   1466,
+   "So",
+   "words"
+  ],
+  [
+   1568,
+   1568,
+   "So,",
+   "words"
+  ],
+  [
+   1592,
+   1592,
+   "Okay.",
+   "words"
+  ],
+  [
+   1616,
+   1616,
+   "Okey.",
+   "words"
+  ],
+  [
+   1637,
+   1637,
+   "Okey.",
+   "words"
+  ],
+  [
+   1722,
+   1722,
+   "Okey,",
+   "words"
+  ],
+  [
+   1747,
+   1747,
+   "Okey,",
+   "words"
+  ],
+  [
+   1772,
+   1773,
+   "Okey? Alright,",
+   "words"
+  ],
+  [
+   1821,
+   1824,
+   "Okay Beban dia hidup",
+   "words"
+  ],
+  [
+   1835,
+   1835,
+   "Okay",
+   "words"
+  ],
+  [
+   1866,
+   1867,
+   "Okay. So",
+   "words"
+  ],
+  [
+   1872,
+   1872,
+   "Okay.",
+   "words"
+  ],
+  [
+   1890,
+   1892,
+   "Alright. Okay. So",
+   "words"
+  ],
+  [
+   1902,
+   1902,
+   "Okay.",
+   "words"
+  ],
+  [
+   1907,
+   1907,
+   "Err.",
+   "words"
+  ],
+  [
+   1916,
+   1917,
+   "Alright. So,",
+   "words"
+  ],
+  [
+   1951,
+   1951,
+   "Okey,",
+   "words"
+  ],
+  [
+   1977,
+   1977,
+   "So,",
+   "words"
+  ],
+  [
+   2008,
+   2009,
+   "Okey, so",
+   "words"
+  ],
+  [
+   2035,
+   2036,
+   "Alright, so",
+   "words"
+  ],
+  [
+   2066,
+   2066,
+   "So",
+   "words"
+  ],
+  [
+   2073,
+   2073,
+   "So",
+   "words"
+  ],
+  [
+   2079,
+   2079,
+   "Okey,",
+   "words"
+  ],
+  [
+   2089,
+   2089,
+   "So,",
+   "words"
+  ],
+  [
+   2097,
+   2097,
+   "Okey,",
+   "words"
+  ],
+  [
+   2127,
+   2127,
+   "Ok,",
+   "words"
+  ],
+  [
+   2135,
+   2135,
+   "Ok,",
+   "words"
+  ],
+  [
+   2156,
+   2156,
+   "Ok,",
+   "words"
+  ],
+  [
+   2197,
+   2197,
+   "So,",
+   "words"
+  ],
+  [
+   2202,
+   2202,
+   "Okay,",
+   "words"
+  ],
+  [
+   2209,
+   2210,
+   "Ok, so",
+   "words"
+  ],
+  [
+   2248,
+   2249,
+   "Alright, so",
+   "words"
+  ],
+  [
+   2253,
+   2253,
+   "Ok,",
+   "words"
+  ],
+  [
+   2266,
+   2266,
+   "Okey.",
+   "words"
+  ],
+  [
+   2279,
+   2279,
+   "Okey.",
+   "words"
+  ],
+  [
+   2281,
+   2281,
+   "Okey.",
+   "words"
+  ],
+  [
+   2284,
+   2284,
+   "Okey.",
+   "words"
+  ],
+  [
+   2297,
+   2297,
+   "Okey.",
+   "words"
+  ],
+  [
+   2303,
+   2307,
+   "Okey. Yang nombor apa? Empat.",
+   "words"
+  ],
+  [
+   2342,
+   2342,
+   "Okey.",
+   "words"
+  ],
+  [
+   2353,
+   2353,
+   "Okey.",
+   "words"
+  ],
+  [
+   2383,
+   2383,
+   "Okey.",
+   "words"
+  ],
+  [
+   2394,
+   2394,
+   "Okey.",
+   "words"
+  ],
+  [
+   2404,
+   2404,
+   "So",
+   "words"
+  ],
+  [
+   2407,
+   2407,
+   "eh",
+   "words"
+  ],
+  [
+   2418,
+   2418,
+   "So",
+   "words"
+  ],
+  [
+   2437,
+   2438,
+   "Alright. So,",
+   "words"
+  ],
+  [
+   2450,
+   2450,
+   "ok,",
+   "words"
+  ],
+  [
+   2491,
+   2491,
+   "ok,",
+   "words"
+  ],
+  [
+   2512,
+   2512,
+   "ok,",
+   "words"
+  ],
+  [
+   2519,
+   2519,
+   "ok,",
+   "words"
+  ],
+  [
+   2538,
+   2540,
+   "ni, ni, ni,",
+   "words"
+  ],
+  [
+   2554,
+   2555,
+   "Alright? So,",
+   "words"
+  ],
+  [
+   2562,
+   2562,
+   "Okay?",
+   "words"
+  ],
+  [
+   2570,
+   2571,
+   "Alright? So,",
+   "words"
+  ],
+  [
+   2613,
+   2613,
+   "Okey.",
+   "words"
+  ],
+  [
+   2617,
+   2619,
+   "setiap hari, sorry",
+   "words"
+  ],
+  [
+   2625,
+   2625,
+   "Okey.",
+   "words"
+  ],
+  [
+   2645,
+   2672,
+   "Ok dan yang ketiga training wajib adalah setahun sekali Ok semenggu sekali ahad malam Sebulan sekali Menggu pertama dengan menggu ke empat Start off line semua sekali dan",
+   "words"
+  ],
+  [
+   2681,
+   2681,
+   "Okay.",
+   "words"
+  ],
+  [
+   2686,
+   2686,
+   "Okay.",
+   "words"
+  ],
+  [
+   2714,
+   2715,
+   "Alright. So...",
+   "words"
+  ],
+  [
+   2728,
+   2728,
+   "Okay,",
+   "words"
+  ],
+  [
+   2752,
+   2752,
+   "Okay,",
+   "words"
+  ],
+  [
+   2770,
+   2770,
+   "Okay,",
+   "words"
+  ],
+  [
+   2801,
+   2802,
+   "Alright, so",
+   "words"
+  ],
+  [
+   2820,
+   2822,
+   "Okay, last conference,",
+   "words"
+  ],
+  [
+   2827,
+   2827,
+   "So",
+   "words"
+  ],
+  [
+   2844,
+   2844,
+   "Okey",
+   "words"
+  ],
+  [
+   2857,
+   2857,
+   "Okey",
+   "words"
+  ],
+  [
+   2876,
+   2878,
+   "Okey. Alright. So,",
+   "words"
+  ],
+  [
+   2888,
+   2889,
+   "Alright. So,",
+   "words"
+  ],
+  [
+   2905,
+   2906,
+   "Alright. So,",
+   "words"
+  ],
+  [
+   2918,
+   2921,
+   "Alright. Okay. Alright. So",
+   "words"
+  ],
+  [
+   2989,
+   2989,
+   "ok,",
+   "words"
+  ],
+  [
+   3015,
+   3015,
+   "ok,",
+   "words"
+  ],
+  [
+   3037,
+   3037,
+   "ok",
+   "words"
+  ],
+  [
+   3039,
+   3039,
+   "RM30,000,",
+   "words"
+  ],
+  [
+   3085,
+   3085,
+   "Okay",
+   "words"
+  ],
+  [
+   3102,
+   3102,
+   "Okay",
+   "words"
+  ],
+  [
+   3123,
+   3123,
+   "Okay",
+   "words"
+  ],
+  [
+   3128,
+   3128,
+   "kan",
+   "words"
+  ],
+  [
+   3135,
+   3136,
+   "Okay So",
+   "words"
+  ],
+  [
+   3157,
+   3162,
+   "Okay yang tu Satu gram Okay",
+   "words"
+  ],
+  [
+   3175,
+   3175,
+   "Okey,",
+   "words"
+  ],
+  [
+   3186,
+   3186,
+   "Okey,",
+   "words"
+  ],
+  [
+   3214,
+   3214,
+   "Okey,",
+   "words"
+  ],
+  [
+   3222,
+   3222,
+   "So,",
+   "words"
+  ],
+  [
+   3255,
+   3258,
+   "tim Tim Cikgu Azmi",
+   "words"
+  ],
+  [
+   3265,
+   3265,
+   "So",
+   "words"
+  ],
+  [
+   3275,
+   3276,
+   "NDO physical",
+   "words"
+  ],
+  [
+   3372,
+   3372,
+   "so",
+   "words"
+  ],
+  [
+   3389,
+   3390,
+   "Okay. So",
+   "words"
+  ],
+  [
+   3403,
+   3403,
+   "bulan",
+   "words"
+  ],
+  [
+   3406,
+   3406,
+   "bulan",
+   "words"
+  ],
+  [
+   3416,
+   3420,
+   "Okay 2 hari bulan 1.",
+   "words"
+  ],
+  [
+   3445,
+   3446,
+   "online Online",
+   "words"
+  ],
+  [
+   3449,
+   3454,
+   "8 sampai pukul 5 lah 5.30",
+   "words"
+  ],
+  [
+   3465,
+   3465,
+   "So,",
+   "words"
+  ],
+  [
+   3474,
+   3474,
+   "So,",
+   "words"
+  ],
+  [
+   3507,
+   3507,
+   "Okay,",
+   "words"
+  ],
+  [
+   3525,
+   3525,
+   "okay",
+   "words"
+  ],
+  [
+   3545,
+   3545,
+   "Okey",
+   "words"
+  ],
+  [
+   3554,
+   3554,
+   "Okey",
+   "words"
+  ],
+  [
+   3559,
+   3559,
+   "Okey",
+   "words"
+  ],
+  [
+   3580,
+   3580,
+   "Ok,",
+   "words"
+  ],
+  [
+   3602,
+   3602,
+   "Ha",
+   "words"
+  ],
+  [
+   3608,
+   3608,
+   "Ok,",
+   "words"
+  ],
+  [
+   3619,
+   3619,
+   "Ok,",
+   "words"
+  ],
+  [
+   3629,
+   3633,
+   "melalui mulut mentor lah ok,",
+   "words"
+  ],
+  [
+   3638,
+   3638,
+   "ok,",
+   "words"
+  ],
+  [
+   3645,
+   3645,
+   "ok,",
+   "words"
+  ]
+ ],
  "fixes": [
   [
    "\\bsimpan mas\\b",
    "simpan emas"
   ],
   [
-   "\\bpublic go(al|od|ld)?\\b",
+   "\\bpublic (go(al|od|ld)?s?|ghost)\\b",
    "Public Gold"
   ],
   [
@@ -60,9 +1117,100 @@
    "G100"
   ],
   [
-   "\\bpublic gold\\b",
-   "Public Gold"
+   "\\bRM1\\.1 juta\\b",
+   "1.1 juta"
+  ],
+  [
+   "\\b2\\.4 bulan\\b",
+   "24 bulan"
+  ],
+  [
+   "\\bkaya dengan emas\\b",
+   "Kaya Dengan Emas"
+  ],
+  [
+   "\\bsemenggu\\b",
+   "seminggu"
+  ],
+  [
+   "\\bmenggu\\b",
+   "minggu"
+  ],
+  [
+   "\\bslag\\b",
+   "slide"
   ]
  ],
- "word_fix": {}
+ "word_fix": {
+  "136": "Khairi.",
+  "145": "Public",
+  "146": "Gold",
+  "151": "G100",
+  "152": "",
+  "161": "menabung",
+  "197": "slide",
+  "193": "cikgu",
+  "226": "Izzat Farhan.",
+  "252": "penyimpan",
+  "329": "emas",
+  "338": "Khairi",
+  "379": "G100?",
+  "380": "G100",
+  "450": "Sebulan",
+  "487": "G100",
+  "595": "dinar",
+  "611": "Menabung",
+  "861": "Tuan",
+  "882": "suri",
+  "930": "duduk",
+  "1045": "jururawat",
+  "1049": "jururawat",
+  "1059": "jururawat,",
+  "1168": "Public",
+  "1169": "Gold",
+  "1188": "Public",
+  "1189": "Gold",
+  "1198": "Public",
+  "1199": "Gold",
+  "1206": "Public",
+  "1207": "Gold",
+  "1240": "Suri rumah",
+  "1394": "seorang",
+  "1641": "thalassemia",
+  "1920": "hakiki dealer.",
+  "2049": "Zulkifli",
+  "2050": "Syafiee",
+  "2083": "dealer,",
+  "2213": "G100",
+  "2586": "PLT.",
+  "2638": "seminggu",
+  "2719": "training",
+  "2754": "Wealth",
+  "2755": "Card",
+  "2818": "3,000",
+  "2825": "2,800",
+  "2842": "MITEC",
+  "2925": "Khairi",
+  "3033": "Public",
+  "3034": "Gold",
+  "3125": "Khairi",
+  "3239": "Khairi?",
+  "3290": "emas",
+  "3292": "Muar",
+  "3314": "Muar",
+  "3528": "Khairi",
+  "3551": "Khairi",
+  "3575": "Khairi",
+  "44": "menjana",
+  "93": "mana saya",
+  "289": "tahun",
+  "712": "trip",
+  "1091": "Public Gold",
+  "1217": "kewangan",
+  "2323": "selaku",
+  "3139": "bawakan",
+  "3192": "Public",
+  "3597": "Kiranya",
+  "3604": "kiranya"
+ }
 }
