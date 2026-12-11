@@ -1,0 +1,68 @@
+{
+ "fps": 25,
+ "silence_db": -50,
+ "max_pause": 0.28,
+ "pause_head": 0.1,
+ "pause_tail": 0.12,
+ "layout": [
+  [
+   0,
+   67.72,
+   "head"
+  ],
+  [
+   67.72,
+   1193.84,
+   "share"
+  ],
+  [
+   1193.84,
+   99999,
+   "head"
+  ]
+ ],
+ "head_crop": [
+  2736,
+  1538,
+  0,
+  142
+ ],
+ "share_crop": [
+  2736,
+  1668,
+  0,
+  12
+ ],
+ "style": {
+  "font": "Liberation Sans",
+  "size": 58,
+  "outline": 3.5,
+  "shadow": 1.5,
+  "margin_v": 56
+ },
+ "max_chars": 44,
+ "boundary": "aligned",
+ "words": "data/v35/words_aligned.json",
+ "start_word": 0,
+ "end_word": -1,
+ "cuts": [],
+ "fixes": [
+  [
+   "\\bsimpan mas\\b",
+   "simpan emas"
+  ],
+  [
+   "\\bpublic go(al|od|ld)?\\b",
+   "Public Gold"
+  ],
+  [
+   "\\bG ?100\\b",
+   "G100"
+  ],
+  [
+   "\\bpublic gold\\b",
+   "Public Gold"
+  ]
+ ],
+ "word_fix": {}
+}
