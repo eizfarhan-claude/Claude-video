@@ -1,0 +1,22 @@
+{
+ "id": "v35",
+ "title": "Emas tiada dividen",
+ "ranges": [
+  ["hook", "1.44!", "4.98!"],
+  ["soalan", "5.04!", "9.74!"],
+  ["tahu", "17.62!", "25.12!"],
+  ["nilai", "25.38!", "29.74!"],
+  ["bisnes", "29.96!", "36.94!"],
+  ["kaya", "37.02!", "41.78!"],
+  ["fungsi", "51.44!", "56.08!"],
+  ["selamat", "56.12!", "57.40!"],
+  ["selamat", "71.44!", "77.72!"],
+  ["asb", "102.24!", "108.38!"],
+  ["akhir", "108.38!", "119.30!"],
+  ["cta", "119.34!", "127.80!"]
+ ],
+ "cuts": [],
+ "fix": {"ESB": "ASB", "ASP": "ASB", "SB": "ASB", "sifat": "simpan", "simpak": "simpan", "melekapi": "melengkapi", "matuang": "mata wang", "babyroo": "BEG BIRU"},
+ "drop": [],
+ "pad_out": 0.24
+}

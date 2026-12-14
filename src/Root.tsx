@@ -24,6 +24,8 @@ import {ChecklistDisember, v25} from './videos/v25';
 import {AkaunGap, v26} from './videos/v26';
 import {ZakatEmas, v27} from './videos/v27';
 import {DividenAsb, v28} from './videos/v28';
+import {SeratusVsSepuluh, v34} from './videos/v34';
+import {EmasTiadaDividen, v35} from './videos/v35';
 
 const defaults: EditProps = {preview: false, showSafeZones: false, hq: false};
 const common = {width: 1080, height: 1920, fps: 30, defaultProps: defaults};
@@ -53,5 +55,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="AkaunGap" component={AkaunGap} durationInFrames={v26.tl.total} {...common} />
     <Composition id="ZakatEmas" component={ZakatEmas} durationInFrames={v27.tl.total} {...common} />
     <Composition id="DividenAsb" component={DividenAsb} durationInFrames={v28.tl.total} {...common} />
+    <Composition id="SeratusVsSepuluh" component={SeratusVsSepuluh} durationInFrames={v34.tl.total} {...common} />
+    <Composition id="EmasTiadaDividen" component={EmasTiadaDividen} durationInFrames={v35.tl.total} {...common} />
   </>
 );
