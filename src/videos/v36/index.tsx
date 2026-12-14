@@ -119,5 +119,6 @@ export const v36: VideoDef = {
   zoom: {hook: [1.0], tetap: [1.07], ramai: [1.0, 1.06], hari: [1.07], satu: [1.0, 1.06], dua: [1.0, 1.07], pesan: [1.0, 1.06, 1.0], akhir: [1.0], outro: [1.06]},
   music: {file: 'bgm.mp3', startAt: 90, gain: 0.5},
   focus: {to: E('hook') + 0.15},
+  smooth: 5,
 };
 export const EmasTiadaIncome: React.FC<EditProps> = (p) => <Edit def={v36} {...p} />;

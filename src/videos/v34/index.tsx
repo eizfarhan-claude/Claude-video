@@ -21,6 +21,7 @@ const M = {
   paling: at('satu', 'paling'),
   sebabnya: at('satu', 'sebabnya'),
   spread: at('satu', 'spread'),
+  dan: at('satu', 'dan'),
   dua: S('dua'),
   jualD: at('dua', 'jual'),
   cadangan: at('dua', 'cadangan'),
@@ -100,8 +101,8 @@ const SFX: Sfx[] = [
 
 // owner's B-roll: 100 g bar on 'paling baik adalah beli 100 gram sekeping', 10 g card on 'kumpul 10 gram 10 keping'
 const BROLL: {src: string; from: number; to: number; srcStart: number}[] = [
-  {src: 'v34/broll/g100.mp4', from: M.paling, to: M.sebabnya - 0.05, srcStart: 0.3},
-  {src: 'v34/broll/g10.mp4', from: M.kumpul, to: M.ataupun1 + 0.6, srcStart: 0.3},
+  {src: 'v34/broll/g100.mp4', from: M.paling, to: M.dan - 0.05, srcStart: 0.3},
+  {src: 'v34/broll/g10.mp4', from: M.kumpul, to: M.supaya - 0.1, srcStart: 0.3},
 ];
 
 const Overlays: React.FC<{hq: boolean}> = () => (
@@ -119,5 +120,6 @@ export const v34: VideoDef = {
   zoom: {hook: [1.0], soalan: [1.07], jawab: [1.0, 1.06], satu: [1.0, 1.07], dua: [1.0, 1.06, 1.0], pilih: [1.0, 1.07], cta: [1.0]},
   music: {file: 'bgm.mp3', startAt: 60, gain: 0.5},
   focus: {to: E('hook') + 0.15},
+  smooth: 5,
 };
 export const SeratusVsSepuluh: React.FC<EditProps> = (p) => <Edit def={v34} {...p} />;

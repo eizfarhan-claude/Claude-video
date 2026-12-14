@@ -16,12 +16,15 @@ export type VideoDef = {
   music: {file: string; startAt: number; gain?: number};  // gain scales the ducked bed (default 1)
   /** intro "focus": background blurs, speaker (cut-out from public/<id>/fg/<srcFrame>.webp) pushes forward. Output seconds. */
   focus?: {to: number};
+  /** smooth jump cuts (owner v34/v36 "smoothkan audio dan video antara cutting"): N-frame video cross-dissolve +
+   *  audio crossfade, made by letting the previous clip's source run on for N frames under the new clip. */
+  smooth?: number;
 };
 
 export type EditProps = {preview: boolean; showSafeZones: boolean; hq?: boolean};
 
 /* camera: per-cut zoom + punch-ins. Origin on the face, max 1.16 → face never cropped/covered. */
-const ClipVideo: React.FC<{def: VideoDef; clip: Clip; idx: number; hq: boolean}> = ({def, clip, idx, hq}) => {
+const ClipVideo: React.FC<{def: VideoDef; clip: Clip; idx: number; hq: boolean; noFocus?: boolean}> = ({def, clip, idx, hq, noFocus}) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
   const clips = def.tl.edl.clips;
@@ -35,7 +38,7 @@ const ClipVideo: React.FC<{def: VideoDef; clip: Clip; idx: number; hq: boolean}>
     const s = spring({frame: g - p, fps, config: {damping: 9, stiffness: 160, mass: 0.6}});
     return acc + 0.06 * s * interpolate(g - p, [18, 40], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
   }, 0);
-  const focusEnd = def.focus ? sec(def.focus.to) : -1;
+  const focusEnd = def.focus && !noFocus ? sec(def.focus.to) : -1;
   const focusK = g < focusEnd
     ? interpolate(g, [0, 8, focusEnd - 10, focusEnd], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.inOut(Easing.cubic)})
     : 0;
@@ -52,6 +55,13 @@ const ClipVideo: React.FC<{def: VideoDef; clip: Clip; idx: number; hq: boolean}>
       )}
     </AbsoluteFill>
   );
+};
+
+/** renders children (a clip continued past its end) fading out over `frames` after `offset` */
+const XfadeLayer: React.FC<{frames: number; offset: number; children: React.ReactNode}> = ({frames, offset, children}) => {
+  const f = useCurrentFrame() - offset;
+  if (f >= frames) return null;
+  return <AbsoluteFill style={{opacity: interpolate(f, [0, frames], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.inOut(Easing.quad)})}}>{children}</AbsoluteFill>;
 };
 
 // 2-frame fades only on real jump cuts; clips that continue the source seamlessly (section splits) are not faded
@@ -96,12 +106,33 @@ export const Edit: React.FC<EditProps & {def: VideoDef}> = ({def, preview, showS
   const clips = def.tl.edl.clips;
   const total = def.tl.total;
   const {Overlays} = def;
+  const xf = def.smooth ?? 0;
+  const jump = (i: number) => i > 0 && !joined(clips[i - 1], clips[i]) && clips[i - 1].durationInFrames > xf && clips[i].durationInFrames > xf;
   return (
     <AbsoluteFill style={{backgroundColor: 'black'}}>
       {clips.map((c, i) => (
         <Sequence key={i} from={c.outFrom} durationInFrames={i === clips.length - 1 ? total - c.outFrom : c.durationInFrames}>
           <ClipVideo def={def} clip={c} idx={i} hq={hq} />
-          <Audio src={staticFile(`${def.id}/source/voice.wav`)} startFrom={c.srcFrom} endAt={c.srcFrom + c.durationInFrames} volume={(f) => edgeFade(f, c.durationInFrames, !joined(clips[i - 1], c), !joined(c, clips[i + 1]))} />
+          {xf > 0 && jump(i) && (
+            <>
+              {/* previous shot keeps running for xf frames and dissolves into this one */}
+              <AbsoluteFill style={{opacity: 1}}>
+                <Sequence from={-clips[i - 1].durationInFrames} layout="none">
+                  <XfadeLayer frames={xf} offset={clips[i - 1].durationInFrames}>
+                    <ClipVideo def={def} clip={clips[i - 1]} idx={i - 1} hq={hq} noFocus />
+                  </XfadeLayer>
+                </Sequence>
+              </AbsoluteFill>
+              <Sequence durationInFrames={xf} layout="none">
+                <Audio src={staticFile(`${def.id}/source/voice.wav`)} startFrom={clips[i - 1].srcFrom + clips[i - 1].durationInFrames} endAt={clips[i - 1].srcFrom + clips[i - 1].durationInFrames + xf}
+                  volume={(f) => interpolate(f, [0, xf], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})} />
+              </Sequence>
+            </>
+          )}
+          <Audio src={staticFile(`${def.id}/source/voice.wav`)} startFrom={c.srcFrom} endAt={c.srcFrom + c.durationInFrames}
+            volume={(f) => xf > 0
+              ? interpolate(f, [0, jump(i) ? Math.min(xf, 4) : 0.001], [jump(i) ? 0 : 1, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})
+              : edgeFade(f, c.durationInFrames, !joined(clips[i - 1], c), !joined(c, clips[i + 1]))} />
         </Sequence>
       ))}
 
