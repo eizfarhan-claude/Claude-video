@@ -1,0 +1,78 @@
+{
+ "id": "v36",
+ "title": "Emas tiada income bulan-bulan",
+ "ranges": [
+  [
+   "hook",
+   "8.24!",
+   "12.40!"
+  ],
+  [
+   "tetap",
+   "12.48!",
+   "15.88!"
+  ],
+  [
+   "ramai",
+   "15.92!",
+   "25.30!"
+  ],
+  [
+   "hari",
+   "35.34!",
+   "41.46!"
+  ],
+  [
+   "satu",
+   "45.52!",
+   "48.68!"
+  ],
+  [
+   "satu",
+   "49.62!",
+   "57.44!"
+  ],
+  [
+   "dua",
+   "57.92!",
+   "66.92!"
+  ],
+  [
+   "dua",
+   "68.72!",
+   "71.20!"
+  ],
+  [
+   "pesan",
+   "72.66!",
+   "86.62!"
+  ],
+  [
+   "pesan",
+   "87.18!",
+   "96.24!"
+  ],
+  [
+   "akhir",
+   "105.90!",
+   "115.00!"
+  ],
+  [
+   "outro",
+   "120.32!",
+   "121.16!"
+  ]
+ ],
+ "cuts": [],
+ "fix": {
+  "dibesan": "dipesan",
+  "skin": "skim",
+  "-skin": "-skim",
+  "menyerumuskan": "menjerumuskan",
+  "Scheme": "skim",
+  "pengejaran": "pengajaran",
+  "imbu": "imbuhan"
+ },
+ "drop": [],
+ "pad_out": 0.24
+}
