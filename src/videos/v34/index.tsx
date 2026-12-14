@@ -13,7 +13,8 @@ const {at, sectionStart: S, sectionEnd: E} = tl;
 
 const M = {
   soalan: S('soalan'),
-  bajet: at('soalan', 'bajet'),
+  bajet: at('hook', 'bajet'),
+  sekeping: at('soalan', 'sekeping'),
   jawab: S('jawab'),
   matlamat: at('jawab', 'matlamat'),
   satu: S('satu'),
@@ -41,10 +42,10 @@ const ITEMS: GItem[] = [
     <TitleIntro dur={d} tag="Bajet 100 gram" line1="100 GRAM SEKEPING" line2="ATAU 10G 10 KEPING?" l2At={14} />
   )},
   {from: M.soalan + 0.05, to: E('soalan') + 0.15, render: (d, r) => (
-    <TitleCard dur={d} icon={<IconChat size={80} />} label="Soalan penyimpan emas" title="BAJET 100 GRAM" size={60} />
+    <TitleCard dur={d} icon={<IconChat size={80} />} label="Soalannya" title="SEKEPING ATAU 10 KEPING?" size={52} />
   )},
   {from: M.jawab + 0.05, to: E('jawab') + 0.15, render: (d, r) => (
-    <TitleCard dur={d} icon={<IconTarget size={80} />} label="Jawapannya senang" title="TENGOK MATLAMAT" size={60} />
+    <TitleCard dur={d} icon={<IconTarget size={80} />} label="Jawapannya" title="TENGOK MATLAMAT" size={60} />
   )},
   {from: M.satu + 0.05, to: E('satu') + 0.15, render: (d, r) => (
     <StepCard dur={d} n={1} total={2} title="NAK UNTUNG? 100G SEKEPING" sub="harga & spread lebih rendah" subAt={r(M.sebabnya)} icon={<IconArrowUp size={70} />} />
@@ -80,7 +81,7 @@ const SFX: Sfx[] = [
   {t: 0.47, f: 'impact_deep', v: 0.13},
   {t: 0.7, f: 'sparkle', v: 0.12},
   {t: M.soalan + 0.05, f: 'whoosh_small', v: 0.3},
-  {t: M.bajet, f: 'pop_msg', v: 0.3},
+  {t: M.sekeping, f: 'pop_msg', v: 0.3},
   {t: M.jawab + 0.05, f: 'whoosh_pop', v: 0.36},
   {t: M.satu + 0.05, f: 'whoosh_pop', v: 0.4},
   {t: M.sebabnya, f: 'pop_msg', v: 0.32},
