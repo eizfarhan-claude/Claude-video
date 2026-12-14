@@ -8,6 +8,7 @@
 - Before a final render, check a still with `--props='{"showSafeZones":true}'`: the cyan vertical line marks the centre.
 
 # Main procedure
+Jobs arrive through the "Video Editor" artifact (job queue + review + final delivery) — see section 0b of the edit-video skill.
 For every face-to-camera ("tunjuk muka") video follow `.claude/skills/edit-video/SKILL.md` (owner's main editing skill).
 
 # Every video must have (owner's standing request)
@@ -59,3 +60,8 @@ Owner's timestamps ("0.58", "1.01") are m.ss on the delivered video = output sec
 - Background music too loud → `music: {..., gain: 0.5}` in the VideoDef (scales the ducked bed).
 - Check the first second of every hook for a false start ("Sekarang anda… Sekarang dah bulan Disember").
 - Leftover "okey" / "ya" / breaths between takes count as "awkward sound" — start at the next clear word.
+
+## Lessons from owner review (v34–v36)
+- Every VideoDef gets `smooth: 5` (soft crossfade on jump cuts) — owner approved.
+- Clip ends must not cut the last word ("100 gram tak jelas", v34) — check decay with `scripts/energy20.py <id> a:b`.
+- Finals go back into the Video Editor job: web copy (~30 MB) + cover TT/IG + caption.

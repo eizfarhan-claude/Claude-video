@@ -17,6 +17,25 @@ apt-get update && apt-get install -y libegl1 libgles2 # mediapipe cut-outs (libE
 scripts/fetch-assets.sh                              # SFX, music beds, raw/selfie_multiclass.tflite
 ```
 
+## 0b. Job queue — "Video Editor" artifact (owner's main way to send work, Dis 2026)
+Trigger: *"Edit job baru dari Video Editor"* / *"Job baru di video editor"* / *"update komen"*.
+- Artifact slug `85a4ec1f-ac70-49d0-9b03-94ac0cef1cde` (pinned, read "owner"). `db_list` collection `jobs`.
+  Job fields: title, raw[] (Drive links), rawAssets[], broll[] (ids in `broll` collection), settings{grade,music,vol,font,sub,card,fx},
+  notes, status, vid, finalAsset, coverTT, coverIG, caption, review, percent.
+- Status flow: `baru` → `edit` → `preview` → `semakan` (owner wrote a comment in `review`) → `final` → `posted`.
+  `review` = owner's notes (m.ss timestamps on the delivered preview); "LULUS — render final" or "…then render" = fix, then final.
+  Our own notes start with `Claude:` (the app hides them from the comment box).
+- `db_write` op `update` needs `ifVersion` (read first). Set `vid` (next free v-number) + status `edit` when starting.
+- **Preview**: `upload_asset` the preview mp4 (≤ 32 MB) → `finalAsset` = opaque_id; status `preview`; `review` = `Claude: PREVIEW n …` summary.
+- **Final**: full render is ~200–270 MB → upload a web copy
+  `ffmpeg -i <final>.mp4 -c:v libx264 -b:v 2800k -maxrate 3500k -bufsize 6000k -preset fast -c:a aac -b:a 160k -movflags +faststart web.mp4`
+  (~30 MB) + both covers; set `finalAsset`, `coverTT`/`coverIG` = `/_blob/<id>`, **`caption`** (TikTok/IG caption with
+  hashtags #emas #simpananemas #publicgold #GAP …), status `final`, percent 100. Also send the full-quality files with
+  SendUserFile (display attach).
+- The app plays `finalAsset` inline with a ⏱ button for timestamps, and ⬇️ buttons save video/covers to the phone via the
+  `downloads` capability (declared). Don't remove that capability when editing the page.
+- A Drive link may be the wrong file (v36 job first pointed at a 14 s B-roll) — check duration; note it in `review`.
+
 ## 1. Get the clips
 - Drive links (owner's own files): `curl -sSL --retry 4 -o raw/IMG_xxxx.MOV "https://drive.usercontent.google.com/download?id=<ID>&export=download&confirm=t"`
   (parallel `&` + `wait`). Check with `file` — an HTML page = private file → ask the owner to share "Anyone with the link".
@@ -79,6 +98,8 @@ SFX intro: whoosh_impact .26, tech_slide .12, zoom_impact .18, impact_deep .13, 
 Overlays: <IntroFlash/> {BROLL.map(b => <BrollCut …/>)} <Schedule/> <Subtitles busy={motionBusy(ITEMS, SFX, brollEdges)}/>
 VideoDef: zoom {hook: [1.0], …}, music: {file: 'bgm.mp3', startAt: N, gain: 0.5}, focus: {to: E('hook') + 0.15}
 ```
+- **`smooth: 5`** in every VideoDef (standard since v34/v36, owner approved): 5-frame video dissolve + audio crossfade on
+  every jump cut (Edit.tsx `XfadeLayer`) — fixes "tak smooth" / "pergerakan tangan arkward" at cuts.
 - `music.gain: 0.5` = owner's level ("kurangkan audio background"). Keep `startAt + duration` < bed length (bgm 288 s).
 - Cards (kit/kit2): TitleCard, StepCard, ChecklistCard (≤3 rows), Choices (2–3), GoldProgress, CycleCard, CtaCard.
   Everything centred on x=540 in the top band; check stills with `--props='{"showSafeZones":true}'`.
@@ -107,6 +128,18 @@ bars again on "100 gram 1 keping, 50 gram 2 keping" (v26). Cards stay on top. No
 3. On "render" → `scripts/final.sh <id> <Comp>` → `out/final/<id>_<Comp>/` = `<Comp>_final.mp4` + `cover_tiktok.png`
    + `cover_instagram.png`; send all three (display attach). Render one at a time, after previews finish (CPU/OOM).
 4. Commit + push after every step (stop hook requires a clean tree); never commit raw/, public/*/source, out/.
+
+## Lessons v34–v36 (Dis 2026)
+- Clip END cut through the last word = "perkataan tak jelas" (v34 0.13: "100 gram" cut at 26.62, word decayed 26.84).
+  Always check `energy20.py <id> a:b` (arg is `start:end`) — end where dB < -50.
+- A join that keeps leaving a stray syllable ("jawapannya | kena") → choose another join point that ends on a whole phrase
+  ("Jadi jawapannya adalah," + "tengok balik…").
+- Owner says "buang hook kat depan, lengkap ayat macam biasa" → keep natural speaking order, don't pull a later line forward as hook.
+- `remap-captions.py` can leave words unsorted / with stale times at a changed join (e.g. "Kalau" not shifted) —
+  sort by start and check the words around each changed join.
+- Captions: write what he actually says even if odd ("peleburan", "Income tetap pulak tu" — not "bulan tu").
+- B-roll: owner wants it long — run it across the whole phrase it illustrates, not 1–2 s.
+- Don't run Whisper QA and a final render at the same time (OOM killed the render).
 
 ## Owner preferences (standing)
 Title intro + blurred background every video · soft intro SFX · music quiet (gain 0.5) · natural/cool skin tone ·
