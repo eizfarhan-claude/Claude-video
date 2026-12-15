@@ -21,10 +21,10 @@ export type VideoDef = {
   smooth?: number;
 };
 
-export type EditProps = {preview: boolean; showSafeZones: boolean; hq?: boolean};
+export type EditProps = {preview: boolean; showSafeZones: boolean; hq?: boolean; /** comparison stills: camera without zoom/punch-ins */ noZoom?: boolean};
 
 /* camera: per-cut zoom + punch-ins. Origin on the face, max 1.16 → face never cropped/covered. */
-const ClipVideo: React.FC<{def: VideoDef; clip: Clip; idx: number; hq: boolean; noFocus?: boolean}> = ({def, clip, idx, hq, noFocus}) => {
+const ClipVideo: React.FC<{def: VideoDef; clip: Clip; idx: number; hq: boolean; noFocus?: boolean; noZoom?: boolean}> = ({def, clip, idx, hq, noFocus, noZoom}) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
   const clips = def.tl.edl.clips;
@@ -43,7 +43,7 @@ const ClipVideo: React.FC<{def: VideoDef; clip: Clip; idx: number; hq: boolean; 
     ? interpolate(g, [0, 8, focusEnd - 10, focusEnd], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.inOut(Easing.cubic)})
     : 0;
   return (
-    <AbsoluteFill style={{transform: `scale(${Math.min(1.16, base + drift + punch)})`, transformOrigin: '50% 36%'}}>
+    <AbsoluteFill style={{transform: `scale(${noZoom ? 1 : Math.min(1.16, base + drift + punch)})`, transformOrigin: '50% 36%'}}>
       <OffthreadVideo src={staticFile(`${def.id}/source/${hq ? 'video_4k' : 'video'}.mp4`)} startFrom={clip.srcFrom} muted style={{width: '100%', height: '100%'}} />
       {focusK > 0.001 && (
         <>
@@ -100,7 +100,7 @@ const SafeZones: React.FC = () => (
   </AbsoluteFill>
 );
 
-export const Edit: React.FC<EditProps & {def: VideoDef}> = ({def, preview, showSafeZones, hq = false}) => {
+export const Edit: React.FC<EditProps & {def: VideoDef}> = ({def, preview, showSafeZones, hq = false, noZoom = false}) => {
   const duck = useDuckCurve(def.tl);
   const frame = useCurrentFrame();
   const clips = def.tl.edl.clips;
@@ -112,14 +112,14 @@ export const Edit: React.FC<EditProps & {def: VideoDef}> = ({def, preview, showS
     <AbsoluteFill style={{backgroundColor: 'black'}}>
       {clips.map((c, i) => (
         <Sequence key={i} from={c.outFrom} durationInFrames={i === clips.length - 1 ? total - c.outFrom : c.durationInFrames}>
-          <ClipVideo def={def} clip={c} idx={i} hq={hq} />
+          <ClipVideo def={def} clip={c} idx={i} hq={hq} noZoom={noZoom} />
           {xf > 0 && jump(i) && (
             <>
               {/* previous shot keeps running for xf frames and dissolves into this one */}
               <AbsoluteFill style={{opacity: 1}}>
                 <Sequence from={-clips[i - 1].durationInFrames} layout="none">
                   <XfadeLayer frames={xf} offset={clips[i - 1].durationInFrames}>
-                    <ClipVideo def={def} clip={clips[i - 1]} idx={i - 1} hq={hq} noFocus />
+                    <ClipVideo def={def} clip={clips[i - 1]} idx={i - 1} hq={hq} noFocus noZoom={noZoom} />
                   </XfadeLayer>
                 </Sequence>
               </AbsoluteFill>
