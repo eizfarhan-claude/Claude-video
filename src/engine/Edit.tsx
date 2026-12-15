@@ -19,6 +19,8 @@ export type VideoDef = {
   /** smooth jump cuts (owner v34/v36 "smoothkan audio dan video antara cutting"): N-frame video cross-dissolve +
    *  audio crossfade, made by letting the previous clip's source run on for N frames under the new clip. */
   smooth?: number;
+  /** owner's standard since v37: no base zoom / drift (TikTok zooms in itself) — only the punch-ins on key words */
+  softZoom?: boolean;
 };
 
 export type EditProps = {preview: boolean; showSafeZones: boolean; hq?: boolean; /** comparison stills: camera without zoom/punch-ins */ noZoom?: boolean};
@@ -30,8 +32,8 @@ const ClipVideo: React.FC<{def: VideoDef; clip: Clip; idx: number; hq: boolean; 
   const clips = def.tl.edl.clips;
   const sectionIdx = clips.filter((c, i) => i < idx && c.section === clip.section).length;
   const pattern = def.zoom[clip.section] ?? [1, 1.06];
-  const base = pattern[sectionIdx % pattern.length];
-  const drift = interpolate(frame, [0, clip.durationInFrames], [0, 0.025]);
+  const base = def.softZoom ? 1 : pattern[sectionIdx % pattern.length];
+  const drift = def.softZoom ? 0 : interpolate(frame, [0, clip.durationInFrames], [0, 0.025]);
   const g = clip.outFrom + frame;
   const punch = def.punches.map(sec).reduce((acc, p) => {
     if (g < p || g > p + 40) return acc;

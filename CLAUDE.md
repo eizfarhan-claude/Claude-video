@@ -62,6 +62,6 @@ Owner's timestamps ("0.58", "1.01") are m.ss on the delivered video = output sec
 - Leftover "okey" / "ya" / breaths between takes count as "awkward sound" — start at the next clear word.
 
 ## Lessons from owner review (v34–v36)
-- Every VideoDef gets `smooth: 5` (soft crossfade on jump cuts) — owner approved.
+- Every VideoDef gets `smooth: 5` (soft crossfade on jump cuts) and `softZoom: true` (no base zoom/drift, only punch-ins on key words — TikTok zooms in again) — owner approved.
 - Clip ends must not cut the last word ("100 gram tak jelas", v34) — check decay with `scripts/energy20.py <id> a:b`.
 - Finals go back into the Video Editor job: web copy (~30 MB) + cover TT/IG + caption.

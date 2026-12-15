@@ -98,6 +98,8 @@ SFX intro: whoosh_impact .26, tech_slide .12, zoom_impact .18, impact_deep .13, 
 Overlays: <IntroFlash/> {BROLL.map(b => <BrollCut …/>)} <Schedule/> <Subtitles busy={motionBusy(ITEMS, SFX, brollEdges)}/>
 VideoDef: zoom {hook: [1.0], …}, music: {file: 'bgm.mp3', startAt: N, gain: 0.5}, focus: {to: E('hook') + 0.15}
 ```
+- **`softZoom: true`** in every VideoDef (owner's choice, Dis 2026): no base zoom and no slow drift — TikTok's own
+  zoom already crops the frame — keep only the `punches` on key words. (`zoom` can stay; it is ignored.)
 - **`smooth: 5`** in every VideoDef (standard since v34/v36, owner approved): 5-frame video dissolve + audio crossfade on
   every jump cut (Edit.tsx `XfadeLayer`) — fixes "tak smooth" / "pergerakan tangan arkward" at cuts.
 - `music.gain: 0.5` = owner's level ("kurangkan audio background"). Keep `startAt + duration` < bed length (bgm 288 s).
