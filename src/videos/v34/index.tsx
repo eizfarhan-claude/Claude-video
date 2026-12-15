@@ -121,5 +121,6 @@ export const v34: VideoDef = {
   music: {file: 'bgm.mp3', startAt: 60, gain: 0.5},
   focus: {to: E('hook') + 0.15},
   smooth: 5,
+  softZoom: true,
 };
 export const SeratusVsSepuluh: React.FC<EditProps> = (p) => <Edit def={v34} {...p} />;
