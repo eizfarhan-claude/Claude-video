@@ -27,6 +27,8 @@ import {DividenAsb, v28} from './videos/v28';
 import {SeratusVsSepuluh, v34} from './videos/v34';
 import {EmasTiadaDividen, v35} from './videos/v35';
 import {EmasTiadaIncome, v36} from './videos/v36';
+import {Simpanan500, v37} from './videos/v37';
+import {DinarRM2500, v38} from './videos/v38';
 
 const defaults: EditProps = {preview: false, showSafeZones: false, hq: false};
 const common = {width: 1080, height: 1920, fps: 30, defaultProps: defaults};
@@ -59,5 +61,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="SeratusVsSepuluh" component={SeratusVsSepuluh} durationInFrames={v34.tl.total} {...common} />
     <Composition id="EmasTiadaDividen" component={EmasTiadaDividen} durationInFrames={v35.tl.total} {...common} />
     <Composition id="EmasTiadaIncome" component={EmasTiadaIncome} durationInFrames={v36.tl.total} {...common} />
+    <Composition id="Simpanan500" component={Simpanan500} durationInFrames={v37.tl.total} {...common} />
+    <Composition id="DinarRM2500" component={DinarRM2500} durationInFrames={v38.tl.total} {...common} />
   </>
 );

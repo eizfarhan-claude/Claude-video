@@ -701,7 +701,7 @@ export const GramCompare: React.FC<{dur: number; label: string; aAt: number; bAt
 };
 
 /** Gold bars per milestone (e.g. 1 / 5 / 10 years), each rising with a counting gram figure */
-export const GramTimeline: React.FC<{dur: number; label: string; cols: {top: string; grams: number; at: number; tag?: string; tagAt?: number}[]}> = ({dur, label, cols}) => {
+export const GramTimeline: React.FC<{dur: number; label: string; cols: {top: string; grams: number; at: number; tag?: string; tagAt?: number}[]; unit?: string}> = ({dur, label, cols, unit = 'g'}) => {
   const {v, frame} = useEnvelope(dur);
   const max = Math.max(...cols.map((c) => c.grams));
   return (
@@ -715,7 +715,7 @@ export const GramTimeline: React.FC<{dur: number; label: string; cols: {top: str
             const h = 18 + 82 * (c.grams / max) * k;
             return (
               <div key={i} style={{width: 240, textAlign: 'center', opacity: frame >= c.at ? 1 : 0.25}}>
-                <div style={{fontWeight: 900, fontSize: 40, color: GOLD_SOLID, lineHeight: 1}}>{Math.round(c.grams * k)}g</div>
+                <div style={{fontWeight: 900, fontSize: 40, color: GOLD_SOLID, lineHeight: 1}}>{Math.round(c.grams * k)}{unit}</div>
                 <div style={{height: h, width: 86, margin: '6px auto 0', borderRadius: '12px 12px 4px 4px', background: 'linear-gradient(180deg,#FFF1B8,#F7D774 40%,#B07A1F)', boxShadow: k > 0 ? '0 0 20px rgba(247,215,116,0.6)' : 'none'}} />
                 <div style={{fontWeight: 900, fontSize: 26, marginTop: 6}}>{c.top}</div>
                 <div style={{fontFamily: FONT2, fontWeight: 700, fontSize: 20, color: 'rgba(255,255,255,0.85)', opacity: tp, height: 24, whiteSpace: 'nowrap'}}>{c.tag ?? ''}</div>
