@@ -333,7 +333,8 @@ const makePages = (words: Word[]): Page[] => {
 const EMPH = /^(rm[\d,.]+|[\d.]+|emas|gram|dinar|gap|umrah|kahwin|hutang|percuma|simpanan|minimum|peluang|diskaun|grab|target)$/i;
 const clean = (t: string) => t.replace(/[.,?!]+$/, '').toUpperCase();
 
-export const Subtitles: React.FC<{words: Word[]; busy: [number, number][]}> = ({words, busy}) => {
+/** style: 'dinamik' (default: white, gold on active key words) | 'kuning' (TikTok yellow: yellow words, black outline, like the app tile) */
+export const Subtitles: React.FC<{words: Word[]; busy: [number, number][]; style?: 'dinamik' | 'kuning'}> = ({words, busy, style = 'dinamik'}) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
   const pages = React.useMemo(() => makePages(words), [words]);
@@ -351,7 +352,7 @@ export const Subtitles: React.FC<{words: Word[]; busy: [number, number][]}> = ({
         const said = t >= w.start - 0.03;
         const emph = EMPH.test(clean(w.text));
         return (
-          <span key={i} style={{fontFamily: FONT, fontWeight: 900, fontSize: 54, lineHeight: 1.18, margin: '0 13px', color: active && emph ? GOLD_SOLID : said ? '#FFFFFF' : 'rgba(255,255,255,0.75)', WebkitTextStroke: '10px rgba(0,0,0,0.95)', paintOrder: 'stroke fill', textShadow: '0 6px 18px rgba(0,0,0,0.5)', display: 'inline-block', transform: `scale(${active ? 1.08 : 1})`}}>
+          <span key={i} style={{fontFamily: FONT, fontWeight: 900, fontSize: 54, lineHeight: 1.18, margin: '0 13px', color: style === 'kuning' ? (said ? '#FFD400' : 'rgba(255,212,0,0.78)') : active && emph ? GOLD_SOLID : said ? '#FFFFFF' : 'rgba(255,255,255,0.75)', WebkitTextStroke: '10px rgba(0,0,0,0.95)', paintOrder: 'stroke fill', textShadow: '0 6px 18px rgba(0,0,0,0.5)', display: 'inline-block', transform: `scale(${active ? 1.08 : 1})`}}>
             {clean(w.text)}
           </span>
         );
