@@ -5,7 +5,7 @@ import captionsJson from './captions.json';
 import {Edit, EditProps, Sfx, VideoDef} from '../../engine/Edit';
 import {BigStat, IntroFlash, PillRow, TitleIntro} from '../../engine/kit2';
 import {Edl, makeTimeline, Word} from '../../engine/timeline';
-import {Choices, CtaCard, GItem, GramTimeline, IconPlane, IconRings, Schedule, Subtitles, TitleCard, motionBusy} from '../../engine/kit';
+import {Choices, CtaCard, GItem, GramTimeline, IconPlane, Schedule, Subtitles, TitleCard, motionBusy} from '../../engine/kit';
 import {IconCoin, IconTarget} from '../../engine/ui';
 
 const tl = makeTimeline({...(edlJson as Edl), words: captionsJson as Word[]}, 15);
@@ -27,11 +27,9 @@ const M = {
   rm10: at('kumpul', 'rm10,000'),
   cukup: at('kumpul', 'dah', 1),
   umrah: at('kumpul', 'umrah'),
-  kahwin: S('kahwin'),
-  berapa: at('kahwin', 'berapa'),
-  hajiK: at('kahwin', 'kalau'),
-  haji: at('kahwin', 'haji'),
-  sepuluh: at('kahwin', '10'),
+  hajiK: S('haji'),
+  haji: at('haji', 'haji'),
+  sepuluh: at('haji', '10'),
   majlis: S('majlis'),
   dua0: at('majlis', '20'),
   cara: S('cara'),
@@ -68,11 +66,8 @@ const ITEMS: GItem[] = [
       {top: '5 tahun', grams: 5, at: r(M.lima), tag: 'RM10,000 – RM11,000', tagAt: r(M.rm10)},
     ]} />
   )},
-  {from: M.cukup - 0.1, to: M.kahwin - 0.05, render: (d) => (
+  {from: M.cukup - 0.1, to: M.hajiK - 0.1, render: (d) => (
     <TitleCard dur={d} icon={<IconPlane size={80} />} label="5 dinar dah cukup untuk" title="DANA UMRAH SEORANG" size={56} />
-  )},
-  {from: M.kahwin + 0.05, to: M.hajiK - 0.1, render: (d, r) => (
-    <TitleCard dur={d} icon={<IconRings size={80} />} label="Mas kahwin" title="PLAN BERAPA DINAR" size={58} sub="bersama pasangan" subAt={r(M.berapa)} />
   )},
   {from: M.hajiK - 0.1, to: E('majlis') + 0.15, render: (d, r) => (
     <GramTimeline dur={d} label="Target ikut matlamat" unit=" dinar" cols={[
@@ -110,7 +105,6 @@ const SFX: Sfx[] = [
   {t: M.kumpul + 0.05, f: 'whoosh_pop', v: 0.36},
   {t: M.rm10, f: 'sparkle', v: 0.2},
   {t: M.cukup - 0.1, f: 'whoosh_small', v: 0.3},
-  {t: M.kahwin + 0.05, f: 'whoosh_small', v: 0.3},
   {t: M.hajiK - 0.1, f: 'whoosh_pop', v: 0.36},
   {t: M.sepuluh, f: 'pop_msg', v: 0.28},
   {t: M.dua0, f: 'pop_msg', v: 0.28},

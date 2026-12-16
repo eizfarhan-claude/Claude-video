@@ -22,7 +22,7 @@ const M = {
   gap: at('enam', 'gap'),
   lima: at('enam', '5'),
   bulan6: at('enam', '6'),
-  enam2: S('enam2'),
+  setahunS: S('setahun'),
   setahun: at('setahun', 'setahun'),
   sepuluh: at('sepuluh', '10'),
   matlamat: S('matlamat'),
@@ -53,10 +53,10 @@ const ITEMS: GItem[] = [
   {from: M.enam - 0.1, to: E('enam') + 0.15, render: (d, r) => (
     <TitleCard dur={d} icon={<IconBank size={80} />} label="Tukar platform: bank → akaun GAP" title="SEKITAR 5 GRAM EMAS" size={56} sub="dalam tempoh 6 bulan sahaja" subAt={r(M.bulan6)} />
   )},
-  {from: M.enam2 + 0.05, to: E('sepuluh') + 0.15, render: (d, r) => (
+  {from: M.setahunS + 0.05, to: E('sepuluh') + 0.15, render: (d, r) => (
     <GramTimeline dur={d} label="Simpan RM500 sebulan" unit=" dinar" cols={[
       {top: '6 bulan', grams: 1, at: 6},
-      {top: 'Setahun', grams: 2, at: r(M.setahun) - 4},
+      {top: 'Setahun', grams: 2, at: r(M.setahun) - 4, tag: 'RM500 sebulan', tagAt: r(M.setahun) + 8},
       {top: '10 tahun', grams: 20, at: r(M.sepuluh), tag: 'bayangkan!', tagAt: r(M.sepuluh) + 14},
     ]} />
   )},
@@ -92,7 +92,7 @@ const SFX: Sfx[] = [
   {t: M.e999, f: 'ding_correct', v: 0.26},
   {t: M.enam - 0.1, f: 'whoosh_pop', v: 0.36},
   {t: M.bulan6, f: 'pop_msg', v: 0.28},
-  {t: M.enam2 + 0.05, f: 'whoosh_small', v: 0.3},
+  {t: M.setahunS + 0.05, f: 'whoosh_small', v: 0.3},
   {t: M.setahun, f: 'pop_msg', v: 0.3},
   {t: M.sepuluh, f: 'sparkle', v: 0.22},
   {t: M.matlamat + 0.05, f: 'whoosh_pop', v: 0.36},
