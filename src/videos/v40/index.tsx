@@ -64,7 +64,7 @@ const ITEMS: GItem[] = [
     ]} />
   )},
   {from: M.boleh - 0.1, to: E('kedua') + 0.15, render: (d, r) => (
-    <TitleCard dur={d} icon={<IconCoin size={80} />} label="Boleh jual terus dari akaun GAP" title="CONVERT KE DANA UMRAH" size={54} />
+    <TitleCard dur={d} icon={<IconCoin size={80} />} label="Boleh jual terus dari akaun GAP" title="CAPAI MATLAMAT UMRAH" size={56} />
   )},
   {from: M.cta, to: 9999, render: (d, r) => (
     <CtaCard dur={d} head="Nak saya bantu?" pin={r(M.pin)} guide={r(M.isi)} guideText="Isi BEG BIRU" />
