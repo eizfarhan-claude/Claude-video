@@ -48,6 +48,8 @@ export const COVERS: Record<string, CoverBProps> = {
   v36: {id: 'v36', frame: 2250, kicker: 'Peringatan', white: 'EMAS TAK MUNGKIN', gold: 'BERI INCOME BULANAN', sub: 'Hati-hati skim janji untung'},
   v37: {id: 'v37', frame: 960, kicker: 'Simpanan emas', white: 'RM500 SEBULAN', gold: '= 2 DINAR SETAHUN', sub: '20 keping 1 dinar dalam 10 tahun'},
   v38: {id: 'v38', frame: 1980, kicker: 'Simpanan emas', white: 'RM2,500 HARI INI', gold: '= SEKEPING 1 DINAR', sub: 'Alat capai mas kahwin, umrah & haji'},
+  v39: {id: 'v39', frame: 4320, kicker: 'Dana kahwin', white: 'BAJET KAHWIN RM40,000', gold: '= 20 KEPING 1 DINAR', sub: 'Menabung bersama pasangan, tanpa hutang'},
+  v40: {id: 'v40', frame: 240, kicker: 'Dana umrah', white: 'UMRAH LAGI 2 TAHUN?', gold: 'KUMPUL 5 KEPING 1 DINAR', sub: 'Item tabungan terbaik untuk umrah'},
 };
 
 export const CoverStills: React.FC = () => (
