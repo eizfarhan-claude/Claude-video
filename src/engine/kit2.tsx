@@ -290,3 +290,53 @@ const PhoneVideoInner: React.FC<{src: string; aspect: number; srcStart?: number;
     </AbsoluteFill>
   );
 };
+
+/** Full-screen zoom on a region of a screenshot (e.g. the settled last frame of a screen recording), centred on x = 540,
+ *  with a gold pulse on `target` and a bouncing arrow pointing up at it. Fractions are of the image (iw × ih px). */
+export const ZoomShot: React.FC<{src: string; from: number; to: number; iw: number; ih: number; region: [number, number, number, number];
+  target: [number, number, number, number]; label?: string; W?: number}> = (p) => {
+  const f0 = sec(p.from); const dur = sec(p.to) - f0;
+  if (dur <= 0) return null;
+  return (
+    <Sequence from={f0} durationInFrames={dur} layout="none">
+      <ZoomInner {...p} dur={dur} />
+    </Sequence>
+  );
+};
+const ZoomInner: React.FC<{src: string; iw: number; ih: number; region: [number, number, number, number]; target: [number, number, number, number]; label?: string; W?: number; dur: number}> = ({src, iw, ih, region, target, label, W = 1000, dur}) => {
+  const f = useCurrentFrame();
+  const o = interpolate(f, [0, 5, dur - 6, dur], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const zoom = interpolate(f, [0, 16], [0.62, 1], {extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
+  const push = interpolate(f, [16, dur], [1, 1.03], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const [rx0, ry0, rx1, ry1] = region;
+  const rw = (rx1 - rx0) * iw, rh = (ry1 - ry0) * ih;
+  const k = W / rw; const H = rh * k;
+  const top = (1920 - H) / 2 - 20;
+  const bx = (target[0] - rx0) * iw * k, by = (target[1] - ry0) * ih * k;
+  const bw = (target[2] - target[0]) * iw * k, bh = (target[3] - target[1]) * ih * k;
+  const hl = interpolate(f, [14, 22], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const pulse = 1 + 0.035 * Math.sin((f - 14) / 4) * hl;
+  const bob = Math.sin(f / 5) * 14;
+  const lp = interpolate(f, [4, 14], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
+  return (
+    <AbsoluteFill style={{opacity: o}}>
+      <AbsoluteFill style={{background: '#0b0904'}} />
+      <AbsoluteFill style={{backgroundImage: `url(${staticFile(src)})`, backgroundSize: 'cover', backgroundPosition: 'center', filter: 'blur(40px) brightness(0.4)', transform: 'scale(1.25)'}} />
+      {label && (
+        <div style={{position: 'absolute', left: 0, right: 0, top: top - 84, textAlign: 'center', opacity: lp, transform: `translateY(${(1 - lp) * -20}px)`}}>
+          <span style={{display: 'inline-block', background: GOLD_SOLID, color: '#2a1a00', borderRadius: 16, padding: '8px 24px', fontFamily: FONT2, fontWeight: 700, fontSize: 30, letterSpacing: 2, textTransform: 'uppercase', boxShadow: '0 8px 24px rgba(0,0,0,0.5)'}}>{label}</span>
+        </div>
+      )}
+      <div style={{position: 'absolute', left: 540 - W / 2, top, width: W, height: H, transform: `scale(${zoom * push})`, transformOrigin: `50% ${((by + bh / 2) / H) * 100}%`}}>
+        <div style={{position: 'absolute', inset: 0, borderRadius: 30, overflow: 'hidden', boxShadow: '0 30px 80px rgba(0,0,0,0.65)', border: '4px solid rgba(247,215,116,0.85)'}}>
+          <Img src={staticFile(src)} style={{position: 'absolute', left: -rx0 * iw * k, top: -ry0 * ih * k, width: iw * k, height: ih * k}} />
+        </div>
+        <div style={{position: 'absolute', left: bx - 10, top: by - 10, width: bw + 20, height: bh + 20, borderRadius: 999,
+          border: `7px solid ${GOLD_SOLID}`, boxShadow: '0 0 40px rgba(245,200,76,0.95)', opacity: hl, transform: `scale(${pulse})`}} />
+        <svg width={120} height={150} viewBox="0 0 120 150" style={{position: 'absolute', left: bx + bw / 2 - 60, top: by + bh + 18 + bob, opacity: hl, filter: 'drop-shadow(0 6px 14px rgba(0,0,0,0.6))'}}>
+          <path d="M60 4 L112 64 H78 V146 H42 V64 H8 Z" fill={GOLD_SOLID} stroke="#2a1a00" strokeWidth={5} strokeLinejoin="round" />
+        </svg>
+      </div>
+    </AbsoluteFill>
+  );
+};

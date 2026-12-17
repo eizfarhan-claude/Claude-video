@@ -3,7 +3,7 @@ import React from 'react';
 import edlJson from './edl.json';
 import captionsJson from './captions.json';
 import {Edit, EditProps, Sfx, VideoDef} from '../../engine/Edit';
-import {IntroFlash, MythFact, PhoneVideoCut, ShotCut, TitleIntro} from '../../engine/kit2';
+import {IntroFlash, MythFact, PhoneVideoCut, ShotCut, TitleIntro, ZoomShot} from '../../engine/kit2';
 import {Edl, makeTimeline, Word} from '../../engine/timeline';
 import {GItem, IconGift, IconGrad, IconChat, Schedule, StepCard, Subtitles, TitleCard, motionBusy} from '../../engine/kit';
 import {IconArrowUp, IconCheck} from '../../engine/ui';
@@ -43,7 +43,6 @@ const M = {
   macam: at('semoga', 'macam'),
   kaya: at('semoga', 'kaya'),
   dapat: at('semoga', 'dapat'),
-  jemput: at('semoga', 'jemput'),
 };
 
 /* profile screenshots: [x0, y0, x1, y1] highlight boxes as fractions of the image */
@@ -62,7 +61,9 @@ const SHOTS = [
   {p: IG, from: M.instagram - 0.05, to: M.facebook - 0.05, hl: IG.link, label: 'Link di bio'},
   {p: FB, from: M.facebook - 0.05, to: E('langkah') + 0.05, hl: FB.link, label: 'Langkah 2 · klik pg2u.my/izzat'},
 ];
-const WEB = {from: M.w0 - 0.05, to: M.baca - 0.1};
+const WEB = {from: M.w0 - 0.05, to: M.download - 0.05};
+/* settled last frame of the recording, zoomed full screen on the download button */
+const ZOOM = {from: M.download - 0.05, to: E('website') + 0.1};
 
 const ITEMS: GItem[] = [
   {from: 0.0, to: E('hook') + 0.15, render: (d) => (
@@ -76,9 +77,6 @@ const ITEMS: GItem[] = [
   )},
   {from: M.l0 - 0.05, to: M.dekat2 - 0.1, render: (d) => (
     <StepCard dur={d} n={1} total={3} title="Pergi ke bio saya" sub="TikTok · Instagram · Facebook" subAt={0} />
-  )},
-  {from: M.baca - 0.1, to: E('website') + 0.15, render: (d) => (
-    <TitleCard dur={d} icon={<IconGrad size={80} />} label="Ebook berkenaan" title="SIMPANAN EMAS" size={64} />
   )},
   {from: M.m0 + 0.05, to: E('mentor') + 0.15, render: (d, r) => (
     <TitleCard dur={d} icon={<IconGrad size={80} />} label="Ditulis oleh mentor saya" title="EBOOK 5 MINIT EMAS" size={58} sub="harga sekitar RM299" subAt={r(M.rm299)} />
@@ -96,7 +94,7 @@ const ITEMS: GItem[] = [
     <TitleCard dur={d} icon={<IconArrowUp size={80} />} label="Macam mana emas menjadikan anda" title="LEBIH KAYA" size={68} shine />
   )},
   {from: M.dapat - 0.1, to: 9999, render: (d, r) => (
-    <TitleCard dur={d} icon={<IconGift size={80} />} label="Dapat sesuatu?" title="JEMPUT DOWNLOAD" size={64} sub="pg2u.my/izzat" subAt={r(M.jemput)} shine />
+    <TitleCard dur={d} icon={<IconGift size={80} />} label="Dapat sesuatu?" title="EBOOK EMAS PERCUMA" size={58} sub="link di bio · pg2u.my/izzat" subAt={0} shine />
   )},
 ];
 
@@ -115,8 +113,8 @@ const SFX: Sfx[] = [
   {t: M.l0 - 0.05, f: 'whoosh_small', v: 0.3},
   {t: M.link, f: 'ding_correct', v: 0.24},
   {t: WEB.from, f: 'whoosh_pop', v: 0.34},
-  {t: M.download, f: 'ding_correct', v: 0.24},
-  {t: M.baca - 0.1, f: 'whoosh_small', v: 0.3},
+  {t: ZOOM.from, f: 'zoom_impact', v: 0.2},
+  {t: ZOOM.from + 0.5, f: 'ding_correct', v: 0.24},
   {t: M.m0 + 0.05, f: 'whoosh_pop', v: 0.36},
   {t: M.p0 + 0.05, f: 'whoosh_small', v: 0.3},
   {t: M.percuma, f: 'ding_correct', v: 0.28},
@@ -126,7 +124,7 @@ const SFX: Sfx[] = [
   {t: M.dapat - 0.1, f: 'bell_notif', v: 0.26},
 ];
 
-const CUTS: [number, number][] = [...SHOTS.map((s) => [s.from, s.to] as [number, number]), [WEB.from, WEB.to]];
+const CUTS: [number, number][] = [...SHOTS.map((s) => [s.from, s.to] as [number, number]), [WEB.from, WEB.to], [ZOOM.from, ZOOM.to]];
 
 const Overlays: React.FC<{hq: boolean}> = () => (
   <>
@@ -134,8 +132,9 @@ const Overlays: React.FC<{hq: boolean}> = () => (
     {SHOTS.map((s, i) => (
       <ShotCut key={i} src={s.p.src} aspect={s.p.aspect} from={s.from} to={s.to} label={s.label} hl={[...s.hl] as Box} hlAt={s.from + 0.25} />
     ))}
-    <PhoneVideoCut src="v42/broll/pg2u_site.mp4" aspect={720 / 1558} from={WEB.from} to={WEB.to} label="pg2u.my/izzat"
-      crop={[0.085, 0.0]} rate={12 / (WEB.to - WEB.from)} />
+    <PhoneVideoCut src="v42/broll/pg2u_smooth.mp4" aspect={720 / 1558} from={WEB.from} to={WEB.to} label="pg2u.my/izzat" crop={[0.085, 0.0]} />
+    <ZoomShot src="v42/broll/pg2u_download.png" iw={1170} ih={2532} from={ZOOM.from} to={ZOOM.to}
+      region={[0.0, 0.36, 1.0, 0.86]} target={[0.10, 0.711, 0.90, 0.767]} label="Tekan butang ini" W={880} />
     <Schedule items={ITEMS} total={tl.total} />
     <Subtitles words={captionsJson as Word[]} busy={motionBusy(ITEMS, SFX, CUTS)} />
   </>

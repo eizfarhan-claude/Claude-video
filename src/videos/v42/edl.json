@@ -1,6 +1,6 @@
 {
  "fps": 30,
- "durationInFrames": 2146,
+ "durationInFrames": 2111,
  "clips": [
   {
    "section": "hook",
@@ -73,12 +73,6 @@
    "srcFrom": 4112,
    "durationInFrames": 309,
    "outFrom": 1802
-  },
-  {
-   "section": "semoga",
-   "srcFrom": 3864,
-   "durationInFrames": 35,
-   "outFrom": 2111
   }
  ],
  "words": [
@@ -1244,18 +1238,6 @@
    "text": "sesuatu?",
    "start": 69.58,
    "end": 70.06,
-   "section": "semoga"
-  },
-  {
-   "text": "jemput",
-   "start": 70.367,
-   "end": 71.027,
-   "section": "semoga"
-  },
-  {
-   "text": "download",
-   "start": 71.027,
-   "end": 71.227,
    "section": "semoga"
   }
  ]
