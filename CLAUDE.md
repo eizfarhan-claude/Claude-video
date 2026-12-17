@@ -48,6 +48,7 @@ Owner's timestamps ("0.58", "1.01") are m.ss on the delivered video = output sec
 - "RM50 / RM100 / RM1" when he says grams → "50 gram", "100 gram", "1 gram".
 - "web biru / web miru" → "beg biru"; "baju yang besar" → "bajet yang besar"; "pemurahan / pengurataan harga" → "purata harga";
   "penyimpak / penyipat" → "penyimpan"; "menabur / menampung" → "menabung"; "gap" → "GAP"; "bocok" → "bocor".
+- "ibu" → "e-book"; "Ibu Lima Menik Mas" → **"e-book 5 Minit Emas"** (owner's free ebook, confirmed v42); "MO" → "amount".
 - After re-cutting, words that straddle a new join are dropped by `remap-captions.py` — re-insert them
   ("Yang", "Kenapa", "dah", "dapat") and read the full caption text before rendering.
 
