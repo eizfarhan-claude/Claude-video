@@ -183,16 +183,16 @@ export const IntroFlash: React.FC = () => {
 /* ---------- proof screenshot cutaway (app balance, chat feedback…) ---------- */
 /** Full-frame cutaway: blurred copy of the image as backdrop, framed image fitted inside the safe zone, slow push-in,
  *  optional label above and a pulsing highlight box (normalised x0,y0,x1,y1 of the image) from `hlAt` (output s). */
-export const ShotCut: React.FC<{src: string; from: number; to: number; aspect: number; label?: string; hl?: [number, number, number, number]; hlAt?: number}> = (p) => {
+export const ShotCut: React.FC<{src: string; from: number; to: number; aspect: number; label?: string; hl?: [number, number, number, number]; hlAt?: number; hl2?: [number, number, number, number]; hl2At?: number}> = (p) => {
   const f0 = sec(p.from); const dur = sec(p.to) - f0;
   if (dur <= 0) return null;
   return (
     <Sequence from={f0} durationInFrames={dur} layout="none">
-      <ShotInner {...p} dur={dur} hlF={p.hlAt !== undefined ? sec(p.hlAt) - f0 : 10} />
+      <ShotInner {...p} dur={dur} hlF={p.hlAt !== undefined ? sec(p.hlAt) - f0 : 10} hl2F={p.hl2At !== undefined ? sec(p.hl2At) - f0 : 99999} />
     </Sequence>
   );
 };
-const ShotInner: React.FC<{src: string; aspect: number; label?: string; hl?: [number, number, number, number]; dur: number; hlF: number}> = ({src, aspect, label, hl, dur, hlF}) => {
+const ShotInner: React.FC<{src: string; aspect: number; label?: string; hl?: [number, number, number, number]; dur: number; hlF: number; hl2?: [number, number, number, number]; hl2F: number}> = ({src, aspect, label, hl: hl1, dur, hlF: hl1F, hl2, hl2F}) => {
   const f = useCurrentFrame();
   const o = interpolate(f, [0, 6, dur - 6, dur], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
   const pop = interpolate(f, [0, 12], [0.86, 1], {extrapolateRight: 'clamp', easing: Easing.out(Easing.back(1.5))});
@@ -200,6 +200,10 @@ const ShotInner: React.FC<{src: string; aspect: number; label?: string; hl?: [nu
   // fit inside x 70..1010 (940 wide) and y 330..1430 (1100 high): inside TikTok/IG safe zones
   const W = Math.min(940, 1100 * aspect); const H = W / aspect;
   const top = 330 + (1100 - H) / 2 + (label ? 30 : 0);
+  // second highlight (optional) takes over from the first at hl2F
+  const second = hl2 !== undefined && f >= hl2F;
+  const hl = second ? hl2 : hl1;
+  const hlF = second ? hl2F : hl1F;
   const k = interpolate(f, [hlF, hlF + 8], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
   const pulse = 1 + 0.025 * Math.sin((f - hlF) / 4) * k;
   const lp = interpolate(f, [2, 12], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
@@ -243,6 +247,46 @@ const BrollInner: React.FC<{src: string; dur: number; srcStart: number}> = ({src
         <OffthreadVideo src={staticFile(src)} startFrom={sec(srcStart)} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} />
       </AbsoluteFill>
       <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(0,0,0,0.45) 0%, rgba(0,0,0,0) 30%, rgba(0,0,0,0) 65%, rgba(0,0,0,0.5) 100%)'}} />
+    </AbsoluteFill>
+  );
+};
+
+/** Screen recording (portrait phone video) shown inside a phone frame, centred on x = 540, over a blurred gold backdrop.
+ *  `crop` = [top, bottom] fractions of the recording to hide (status bar / browser chrome). `label` = gold pill above. */
+export const PhoneVideoCut: React.FC<{src: string; from: number; to: number; aspect: number; srcStart?: number; rate?: number; label?: string; crop?: [number, number]}> = (p) => {
+  const f0 = sec(p.from); const dur = sec(p.to) - f0;
+  if (dur <= 0) return null;
+  return (
+    <Sequence from={f0} durationInFrames={dur} layout="none">
+      <PhoneVideoInner {...p} dur={dur} />
+    </Sequence>
+  );
+};
+const PhoneVideoInner: React.FC<{src: string; aspect: number; srcStart?: number; rate?: number; label?: string; crop?: [number, number]; dur: number}> = ({src, aspect, srcStart = 0, rate = 1, label, crop = [0, 0], dur}) => {
+  const f = useCurrentFrame();
+  const o = interpolate(f, [0, 6, dur - 6, dur], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const rise = interpolate(f, [0, 14], [140, 0], {extrapolateRight: 'clamp', easing: Easing.out(Easing.back(1.3))});
+  const push = interpolate(f, [0, dur], [1, 1.04]);
+  const lp = interpolate(f, [2, 12], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
+  const W = 560, B = 18;
+  const fullH = W / aspect;
+  const H = fullH * (1 - crop[0] - crop[1]);
+  const top = 300 + (label ? 70 : 0);
+  return (
+    <AbsoluteFill style={{opacity: o}}>
+      <AbsoluteFill style={{background: 'radial-gradient(circle at 50% 50%, #3a2a08 0%, #0e0a02 72%)'}} />
+      {label && (
+        <div style={{position: 'absolute', left: 0, right: 0, top: top - 76, textAlign: 'center', opacity: lp, transform: `translateY(${(1 - lp) * -20}px)`}}>
+          <span style={{display: 'inline-block', background: GOLD_SOLID, color: '#2a1a00', borderRadius: 16, padding: '8px 24px', fontFamily: FONT2, fontWeight: 700, fontSize: 30, letterSpacing: 2, textTransform: 'uppercase', boxShadow: '0 8px 24px rgba(0,0,0,0.5)'}}>{label}</span>
+        </div>
+      )}
+      <div style={{position: 'absolute', left: 540 - W / 2 - B, top: top + rise, width: W + 2 * B, height: H + 2 * B, borderRadius: 64, background: '#0b0b0d',
+        boxShadow: '0 40px 90px rgba(0,0,0,0.7), inset 0 0 0 3px #3a3a40', padding: B, transform: `scale(${push})`, transformOrigin: '50% 30%'}}>
+        <div style={{position: 'relative', width: W, height: H, borderRadius: 48, overflow: 'hidden', background: 'black'}}>
+          <OffthreadVideo src={staticFile(src)} startFrom={sec(srcStart)} playbackRate={rate} muted
+            style={{position: 'absolute', left: 0, top: -crop[0] * fullH, width: W, height: fullH}} />
+        </div>
+      </div>
     </AbsoluteFill>
   );
 };

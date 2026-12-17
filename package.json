@@ -36,7 +36,8 @@
     "preview:v37": "remotion render Simpanan500 out/preview_Simpanan500.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'",
     "preview:v38": "remotion render DinarRM2500 out/preview_DinarRM2500.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'",
     "preview:v39": "remotion render DanaKahwinDinar out/preview_DanaKahwinDinar.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'",
-    "preview:v40": "remotion render DanaUmrahDinar out/preview_DanaUmrahDinar.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'"
+    "preview:v40": "remotion render DanaUmrahDinar out/preview_DanaUmrahDinar.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'",
+    "preview:v41": "remotion render KahwinSimpanDuit out/preview_KahwinSimpanDuit.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'"
   },
   "dependencies": {
     "@fontsource/cinzel": "^5.3.0",
