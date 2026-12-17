@@ -13,7 +13,7 @@ const {at, sectionStart: S, sectionEnd: E} = tl;
 
 const M = {
   komen: at('komen', 'komen'),
-  soalan: at('komen', 'saya', 2),
+  soalan: at('komen', 'saya', 1),
   jawab: S('jawab'),
   jawapan: at('jawab', 'jawapannya'),
   duitAt: at('jawab', 'simpan'),
