@@ -32,6 +32,7 @@ import {DinarRM2500, v38} from './videos/v38';
 import {DanaKahwinDinar, v39} from './videos/v39';
 import {DanaUmrahDinar, v40} from './videos/v40';
 import {KahwinSimpanDuit, v41} from './videos/v41';
+import {HadiahEbookPercuma, v42} from './videos/v42';
 
 const defaults: EditProps = {preview: false, showSafeZones: false, hq: false};
 const common = {width: 1080, height: 1920, fps: 30, defaultProps: defaults};
@@ -69,5 +70,6 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="DanaKahwinDinar" component={DanaKahwinDinar} durationInFrames={v39.tl.total} {...common} />
     <Composition id="DanaUmrahDinar" component={DanaUmrahDinar} durationInFrames={v40.tl.total} {...common} />
     <Composition id="KahwinSimpanDuit" component={KahwinSimpanDuit} durationInFrames={v41.tl.total} {...common} />
+    <Composition id="HadiahEbookPercuma" component={HadiahEbookPercuma} durationInFrames={v42.tl.total} {...common} />
   </>
 );
