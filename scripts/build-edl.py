@@ -39,7 +39,7 @@ DROP = {(round(s, 2), w) for s, w in cfg.get("drop", [])}
 SIL_DB = -50.0
 FR = 0.02
 PAD_IN, PAD_OUT = cfg.get("pad_in", 0.10), cfg.get("pad_out", 0.14)  # per-video override: longer tail = softer sentence endings
-MAX_GAP = 0.40
+MAX_GAP = cfg.get("max_gap", 0.40)  # per-video: owner v39/v40 "cutting terlalu rapat" -> keep natural pauses up to this
 import wave, numpy as np
 wf = wave.open(str(ROOT / "public" / VID / "source" / "voice.wav")); sr = wf.getframerate()
 audio = np.frombuffer(wf.readframes(wf.getnframes()), np.int16).astype(np.float32) / 32768

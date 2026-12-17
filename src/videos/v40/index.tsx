@@ -29,7 +29,7 @@ const M = {
   g24: at('kedua', '24'),
   d5: at('kedua', '5'),
   boleh: at('kedua', 'boleh'),
-  cover: at('kedua', 'cover'),
+  cover: at('kedua', 'convert'),
   cta: at('cta', 'jadi'),
   pin: at('cta', 'tengok'),
   isi: at('cta', 'isi'),
@@ -64,7 +64,7 @@ const ITEMS: GItem[] = [
     ]} />
   )},
   {from: M.boleh - 0.1, to: E('kedua') + 0.15, render: (d, r) => (
-    <TitleCard dur={d} icon={<IconCoin size={80} />} label="Boleh jual terus dari akaun GAP" title="COVER DANA UMRAH" size={58} />
+    <TitleCard dur={d} icon={<IconCoin size={80} />} label="Boleh jual terus dari akaun GAP" title="CONVERT KE DANA UMRAH" size={54} />
   )},
   {from: M.cta, to: 9999, render: (d, r) => (
     <CtaCard dur={d} head="Nak saya bantu?" pin={r(M.pin)} guide={r(M.isi)} guideText="Isi BEG BIRU" />
@@ -107,6 +107,7 @@ export const v40: VideoDef = {
   music: {file: 'bgm.mp3', startAt: 90, gain: 0.5},
   focus: {to: E('hook') + 0.15},
   smooth: 5,
+  audioTail: false,
   softZoom: true,
 };
 export const DanaUmrahDinar: React.FC<EditProps> = (p) => <Edit def={v40} {...p} />;
