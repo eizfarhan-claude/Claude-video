@@ -55,6 +55,7 @@
     "@types/react": "^18.3.31",
     "typescript": "^7.0.2",
     "preview:v44": "remotion render SepuluhRibuDuaTahun out/preview_SepuluhRibuDuaTahun.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'",
-    "preview:v45": "remotion render PetakBulat out/preview_PetakBulat.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'"
+    "preview:v45": "remotion render PetakBulat out/preview_PetakBulat.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'",
+    "preview:v46": "remotion render SatuDinarLimaBulan out/preview_SatuDinarLimaBulan.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'"
   }
 }

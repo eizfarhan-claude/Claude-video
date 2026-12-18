@@ -23,7 +23,7 @@ HARD = set()
 def _edge(v):
     if isinstance(v, str) and v.endswith("!"):
         HARD.add(round(float(v[:-1]), 3)); return float(v[:-1])
-    return v
+    return float(v)
 RANGES = [(r[0], _edge(r[1]), _edge(r[2])) for r in cfg["ranges"]]
 CUTS = [tuple(c) for c in cfg.get("cuts", [])]
 FIX = cfg.get("fix", {})
