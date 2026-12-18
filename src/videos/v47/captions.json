@@ -1,0 +1,1286 @@
+[
+ {
+  "text": "Berita",
+  "start": 0,
+  "end": 0.82,
+  "section": "hook"
+ },
+ {
+  "text": "baik",
+  "start": 0.82,
+  "end": 1.04,
+  "section": "hook"
+ },
+ {
+  "text": "untuk",
+  "start": 1.04,
+  "end": 1.22,
+  "section": "hook"
+ },
+ {
+  "text": "semua",
+  "start": 1.22,
+  "end": 1.56,
+  "section": "hook"
+ },
+ {
+  "text": "rakyat",
+  "start": 1.56,
+  "end": 1.94,
+  "section": "hook"
+ },
+ {
+  "text": "Malaysia,",
+  "start": 1.94,
+  "end": 2.08,
+  "section": "hook"
+ },
+ {
+  "text": "dividen",
+  "start": 2.42,
+  "end": 3.06,
+  "section": "dividen"
+ },
+ {
+  "text": "ASB",
+  "start": 3.06,
+  "end": 3.5,
+  "section": "dividen"
+ },
+ {
+  "text": "berada",
+  "start": 3.5,
+  "end": 3.9,
+  "section": "dividen"
+ },
+ {
+  "text": "di",
+  "start": 3.9,
+  "end": 4.06,
+  "section": "dividen"
+ },
+ {
+  "text": "paras",
+  "start": 4.06,
+  "end": 4.28,
+  "section": "dividen"
+ },
+ {
+  "text": "yang",
+  "start": 4.28,
+  "end": 4.54,
+  "section": "dividen"
+ },
+ {
+  "text": "paling",
+  "start": 4.54,
+  "end": 4.88,
+  "section": "dividen"
+ },
+ {
+  "text": "tinggi",
+  "start": 4.88,
+  "end": 5.36,
+  "section": "dividen"
+ },
+ {
+  "text": "sejak",
+  "start": 5.36,
+  "end": 5.68,
+  "section": "dividen"
+ },
+ {
+  "text": "7",
+  "start": 5.68,
+  "end": 5.9,
+  "section": "dividen"
+ },
+ {
+  "text": "tahun",
+  "start": 5.9,
+  "end": 6.24,
+  "section": "dividen"
+ },
+ {
+  "text": "yang",
+  "start": 6.24,
+  "end": 6.38,
+  "section": "dividen"
+ },
+ {
+  "text": "lalu",
+  "start": 6.38,
+  "end": 6.74,
+  "section": "dividen"
+ },
+ {
+  "text": "iaitu",
+  "start": 6.74,
+  "end": 7.34,
+  "section": "dividen"
+ },
+ {
+  "text": "sekitar",
+  "start": 7.34,
+  "end": 8.08,
+  "section": "dividen"
+ },
+ {
+  "text": "6%.",
+  "start": 8.08,
+  "end": 8.64,
+  "section": "dividen"
+ },
+ {
+  "text": "Jadi",
+  "start": 8.64,
+  "end": 8.96,
+  "section": "dividen"
+ },
+ {
+  "text": "saya",
+  "start": 8.96,
+  "end": 9.1,
+  "section": "tahniah"
+ },
+ {
+  "text": "nak",
+  "start": 9.1,
+  "end": 9.2,
+  "section": "tahniah"
+ },
+ {
+  "text": "ucapkan",
+  "start": 9.2,
+  "end": 9.48,
+  "section": "tahniah"
+ },
+ {
+  "text": "tahniah",
+  "start": 9.48,
+  "end": 9.98,
+  "section": "tahniah"
+ },
+ {
+  "text": "kepada",
+  "start": 9.98,
+  "end": 10.14,
+  "section": "tahniah"
+ },
+ {
+  "text": "semua",
+  "start": 10.14,
+  "end": 10.64,
+  "section": "tahniah"
+ },
+ {
+  "text": "penyimpan-penyimpan",
+  "start": 10.64,
+  "end": 11.62,
+  "section": "tahniah"
+ },
+ {
+  "text": "duit",
+  "start": 11.62,
+  "end": 11.88,
+  "section": "tahniah"
+ },
+ {
+  "text": "dalam",
+  "start": 11.88,
+  "end": 12.1,
+  "section": "tahniah"
+ },
+ {
+  "text": "ASB.",
+  "start": 12.1,
+  "end": 12.76,
+  "section": "tahniah"
+ },
+ {
+  "text": "Kalau",
+  "start": 13.1,
+  "end": 13.26,
+  "section": "contoh"
+ },
+ {
+  "text": "anda",
+  "start": 13.26,
+  "end": 13.48,
+  "section": "contoh"
+ },
+ {
+  "text": "simpan",
+  "start": 13.48,
+  "end": 13.98,
+  "section": "contoh"
+ },
+ {
+  "text": "RM100,000",
+  "start": 13.98,
+  "end": 14.74,
+  "section": "contoh"
+ },
+ {
+  "text": "dalam",
+  "start": 14.74,
+  "end": 15.08,
+  "section": "contoh"
+ },
+ {
+  "text": "ASB,",
+  "start": 15.08,
+  "end": 15.6,
+  "section": "contoh"
+ },
+ {
+  "text": "maksudnya",
+  "start": 15.62,
+  "end": 16.04,
+  "section": "contoh"
+ },
+ {
+  "text": "anda",
+  "start": 16.04,
+  "end": 16.28,
+  "section": "contoh"
+ },
+ {
+  "text": "akan",
+  "start": 16.28,
+  "end": 16.46,
+  "section": "contoh"
+ },
+ {
+  "text": "dapat",
+  "start": 16.46,
+  "end": 16.72,
+  "section": "contoh"
+ },
+ {
+  "text": "sekitar",
+  "start": 16.72,
+  "end": 17.38,
+  "section": "contoh"
+ },
+ {
+  "text": "RM6,000",
+  "start": 17.38,
+  "end": 18.04,
+  "section": "contoh"
+ },
+ {
+  "text": "dividen,",
+  "start": 18.04,
+  "end": 18.98,
+  "section": "contoh"
+ },
+ {
+  "text": "hasil",
+  "start": 19.42,
+  "end": 19.9,
+  "section": "contoh"
+ },
+ {
+  "text": "daripada",
+  "start": 19.9,
+  "end": 20.22,
+  "section": "contoh"
+ },
+ {
+  "text": "simpanan",
+  "start": 20.22,
+  "end": 20.64,
+  "section": "contoh"
+ },
+ {
+  "text": "anda",
+  "start": 20.64,
+  "end": 20.82,
+  "section": "contoh"
+ },
+ {
+  "text": "dalam",
+  "start": 20.82,
+  "end": 21.3,
+  "section": "contoh"
+ },
+ {
+  "text": "ASB",
+  "start": 21.3,
+  "end": 21.86,
+  "section": "contoh"
+ },
+ {
+  "text": "pada",
+  "start": 21.86,
+  "end": 22.14,
+  "section": "contoh"
+ },
+ {
+  "text": "tahun",
+  "start": 22.14,
+  "end": 22.54,
+  "section": "contoh"
+ },
+ {
+  "text": "depan.",
+  "start": 22.54,
+  "end": 22.98,
+  "section": "contoh"
+ },
+ {
+  "text": "Jadi",
+  "start": 22.98,
+  "end": 23.36,
+  "section": "soalan"
+ },
+ {
+  "text": "bila",
+  "start": 23.36,
+  "end": 23.66,
+  "section": "soalan"
+ },
+ {
+  "text": "dah",
+  "start": 23.66,
+  "end": 23.74,
+  "section": "soalan"
+ },
+ {
+  "text": "dapat",
+  "start": 23.74,
+  "end": 23.98,
+  "section": "soalan"
+ },
+ {
+  "text": "dividen,",
+  "start": 23.98,
+  "end": 24.48,
+  "section": "soalan"
+ },
+ {
+  "text": "apa",
+  "start": 24.5,
+  "end": 24.82,
+  "section": "soalan"
+ },
+ {
+  "text": "kita",
+  "start": 24.82,
+  "end": 25.16,
+  "section": "soalan"
+ },
+ {
+  "text": "nak",
+  "start": 25.16,
+  "end": 25.34,
+  "section": "soalan"
+ },
+ {
+  "text": "buat",
+  "start": 25.34,
+  "end": 25.54,
+  "section": "soalan"
+ },
+ {
+  "text": "daripada",
+  "start": 25.54,
+  "end": 25.86,
+  "section": "soalan"
+ },
+ {
+  "text": "dividen",
+  "start": 25.86,
+  "end": 26.28,
+  "section": "soalan"
+ },
+ {
+  "text": "tadi?",
+  "start": 26.28,
+  "end": 26.42,
+  "section": "soalan"
+ },
+ {
+  "text": "Adakah",
+  "start": 26.58,
+  "end": 26.94,
+  "section": "soalan"
+ },
+ {
+  "text": "kita",
+  "start": 26.94,
+  "end": 27.1,
+  "section": "soalan"
+ },
+ {
+  "text": "nak",
+  "start": 27.1,
+  "end": 27.28,
+  "section": "soalan"
+ },
+ {
+  "text": "enjoy?",
+  "start": 27.28,
+  "end": 27.56,
+  "section": "soalan"
+ },
+ {
+  "text": "Ataupun",
+  "start": 28.14,
+  "end": 28.52,
+  "section": "soalan"
+ },
+ {
+  "text": "nak",
+  "start": 28.52,
+  "end": 28.72,
+  "section": "soalan"
+ },
+ {
+  "text": "meraikan",
+  "start": 28.72,
+  "end": 29.42,
+  "section": "soalan"
+ },
+ {
+  "text": "keuntungan",
+  "start": 29.42,
+  "end": 30.46,
+  "section": "soalan"
+ },
+ {
+  "text": "ASB",
+  "start": 30.46,
+  "end": 30.98,
+  "section": "soalan"
+ },
+ {
+  "text": "kita,",
+  "start": 30.98,
+  "end": 31.18,
+  "section": "soalan"
+ },
+ {
+  "text": "ataupun",
+  "start": 31.18,
+  "end": 32.08,
+  "section": "soalan"
+ },
+ {
+  "text": "nak",
+  "start": 32.08,
+  "end": 32.5,
+  "section": "soalan"
+ },
+ {
+  "text": "simpan.",
+  "start": 32.5,
+  "end": 32.94,
+  "section": "soalan"
+ },
+ {
+  "text": "Antara",
+  "start": 33.1,
+  "end": 33.9,
+  "section": "mentor"
+ },
+ {
+  "text": "pesanan",
+  "start": 33.9,
+  "end": 34.3,
+  "section": "mentor"
+ },
+ {
+  "text": "daripada",
+  "start": 34.3,
+  "end": 34.62,
+  "section": "mentor"
+ },
+ {
+  "text": "mentor",
+  "start": 34.62,
+  "end": 34.88,
+  "section": "mentor"
+ },
+ {
+  "text": "saya",
+  "start": 34.88,
+  "end": 35.06,
+  "section": "mentor"
+ },
+ {
+  "text": "adalah",
+  "start": 35.06,
+  "end": 35.44,
+  "section": "mentor"
+ },
+ {
+  "text": "orang",
+  "start": 35.44,
+  "end": 35.88,
+  "section": "mentor"
+ },
+ {
+  "text": "kaya",
+  "start": 35.88,
+  "end": 36.38,
+  "section": "mentor"
+ },
+ {
+  "text": "dia",
+  "start": 36.38,
+  "end": 36.56,
+  "section": "mentor"
+ },
+ {
+  "text": "tak",
+  "start": 36.56,
+  "end": 36.76,
+  "section": "mentor"
+ },
+ {
+  "text": "akan",
+  "start": 36.76,
+  "end": 36.9,
+  "section": "mentor"
+ },
+ {
+  "text": "tarah",
+  "start": 36.9,
+  "end": 37.3,
+  "section": "mentor"
+ },
+ {
+  "text": "keuntungan,",
+  "start": 37.3,
+  "end": 38.08,
+  "section": "mentor"
+ },
+ {
+  "text": "simpanan",
+  "start": 38.34,
+  "end": 38.94,
+  "section": "mentor"
+ },
+ {
+  "text": "ataupun",
+  "start": 38.94,
+  "end": 39.26,
+  "section": "mentor"
+ },
+ {
+  "text": "kekayaan",
+  "start": 39.26,
+  "end": 39.84,
+  "section": "mentor"
+ },
+ {
+  "text": "mereka.",
+  "start": 39.84,
+  "end": 40.02,
+  "section": "mentor"
+ },
+ {
+  "text": "Jadi",
+  "start": 40.22,
+  "end": 40.36,
+  "section": "satu"
+ },
+ {
+  "text": "bagi",
+  "start": 40.36,
+  "end": 40.7,
+  "section": "satu"
+ },
+ {
+  "text": "anda",
+  "start": 40.7,
+  "end": 40.8,
+  "section": "satu"
+ },
+ {
+  "text": "yang",
+  "start": 40.8,
+  "end": 41.08,
+  "section": "satu"
+ },
+ {
+  "text": "mana",
+  "start": 41.08,
+  "end": 41.26,
+  "section": "satu"
+ },
+ {
+  "text": "dapat",
+  "start": 41.26,
+  "end": 41.48,
+  "section": "satu"
+ },
+ {
+  "text": "dividen,",
+  "start": 41.48,
+  "end": 42.04,
+  "section": "satu"
+ },
+ {
+  "text": "tak",
+  "start": 42.04,
+  "end": 42.14,
+  "section": "satu"
+ },
+ {
+  "text": "kisahlah",
+  "start": 42.14,
+  "end": 42.48,
+  "section": "satu"
+ },
+ {
+  "text": "tinggi",
+  "start": 42.48,
+  "end": 42.82,
+  "section": "satu"
+ },
+ {
+  "text": "ataupun",
+  "start": 42.82,
+  "end": 43.1,
+  "section": "satu"
+ },
+ {
+  "text": "rendah,",
+  "start": 43.1,
+  "end": 43.46,
+  "section": "satu"
+ },
+ {
+  "text": "perkara",
+  "start": 43.46,
+  "end": 43.86,
+  "section": "satu"
+ },
+ {
+  "text": "pertama",
+  "start": 43.86,
+  "end": 44.08,
+  "section": "satu"
+ },
+ {
+  "text": "adalah",
+  "start": 44.08,
+  "end": 44.54,
+  "section": "satu"
+ },
+ {
+  "text": "jangan",
+  "start": 44.54,
+  "end": 44.98,
+  "section": "satu"
+ },
+ {
+  "text": "terus",
+  "start": 44.98,
+  "end": 45.36,
+  "section": "satu"
+ },
+ {
+  "text": "belanjakan",
+  "start": 45.36,
+  "end": 45.96,
+  "section": "satu"
+ },
+ {
+  "text": "dividen",
+  "start": 45.96,
+  "end": 46.96,
+  "section": "satu"
+ },
+ {
+  "text": "tadi.",
+  "start": 46.96,
+  "end": 47.08,
+  "section": "satu"
+ },
+ {
+  "text": "Yang",
+  "start": 47.54,
+  "end": 47.62,
+  "section": "dua"
+ },
+ {
+  "text": "kedua,",
+  "start": 47.62,
+  "end": 48.04,
+  "section": "dua"
+ },
+ {
+  "text": "jangan",
+  "start": 48.04,
+  "end": 48.26,
+  "section": "dua"
+ },
+ {
+  "text": "raikan",
+  "start": 48.26,
+  "end": 49.9,
+  "section": "dua"
+ },
+ {
+  "text": "dividen",
+  "start": 49.9,
+  "end": 50.56,
+  "section": "dua"
+ },
+ {
+  "text": "dengan",
+  "start": 50.56,
+  "end": 50.78,
+  "section": "dua"
+ },
+ {
+  "text": "membeli,",
+  "start": 50.78,
+  "end": 51.44,
+  "section": "dua"
+ },
+ {
+  "text": "shopping",
+  "start": 51.44,
+  "end": 51.88,
+  "section": "dua"
+ },
+ {
+  "text": "dan",
+  "start": 51.88,
+  "end": 52.12,
+  "section": "dua"
+ },
+ {
+  "text": "sebagainya",
+  "start": 52.12,
+  "end": 52.68,
+  "section": "dua"
+ },
+ {
+  "text": "sebab",
+  "start": 52.68,
+  "end": 52.92,
+  "section": "dua"
+ },
+ {
+  "text": "apa",
+  "start": 52.92,
+  "end": 53.12,
+  "section": "dua"
+ },
+ {
+  "text": "dua",
+  "start": 53.12,
+  "end": 53.38,
+  "section": "dua"
+ },
+ {
+  "text": "perbuatan",
+  "start": 53.38,
+  "end": 53.9,
+  "section": "dua"
+ },
+ {
+  "text": "ini",
+  "start": 53.9,
+  "end": 54.14,
+  "section": "dua"
+ },
+ {
+  "text": "anda",
+  "start": 54.56,
+  "end": 54.78,
+  "section": "dua"
+ },
+ {
+  "text": "sedang",
+  "start": 54.78,
+  "end": 55.16,
+  "section": "dua"
+ },
+ {
+  "text": "tarah",
+  "start": 55.16,
+  "end": 55.52,
+  "section": "dua"
+ },
+ {
+  "text": "kekayaan",
+  "start": 55.52,
+  "end": 56.1,
+  "section": "dua"
+ },
+ {
+  "text": "anda.",
+  "start": 56.1,
+  "end": 56.28,
+  "section": "dua"
+ },
+ {
+  "text": "Jadi",
+  "start": 56.3,
+  "end": 56.42,
+  "section": "buat"
+ },
+ {
+  "text": "apa",
+  "start": 56.42,
+  "end": 56.7,
+  "section": "buat"
+ },
+ {
+  "text": "yang",
+  "start": 56.7,
+  "end": 56.92,
+  "section": "buat"
+ },
+ {
+  "text": "anda",
+  "start": 56.92,
+  "end": 57.12,
+  "section": "buat"
+ },
+ {
+  "text": "boleh",
+  "start": 57.12,
+  "end": 57.3,
+  "section": "buat"
+ },
+ {
+  "text": "buat",
+  "start": 57.3,
+  "end": 57.52,
+  "section": "buat"
+ },
+ {
+  "text": "adalah",
+  "start": 57.52,
+  "end": 57.74,
+  "section": "buat"
+ },
+ {
+  "text": "yang",
+  "start": 57.74,
+  "end": 58.3,
+  "section": "buat"
+ },
+ {
+  "text": "pertama",
+  "start": 58.3,
+  "end": 58.74,
+  "section": "buat"
+ },
+ {
+  "text": "reinvest",
+  "start": 58.74,
+  "end": 59.66,
+  "section": "buat"
+ },
+ {
+  "text": "balik",
+  "start": 59.66,
+  "end": 60.1,
+  "section": "buat"
+ },
+ {
+  "text": "dividen",
+  "start": 60.1,
+  "end": 60.56,
+  "section": "buat"
+ },
+ {
+  "text": "tadi",
+  "start": 60.56,
+  "end": 60.7,
+  "section": "buat"
+ },
+ {
+  "text": "dalam",
+  "start": 60.7,
+  "end": 61.04,
+  "section": "buat"
+ },
+ {
+  "text": "ASB",
+  "start": 61.04,
+  "end": 61.72,
+  "section": "buat"
+ },
+ {
+  "text": "ataupun",
+  "start": 61.72,
+  "end": 62.14,
+  "section": "buat"
+ },
+ {
+  "text": "simpanan",
+  "start": 62.14,
+  "end": 62.66,
+  "section": "buat"
+ },
+ {
+  "text": "emas.",
+  "start": 62.66,
+  "end": 63.0,
+  "section": "buat"
+ },
+ {
+  "text": "Reinvest",
+  "start": 63.18,
+  "end": 63.86,
+  "section": "buat"
+ },
+ {
+  "text": "dalam",
+  "start": 63.86,
+  "end": 64.12,
+  "section": "buat"
+ },
+ {
+  "text": "ASB",
+  "start": 64.12,
+  "end": 64.62,
+  "section": "buat"
+ },
+ {
+  "text": "untuk",
+  "start": 64.62,
+  "end": 64.88,
+  "section": "buat"
+ },
+ {
+  "text": "dapatkan",
+  "start": 64.88,
+  "end": 65.44,
+  "section": "buat"
+ },
+ {
+  "text": "compounding",
+  "start": 65.44,
+  "end": 66.08,
+  "section": "buat"
+ },
+ {
+  "text": "effect.",
+  "start": 66.08,
+  "end": 66.28,
+  "section": "buat"
+ },
+ {
+  "text": "Reinvest",
+  "start": 66.72,
+  "end": 67.06,
+  "section": "buat"
+ },
+ {
+  "text": "dalam",
+  "start": 67.06,
+  "end": 67.28,
+  "section": "buat"
+ },
+ {
+  "text": "emas",
+  "start": 67.28,
+  "end": 67.74,
+  "section": "buat"
+ },
+ {
+  "text": "untuk",
+  "start": 67.74,
+  "end": 67.94,
+  "section": "buat"
+ },
+ {
+  "text": "tukarkan",
+  "start": 67.94,
+  "end": 68.4,
+  "section": "buat"
+ },
+ {
+  "text": "kepada",
+  "start": 68.4,
+  "end": 68.78,
+  "section": "buat"
+ },
+ {
+  "text": "simpanan",
+  "start": 68.78,
+  "end": 69.66,
+  "section": "buat"
+ },
+ {
+  "text": "jangka",
+  "start": 69.66,
+  "end": 69.94,
+  "section": "buat"
+ },
+ {
+  "text": "masa",
+  "start": 69.94,
+  "end": 70.2,
+  "section": "buat"
+ },
+ {
+  "text": "yang",
+  "start": 70.2,
+  "end": 70.64,
+  "section": "buat"
+ },
+ {
+  "text": "panjang.",
+  "start": 70.64,
+  "end": 71.22,
+  "section": "buat"
+ },
+ {
+  "text": "Jadi",
+  "start": 71.24,
+  "end": 71.54,
+  "section": "pastikan"
+ },
+ {
+  "text": "pastikan",
+  "start": 71.54,
+  "end": 72.06,
+  "section": "pastikan"
+ },
+ {
+  "text": "dapat",
+  "start": 72.06,
+  "end": 72.26,
+  "section": "pastikan"
+ },
+ {
+  "text": "dividen",
+  "start": 72.26,
+  "end": 72.76,
+  "section": "pastikan"
+ },
+ {
+  "text": "jangan",
+  "start": 72.76,
+  "end": 72.86,
+  "section": "pastikan"
+ },
+ {
+  "text": "sampai",
+  "start": 72.86,
+  "end": 73.28,
+  "section": "pastikan"
+ },
+ {
+  "text": "terguna.",
+  "start": 73.28,
+  "end": 73.82,
+  "section": "pastikan"
+ },
+ {
+  "text": "Reinvest",
+  "start": 74.26,
+  "end": 74.66,
+  "section": "pastikan"
+ },
+ {
+  "text": "supaya",
+  "start": 74.66,
+  "end": 75.22,
+  "section": "pastikan"
+ },
+ {
+  "text": "kita",
+  "start": 75.22,
+  "end": 75.32,
+  "section": "pastikan"
+ },
+ {
+  "text": "dapat",
+  "start": 75.32,
+  "end": 75.54,
+  "section": "pastikan"
+ },
+ {
+  "text": "keuntungan",
+  "start": 75.54,
+  "end": 76.06,
+  "section": "pastikan"
+ },
+ {
+  "text": "yang",
+  "start": 76.06,
+  "end": 76.11,
+  "section": "pastikan"
+ },
+ {
+  "text": "lebih",
+  "start": 76.1,
+  "end": 76.28,
+  "section": "pastikan"
+ },
+ {
+  "text": "besar",
+  "start": 76.28,
+  "end": 76.58,
+  "section": "pastikan"
+ },
+ {
+  "text": "pada",
+  "start": 76.58,
+  "end": 77.02,
+  "section": "pastikan"
+ },
+ {
+  "text": "masa",
+  "start": 77.02,
+  "end": 77.42,
+  "section": "pastikan"
+ },
+ {
+  "text": "yang",
+  "start": 77.42,
+  "end": 77.7,
+  "section": "pastikan"
+ },
+ {
+  "text": "akan",
+  "start": 77.7,
+  "end": 78.2,
+  "section": "pastikan"
+ },
+ {
+  "text": "datang.",
+  "start": 78.2,
+  "end": 78.58,
+  "section": "pastikan"
+ },
+ {
+  "text": "Jadi",
+  "start": 78.58,
+  "end": 78.94,
+  "section": "cta"
+ },
+ {
+  "text": "bagi",
+  "start": 78.94,
+  "end": 79.26,
+  "section": "cta"
+ },
+ {
+  "text": "anda",
+  "start": 79.26,
+  "end": 79.38,
+  "section": "cta"
+ },
+ {
+  "text": "yang",
+  "start": 79.38,
+  "end": 79.62,
+  "section": "cta"
+ },
+ {
+  "text": "mana",
+  "start": 79.62,
+  "end": 79.76,
+  "section": "cta"
+ },
+ {
+  "text": "nak",
+  "start": 79.76,
+  "end": 79.92,
+  "section": "cta"
+ },
+ {
+  "text": "reinvest",
+  "start": 79.92,
+  "end": 80.38,
+  "section": "cta"
+ },
+ {
+  "text": "kepada",
+  "start": 80.38,
+  "end": 80.58,
+  "section": "cta"
+ },
+ {
+  "text": "simpan",
+  "start": 80.58,
+  "end": 81.16,
+  "section": "cta"
+ },
+ {
+  "text": "emas,",
+  "start": 81.16,
+  "end": 81.64,
+  "section": "cta"
+ },
+ {
+  "text": "boleh",
+  "start": 81.86,
+  "end": 82.02,
+  "section": "cta"
+ },
+ {
+  "text": "tengok",
+  "start": 82.02,
+  "end": 82.26,
+  "section": "cta"
+ },
+ {
+  "text": "pin",
+  "start": 82.26,
+  "end": 82.44,
+  "section": "cta"
+ },
+ {
+  "text": "video",
+  "start": 82.44,
+  "end": 82.7,
+  "section": "cta"
+ },
+ {
+  "text": "ataupun",
+  "start": 82.7,
+  "end": 83.22,
+  "section": "cta"
+ },
+ {
+  "text": "isi",
+  "start": 83.22,
+  "end": 83.5,
+  "section": "cta"
+ },
+ {
+  "text": "beg",
+  "start": 83.5,
+  "end": 83.62,
+  "section": "cta"
+ },
+ {
+  "text": "biru",
+  "start": 83.62,
+  "end": 84.04,
+  "section": "cta"
+ },
+ {
+  "text": "untuk",
+  "start": 84.04,
+  "end": 84.34,
+  "section": "cta"
+ },
+ {
+  "text": "saya",
+  "start": 84.34,
+  "end": 84.72,
+  "section": "cta"
+ },
+ {
+  "text": "bantu.",
+  "start": 84.72,
+  "end": 85.16,
+  "section": "cta"
+ }
+]
