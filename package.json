@@ -38,7 +38,8 @@
     "preview:v39": "remotion render DanaKahwinDinar out/preview_DanaKahwinDinar.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'",
     "preview:v40": "remotion render DanaUmrahDinar out/preview_DanaUmrahDinar.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'",
     "preview:v41": "remotion render KahwinSimpanDuit out/preview_KahwinSimpanDuit.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'",
-    "preview:v42": "remotion render HadiahEbookPercuma out/preview_HadiahEbookPercuma.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'"
+    "preview:v42": "remotion render HadiahEbookPercuma out/preview_HadiahEbookPercuma.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'",
+    "preview:v43": "remotion render SeribuLimaDinar out/preview_SeribuLimaDinar.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'"
   },
   "dependencies": {
     "@fontsource/cinzel": "^5.3.0",

@@ -36,7 +36,7 @@ DROP = {(round(s, 2), w) for s, w in cfg.get("drop", [])}
 #   - a START never clips an onset: if inside speech, move back to the preceding silence;
 #     if in silence, push it forward to first speech - PAD_IN (no delay before the first word).
 # Internal pauses longer than MAX_GAP are squeezed to PAD_OUT + PAD_IN.
-SIL_DB = -50.0
+SIL_DB = cfg.get("sil_db", -50.0)  # noisy rooms: per-video override (silence floor + ~4 dB)
 FR = 0.02
 PAD_IN, PAD_OUT = cfg.get("pad_in", 0.10), cfg.get("pad_out", 0.14)  # per-video override: longer tail = softer sentence endings
 MAX_GAP = 0.40
