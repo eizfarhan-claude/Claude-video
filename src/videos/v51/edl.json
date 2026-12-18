@@ -1,0 +1,1022 @@
+{
+ "fps": 30,
+ "durationInFrames": 1842,
+ "clips": [
+  {
+   "section": "hook",
+   "srcFrom": 88,
+   "durationInFrames": 163,
+   "outFrom": 0
+  },
+  {
+   "section": "cepat",
+   "srcFrom": 253,
+   "durationInFrames": 59,
+   "outFrom": 163
+  },
+  {
+   "section": "berat",
+   "srcFrom": 478,
+   "durationInFrames": 141,
+   "outFrom": 222
+  },
+  {
+   "section": "berat",
+   "srcFrom": 711,
+   "durationInFrames": 97,
+   "outFrom": 363
+  },
+  {
+   "section": "satu",
+   "srcFrom": 838,
+   "durationInFrames": 179,
+   "outFrom": 460
+  },
+  {
+   "section": "satu",
+   "srcFrom": 1038,
+   "durationInFrames": 8,
+   "outFrom": 639
+  },
+  {
+   "section": "satu",
+   "srcFrom": 1049,
+   "durationInFrames": 75,
+   "outFrom": 647
+  },
+  {
+   "section": "dua",
+   "srcFrom": 1553,
+   "durationInFrames": 234,
+   "outFrom": 722
+  },
+  {
+   "section": "hasil",
+   "srcFrom": 2056,
+   "durationInFrames": 346,
+   "outFrom": 956
+  },
+  {
+   "section": "ingat",
+   "srcFrom": 2412,
+   "durationInFrames": 247,
+   "outFrom": 1302
+  },
+  {
+   "section": "cta",
+   "srcFrom": 2659,
+   "durationInFrames": 293,
+   "outFrom": 1549
+  }
+ ],
+ "words": [
+  {
+   "text": "Sebenarnya",
+   "start": 0.0,
+   "end": 0.447,
+   "section": "hook"
+  },
+  {
+   "text": "nak",
+   "start": 0.447,
+   "end": 0.587,
+   "section": "hook"
+  },
+  {
+   "text": "miliki",
+   "start": 0.587,
+   "end": 1.027,
+   "section": "hook"
+  },
+  {
+   "text": "5",
+   "start": 1.027,
+   "end": 1.247,
+   "section": "hook"
+  },
+  {
+   "text": "dinar",
+   "start": 1.247,
+   "end": 1.587,
+   "section": "hook"
+  },
+  {
+   "text": "emas",
+   "start": 1.587,
+   "end": 1.927,
+   "section": "hook"
+  },
+  {
+   "text": "ini",
+   "start": 1.927,
+   "end": 2.087,
+   "section": "hook"
+  },
+  {
+   "text": "Senang",
+   "start": 2.087,
+   "end": 2.687,
+   "section": "hook"
+  },
+  {
+   "text": "sahaja",
+   "start": 2.687,
+   "end": 3.107,
+   "section": "hook"
+  },
+  {
+   "text": "kalau",
+   "start": 3.107,
+   "end": 3.327,
+   "section": "hook"
+  },
+  {
+   "text": "anda",
+   "start": 3.327,
+   "end": 3.607,
+   "section": "hook"
+  },
+  {
+   "text": "tahu",
+   "start": 3.607,
+   "end": 3.967,
+   "section": "hook"
+  },
+  {
+   "text": "cara",
+   "start": 3.967,
+   "end": 4.287,
+   "section": "hook"
+  },
+  {
+   "text": "dan",
+   "start": 4.287,
+   "end": 4.667,
+   "section": "hook"
+  },
+  {
+   "text": "kaedah",
+   "start": 4.667,
+   "end": 5.247,
+   "section": "hook"
+  },
+  {
+   "text": "Untuk",
+   "start": 5.433,
+   "end": 5.7,
+   "section": "cepat"
+  },
+  {
+   "text": "anda",
+   "start": 5.7,
+   "end": 5.82,
+   "section": "cepat"
+  },
+  {
+   "text": "capai",
+   "start": 5.82,
+   "end": 6.34,
+   "section": "cepat"
+  },
+  {
+   "text": "dengan",
+   "start": 6.34,
+   "end": 6.46,
+   "section": "cepat"
+  },
+  {
+   "text": "lebih",
+   "start": 6.46,
+   "end": 6.82,
+   "section": "cepat"
+  },
+  {
+   "text": "cepat",
+   "start": 6.82,
+   "end": 7.32,
+   "section": "cepat"
+  },
+  {
+   "text": "Jadi",
+   "start": 7.32,
+   "end": 7.4,
+   "section": "cepat"
+  },
+  {
+   "text": "Jadi",
+   "start": 7.4,
+   "end": 7.467,
+   "section": "berat"
+  },
+  {
+   "text": "5",
+   "start": 7.467,
+   "end": 7.787,
+   "section": "berat"
+  },
+  {
+   "text": "dinar",
+   "start": 7.787,
+   "end": 8.007,
+   "section": "berat"
+  },
+  {
+   "text": "emas",
+   "start": 8.007,
+   "end": 8.387,
+   "section": "berat"
+  },
+  {
+   "text": "ni",
+   "start": 8.387,
+   "end": 8.467,
+   "section": "berat"
+  },
+  {
+   "text": "sebenarnya",
+   "start": 8.467,
+   "end": 9.147,
+   "section": "berat"
+  },
+  {
+   "text": "beratnya",
+   "start": 9.147,
+   "end": 9.807,
+   "section": "berat"
+  },
+  {
+   "text": "hanyalah",
+   "start": 9.807,
+   "end": 10.167,
+   "section": "berat"
+  },
+  {
+   "text": "21.25",
+   "start": 10.167,
+   "end": 11.267,
+   "section": "berat"
+  },
+  {
+   "text": "gram",
+   "start": 11.267,
+   "end": 11.727,
+   "section": "berat"
+  },
+  {
+   "text": "dan",
+   "start": 11.727,
+   "end": 12.1,
+   "section": "berat"
+  },
+  {
+   "text": "Dan",
+   "start": 12.1,
+   "end": 12.24,
+   "section": "berat"
+  },
+  {
+   "text": "dia",
+   "start": 12.24,
+   "end": 12.4,
+   "section": "berat"
+  },
+  {
+   "text": "adalah",
+   "start": 12.4,
+   "end": 12.54,
+   "section": "berat"
+  },
+  {
+   "text": "cilik",
+   "start": 12.54,
+   "end": 12.78,
+   "section": "berat"
+  },
+  {
+   "text": "emas",
+   "start": 12.78,
+   "end": 13.1,
+   "section": "berat"
+  },
+  {
+   "text": "berketulinan",
+   "start": 13.1,
+   "end": 13.8,
+   "section": "berat"
+  },
+  {
+   "text": "999.9",
+   "start": 13.8,
+   "end": 15.2,
+   "section": "berat"
+  },
+  {
+   "text": "Jadi",
+   "start": 15.2,
+   "end": 15.333,
+   "section": "berat"
+  },
+  {
+   "text": "nak",
+   "start": 15.42,
+   "end": 15.68,
+   "section": "satu"
+  },
+  {
+   "text": "miliki",
+   "start": 15.68,
+   "end": 16.1,
+   "section": "satu"
+  },
+  {
+   "text": "5",
+   "start": 16.1,
+   "end": 16.3,
+   "section": "satu"
+  },
+  {
+   "text": "dina",
+   "start": 16.3,
+   "end": 16.6,
+   "section": "satu"
+  },
+  {
+   "text": "emas",
+   "start": 16.6,
+   "end": 16.94,
+   "section": "satu"
+  },
+  {
+   "text": "ini",
+   "start": 16.94,
+   "end": 17.08,
+   "section": "satu"
+  },
+  {
+   "text": "Yang",
+   "start": 17.08,
+   "end": 17.42,
+   "section": "satu"
+  },
+  {
+   "text": "pertama",
+   "start": 17.42,
+   "end": 17.84,
+   "section": "satu"
+  },
+  {
+   "text": "adalah",
+   "start": 17.84,
+   "end": 18.32,
+   "section": "satu"
+  },
+  {
+   "text": "Daftar",
+   "start": 18.32,
+   "end": 19.2,
+   "section": "satu"
+  },
+  {
+   "text": "akaun",
+   "start": 19.2,
+   "end": 19.54,
+   "section": "satu"
+  },
+  {
+   "text": "emas",
+   "start": 19.54,
+   "end": 19.78,
+   "section": "satu"
+  },
+  {
+   "text": "GAP",
+   "start": 19.78,
+   "end": 19.98,
+   "section": "satu"
+  },
+  {
+   "text": "secara",
+   "start": 19.98,
+   "end": 20.46,
+   "section": "satu"
+  },
+  {
+   "text": "percuma",
+   "start": 20.46,
+   "end": 21.02,
+   "section": "satu"
+  },
+  {
+   "text": "Boleh",
+   "start": 21.02,
+   "end": 21.3,
+   "section": "satu"
+  },
+  {
+   "text": "Boleh",
+   "start": 21.567,
+   "end": 21.8,
+   "section": "satu"
+  },
+  {
+   "text": "klik",
+   "start": 21.8,
+   "end": 22.02,
+   "section": "satu"
+  },
+  {
+   "text": "link",
+   "start": 22.02,
+   "end": 22.12,
+   "section": "satu"
+  },
+  {
+   "text": "di",
+   "start": 22.12,
+   "end": 22.32,
+   "section": "satu"
+  },
+  {
+   "text": "bayu",
+   "start": 22.32,
+   "end": 22.6,
+   "section": "satu"
+  },
+  {
+   "text": "untuk",
+   "start": 22.6,
+   "end": 22.82,
+   "section": "satu"
+  },
+  {
+   "text": "daftar",
+   "start": 22.82,
+   "end": 23.34,
+   "section": "satu"
+  },
+  {
+   "text": "akaun",
+   "start": 23.34,
+   "end": 23.86,
+   "section": "satu"
+  },
+  {
+   "text": "dan",
+   "start": 23.86,
+   "end": 24.067,
+   "section": "satu"
+  },
+  {
+   "text": "Yang",
+   "start": 24.1,
+   "end": 24.2,
+   "section": "dua"
+  },
+  {
+   "text": "kedua",
+   "start": 24.2,
+   "end": 24.54,
+   "section": "dua"
+  },
+  {
+   "text": "boleh",
+   "start": 24.54,
+   "end": 24.72,
+   "section": "dua"
+  },
+  {
+   "text": "konsisten",
+   "start": 24.72,
+   "end": 25.16,
+   "section": "dua"
+  },
+  {
+   "text": "menabur",
+   "start": 25.16,
+   "end": 25.64,
+   "section": "dua"
+  },
+  {
+   "text": "RM600",
+   "start": 25.64,
+   "end": 26.16,
+   "section": "dua"
+  },
+  {
+   "text": "sebulan",
+   "start": 26.16,
+   "end": 26.7,
+   "section": "dua"
+  },
+  {
+   "text": "ataupun",
+   "start": 26.7,
+   "end": 27.36,
+   "section": "dua"
+  },
+  {
+   "text": "setup",
+   "start": 27.36,
+   "end": 28.14,
+   "section": "dua"
+  },
+  {
+   "text": "auto",
+   "start": 28.14,
+   "end": 28.52,
+   "section": "dua"
+  },
+  {
+   "text": "debit",
+   "start": 28.52,
+   "end": 28.94,
+   "section": "dua"
+  },
+  {
+   "text": "RM600",
+   "start": 28.94,
+   "end": 29.7,
+   "section": "dua"
+  },
+  {
+   "text": "sebulan",
+   "start": 29.7,
+   "end": 30.28,
+   "section": "dua"
+  },
+  {
+   "text": "selama",
+   "start": 30.28,
+   "end": 30.92,
+   "section": "dua"
+  },
+  {
+   "text": "2",
+   "start": 30.92,
+   "end": 31.2,
+   "section": "dua"
+  },
+  {
+   "text": "tahun.",
+   "start": 31.2,
+   "end": 31.62,
+   "section": "dua"
+  },
+  {
+   "text": "Hasilnya",
+   "start": 31.867,
+   "end": 32.353,
+   "section": "hasil"
+  },
+  {
+   "text": "selepas",
+   "start": 32.353,
+   "end": 32.713,
+   "section": "hasil"
+  },
+  {
+   "text": "2",
+   "start": 32.713,
+   "end": 32.813,
+   "section": "hasil"
+  },
+  {
+   "text": "tahun",
+   "start": 32.813,
+   "end": 33.153,
+   "section": "hasil"
+  },
+  {
+   "text": "Confirm",
+   "start": 33.153,
+   "end": 33.853,
+   "section": "hasil"
+  },
+  {
+   "text": "anda",
+   "start": 33.853,
+   "end": 34.173,
+   "section": "hasil"
+  },
+  {
+   "text": "akan",
+   "start": 34.173,
+   "end": 34.413,
+   "section": "hasil"
+  },
+  {
+   "text": "ada",
+   "start": 34.413,
+   "end": 34.653,
+   "section": "hasil"
+  },
+  {
+   "text": "simpanan",
+   "start": 34.653,
+   "end": 35.353,
+   "section": "hasil"
+  },
+  {
+   "text": "Lebih",
+   "start": 35.353,
+   "end": 35.953,
+   "section": "hasil"
+  },
+  {
+   "text": "dari",
+   "start": 35.953,
+   "end": 36.073,
+   "section": "hasil"
+  },
+  {
+   "text": "24",
+   "start": 36.073,
+   "end": 36.553,
+   "section": "hasil"
+  },
+  {
+   "text": "gerak",
+   "start": 36.553,
+   "end": 37.053,
+   "section": "hasil"
+  },
+  {
+   "text": "emas",
+   "start": 37.053,
+   "end": 37.293,
+   "section": "hasil"
+  },
+  {
+   "text": "Dan",
+   "start": 37.293,
+   "end": 37.473,
+   "section": "hasil"
+  },
+  {
+   "text": "anda",
+   "start": 37.473,
+   "end": 37.853,
+   "section": "hasil"
+  },
+  {
+   "text": "dah",
+   "start": 37.853,
+   "end": 37.993,
+   "section": "hasil"
+  },
+  {
+   "text": "pun",
+   "start": 37.993,
+   "end": 38.193,
+   "section": "hasil"
+  },
+  {
+   "text": "boleh",
+   "start": 38.193,
+   "end": 38.413,
+   "section": "hasil"
+  },
+  {
+   "text": "keluarkan",
+   "start": 38.413,
+   "end": 38.953,
+   "section": "hasil"
+  },
+  {
+   "text": "5",
+   "start": 39.313,
+   "end": 39.573,
+   "section": "hasil"
+  },
+  {
+   "text": "dinar",
+   "start": 39.573,
+   "end": 40.213,
+   "section": "hasil"
+  },
+  {
+   "text": "emas",
+   "start": 40.213,
+   "end": 40.533,
+   "section": "hasil"
+  },
+  {
+   "text": "ini",
+   "start": 40.533,
+   "end": 40.673,
+   "section": "hasil"
+  },
+  {
+   "text": "sebagai",
+   "start": 40.673,
+   "end": 41.093,
+   "section": "hasil"
+  },
+  {
+   "text": "item",
+   "start": 41.093,
+   "end": 41.533,
+   "section": "hasil"
+  },
+  {
+   "text": "fizikal",
+   "start": 41.533,
+   "end": 42.113,
+   "section": "hasil"
+  },
+  {
+   "text": "yang",
+   "start": 42.113,
+   "end": 42.633,
+   "section": "hasil"
+  },
+  {
+   "text": "pertama",
+   "start": 42.633,
+   "end": 43.053,
+   "section": "hasil"
+  },
+  {
+   "text": "Jadi",
+   "start": 43.92,
+   "end": 44.72,
+   "section": "ingat"
+  },
+  {
+   "text": "ingat",
+   "start": 44.72,
+   "end": 45.12,
+   "section": "ingat"
+  },
+  {
+   "text": "key",
+   "start": 45.12,
+   "end": 45.26,
+   "section": "ingat"
+  },
+  {
+   "text": "point",
+   "start": 45.26,
+   "end": 45.52,
+   "section": "ingat"
+  },
+  {
+   "text": "dia",
+   "start": 45.52,
+   "end": 45.72,
+   "section": "ingat"
+  },
+  {
+   "text": "Daftar",
+   "start": 45.72,
+   "end": 46.38,
+   "section": "ingat"
+  },
+  {
+   "text": "akaun",
+   "start": 46.38,
+   "end": 46.64,
+   "section": "ingat"
+  },
+  {
+   "text": "emas",
+   "start": 46.64,
+   "end": 46.9,
+   "section": "ingat"
+  },
+  {
+   "text": "GATS",
+   "start": 46.9,
+   "end": 47.22,
+   "section": "ingat"
+  },
+  {
+   "text": "Setup",
+   "start": 47.22,
+   "end": 47.66,
+   "section": "ingat"
+  },
+  {
+   "text": "auto",
+   "start": 47.66,
+   "end": 47.82,
+   "section": "ingat"
+  },
+  {
+   "text": "debit",
+   "start": 47.82,
+   "end": 48.18,
+   "section": "ingat"
+  },
+  {
+   "text": "dan",
+   "start": 48.46,
+   "end": 48.62,
+   "section": "ingat"
+  },
+  {
+   "text": "tunggu",
+   "start": 48.62,
+   "end": 49.04,
+   "section": "ingat"
+  },
+  {
+   "text": "hasil",
+   "start": 49.04,
+   "end": 49.46,
+   "section": "ingat"
+  },
+  {
+   "text": "simpanan",
+   "start": 49.46,
+   "end": 50.32,
+   "section": "ingat"
+  },
+  {
+   "text": "selepas",
+   "start": 50.32,
+   "end": 51.06,
+   "section": "ingat"
+  },
+  {
+   "text": "2",
+   "start": 51.06,
+   "end": 51.22,
+   "section": "ingat"
+  },
+  {
+   "text": "tahun",
+   "start": 51.22,
+   "end": 51.633,
+   "section": "ingat"
+  },
+  {
+   "text": "jadi",
+   "start": 51.64,
+   "end": 52.06,
+   "section": "cta"
+  },
+  {
+   "text": "nak",
+   "start": 52.06,
+   "end": 52.28,
+   "section": "cta"
+  },
+  {
+   "text": "saya",
+   "start": 52.28,
+   "end": 52.44,
+   "section": "cta"
+  },
+  {
+   "text": "bantu",
+   "start": 52.44,
+   "end": 52.88,
+   "section": "cta"
+  },
+  {
+   "text": "untuk",
+   "start": 52.88,
+   "end": 53.04,
+   "section": "cta"
+  },
+  {
+   "text": "mulakan",
+   "start": 53.04,
+   "end": 53.44,
+   "section": "cta"
+  },
+  {
+   "text": "simpanan",
+   "start": 53.44,
+   "end": 53.88,
+   "section": "cta"
+  },
+  {
+   "text": "emas",
+   "start": 53.88,
+   "end": 54.1,
+   "section": "cta"
+  },
+  {
+   "text": "ataupun",
+   "start": 54.1,
+   "end": 54.42,
+   "section": "cta"
+  },
+  {
+   "text": "nak",
+   "start": 54.42,
+   "end": 54.56,
+   "section": "cta"
+  },
+  {
+   "text": "bantu",
+   "start": 54.56,
+   "end": 54.94,
+   "section": "cta"
+  },
+  {
+   "text": "buka",
+   "start": 54.94,
+   "end": 55.3,
+   "section": "cta"
+  },
+  {
+   "text": "akaun",
+   "start": 55.3,
+   "end": 55.7,
+   "section": "cta"
+  },
+  {
+   "text": "untuk",
+   "start": 55.7,
+   "end": 55.88,
+   "section": "cta"
+  },
+  {
+   "text": "menabung",
+   "start": 55.88,
+   "end": 56.32,
+   "section": "cta"
+  },
+  {
+   "text": "5",
+   "start": 56.32,
+   "end": 56.48,
+   "section": "cta"
+  },
+  {
+   "text": "dinar",
+   "start": 56.48,
+   "end": 56.98,
+   "section": "cta"
+  },
+  {
+   "text": "boleh",
+   "start": 56.98,
+   "end": 57.44,
+   "section": "cta"
+  },
+  {
+   "text": "tengok",
+   "start": 57.44,
+   "end": 57.76,
+   "section": "cta"
+  },
+  {
+   "text": "pin",
+   "start": 57.76,
+   "end": 57.92,
+   "section": "cta"
+  },
+  {
+   "text": "video",
+   "start": 57.92,
+   "end": 58.16,
+   "section": "cta"
+  },
+  {
+   "text": "ataupun",
+   "start": 58.16,
+   "end": 59.02,
+   "section": "cta"
+  },
+  {
+   "text": "isi",
+   "start": 59.02,
+   "end": 59.42,
+   "section": "cta"
+  },
+  {
+   "text": "beg",
+   "start": 59.42,
+   "end": 59.52,
+   "section": "cta"
+  },
+  {
+   "text": "biru",
+   "start": 59.52,
+   "end": 59.98,
+   "section": "cta"
+  },
+  {
+   "text": "Untuk",
+   "start": 60.22,
+   "end": 60.56,
+   "section": "cta"
+  },
+  {
+   "text": "saya",
+   "start": 60.56,
+   "end": 60.76,
+   "section": "cta"
+  },
+  {
+   "text": "bantu",
+   "start": 60.76,
+   "end": 61.14,
+   "section": "cta"
+  }
+ ]
+}
