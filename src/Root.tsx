@@ -42,6 +42,7 @@ import {DapatDividenAsb, v48} from './videos/v48';
 import {SimpanSikitSikit, v49} from './videos/v49';
 import {LimaMatlamat, v50} from './videos/v50';
 import {CaraCepatLimaDinar, v51} from './videos/v51';
+import {DividenSepuluhRibu, v52} from './videos/v52';
 
 const defaults: EditProps = {preview: false, showSafeZones: false, hq: false};
 const common = {width: 1080, height: 1920, fps: 30, defaultProps: defaults};
@@ -89,5 +90,6 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="SimpanSikitSikit" component={SimpanSikitSikit} durationInFrames={v49.tl.total} {...common} />
     <Composition id="LimaMatlamat" component={LimaMatlamat} durationInFrames={v50.tl.total} {...common} />
     <Composition id="CaraCepatLimaDinar" component={CaraCepatLimaDinar} durationInFrames={v51.tl.total} {...common} />
+    <Composition id="DividenSepuluhRibu" component={DividenSepuluhRibu} durationInFrames={v52.tl.total} {...common} />
   </>
 );
