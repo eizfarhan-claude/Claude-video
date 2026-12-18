@@ -50,7 +50,7 @@ export const COVERS: Record<string, CoverBProps> = {
   v38: {id: 'v38', frame: 1980, kicker: 'Simpanan emas', white: 'RM2,500 HARI INI', gold: '= SEKEPING 1 DINAR', sub: 'Alat capai mas kahwin, umrah & haji'},
   v39: {id: 'v39', frame: 4320, kicker: 'Dana kahwin', white: 'BAJET KAHWIN RM40,000', gold: '= 20 KEPING 1 DINAR', sub: 'Menabung bersama pasangan, tanpa hutang'},
   v40: {id: 'v40', frame: 240, kicker: 'Dana umrah', white: 'UMRAH LAGI 2 TAHUN?', gold: 'KUMPUL 5 KEPING 1 DINAR', sub: 'Item tabungan terbaik untuk umrah'},
-  v41: {id: 'v41', frame: 1710, kicker: 'Dana kahwin', white: 'NAK KAHWIN TAHUN DEPAN?', gold: 'SIMPAN DUIT, BUKAN EMAS', sub: 'Emas untuk dana kahwin 3–5 tahun'},
+  v41: {id: 'v41', frame: 1260, kicker: 'Dana kahwin', white: 'NAK KAHWIN TAHUN DEPAN?', gold: 'SIMPAN DUIT, BUKAN EMAS', sub: 'Emas untuk dana kahwin 3–5 tahun'},
   v42: {id: 'v42', frame: 2385, kicker: 'Hadiah hujung tahun', white: 'TERIMA KASIH FOLLOWER!', gold: 'EBOOK EMAS PERCUMA', sub: 'Download di pg2u.my/izzat'},
 };
 
