@@ -59,6 +59,7 @@
     "preview:v46": "remotion render SatuDinarLimaBulan out/preview_SatuDinarLimaBulan.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'",
     "preview:v47": "remotion render DividenAsbTertinggi out/preview_DividenAsbTertinggi.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'",
     "preview:v48": "remotion render DapatDividenAsb out/preview_DapatDividenAsb.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'",
-    "preview:v49": "remotion render SimpanSikitSikit out/preview_SimpanSikitSikit.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'"
+    "preview:v49": "remotion render SimpanSikitSikit out/preview_SimpanSikitSikit.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'",
+    "preview:v50": "remotion render LimaMatlamat out/preview_LimaMatlamat.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'"
   }
 }

@@ -1,0 +1,10 @@
+[["map", {"tagik": "target", "lima": "5", "RM1": "1", "RM4": "4", "dinam": "dinar"}],
+ ["set", 18.7, "999.", "999.9."],
+ ["set", 38.9, "keping,", "keping"],
+ ["set", 39.4, "RM5.", "5 dinar."],
+ ["set", 42.4, "keping,", "keping"],
+ ["set", 42.8, "RM5.", "5 dinar."],
+ ["set", 69.3, "mas", "emas"],
+ ["set", 63.2, "panjang.", "panjang"],
+ ["set", 64.0, "Dan", "dan"]
+]
