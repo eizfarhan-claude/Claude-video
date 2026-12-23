@@ -39,7 +39,16 @@
     "preview:v40": "remotion render DanaUmrahDinar out/preview_DanaUmrahDinar.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'",
     "preview:v41": "remotion render KahwinSimpanDuit out/preview_KahwinSimpanDuit.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'",
     "preview:v42": "remotion render HadiahEbookPercuma out/preview_HadiahEbookPercuma.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'",
-    "preview:v43": "remotion render SeribuLimaDinar out/preview_SeribuLimaDinar.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'"
+    "preview:v43": "remotion render SeribuLimaDinar out/preview_SeribuLimaDinar.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'",
+    "preview:v44": "remotion render SepuluhRibuDuaTahun out/preview_SepuluhRibuDuaTahun.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'",
+    "preview:v45": "remotion render PetakBulat out/preview_PetakBulat.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'",
+    "preview:v46": "remotion render SatuDinarLimaBulan out/preview_SatuDinarLimaBulan.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'",
+    "preview:v47": "remotion render DividenAsbTertinggi out/preview_DividenAsbTertinggi.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'",
+    "preview:v48": "remotion render DapatDividenAsb out/preview_DapatDividenAsb.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'",
+    "preview:v49": "remotion render SimpanSikitSikit out/preview_SimpanSikitSikit.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'",
+    "preview:v50": "remotion render LimaMatlamat out/preview_LimaMatlamat.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'",
+    "preview:v51": "remotion render CaraCepatLimaDinar out/preview_CaraCepatLimaDinar.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'",
+    "preview:v52": "remotion render DividenSepuluhRibu out/preview_DividenSepuluhRibu.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'"
   },
   "dependencies": {
     "@fontsource/cinzel": "^5.3.0",
@@ -53,15 +62,6 @@
   },
   "devDependencies": {
     "@types/react": "^18.3.31",
-    "typescript": "^7.0.2",
-    "preview:v44": "remotion render SepuluhRibuDuaTahun out/preview_SepuluhRibuDuaTahun.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'",
-    "preview:v45": "remotion render PetakBulat out/preview_PetakBulat.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'",
-    "preview:v46": "remotion render SatuDinarLimaBulan out/preview_SatuDinarLimaBulan.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'",
-    "preview:v47": "remotion render DividenAsbTertinggi out/preview_DividenAsbTertinggi.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'",
-    "preview:v48": "remotion render DapatDividenAsb out/preview_DapatDividenAsb.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'",
-    "preview:v49": "remotion render SimpanSikitSikit out/preview_SimpanSikitSikit.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'",
-    "preview:v50": "remotion render LimaMatlamat out/preview_LimaMatlamat.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'",
-    "preview:v51": "remotion render CaraCepatLimaDinar out/preview_CaraCepatLimaDinar.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'",
-    "preview:v52": "remotion render DividenSepuluhRibu out/preview_DividenSepuluhRibu.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'"
+    "typescript": "^7.0.2"
   }
 }

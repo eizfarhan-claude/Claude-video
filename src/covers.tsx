@@ -52,6 +52,8 @@ export const COVERS: Record<string, CoverBProps> = {
   v40: {id: 'v40', frame: 240, kicker: 'Dana umrah', white: 'UMRAH LAGI 2 TAHUN?', gold: 'KUMPUL 5 KEPING 1 DINAR', sub: 'Item tabungan terbaik untuk umrah'},
   v41: {id: 'v41', frame: 1260, kicker: 'Dana kahwin', white: 'NAK KAHWIN TAHUN DEPAN?', gold: 'SIMPAN DUIT, BUKAN EMAS', sub: 'Emas untuk dana kahwin 3–5 tahun'},
   v42: {id: 'v42', frame: 2385, kicker: 'Hadiah hujung tahun', white: 'TERIMA KASIH FOLLOWER!', gold: 'EBOOK EMAS PERCUMA', sub: 'Download di pg2u.my/izzat'},
+  v50: {id: 'v50', frame: 380, kicker: 'Simpanan emas', white: '5 MATLAMAT DENGAN', gold: '5 DINAR EMAS', sub: 'Kahwin, rumah, umrah, haji & persaraan'},
+  v51: {id: 'v51', frame: 2460, kicker: 'Simpanan emas', white: 'CARA CEPAT MILIKI', gold: '5 DINAR EMAS', sub: 'RM600 sebulan selama 2 tahun'},
 };
 
 export const CoverStills: React.FC = () => (
