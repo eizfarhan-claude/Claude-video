@@ -24,8 +24,8 @@ const {def, Comp} = quickDef({
         {from: at('sepuluh', 'lebih') - 0.1, to: rm3 - 0.1, render: (d) => <BigStat dur={d} label="Simpan sekurang-kurangnya" value={10} suffix="%" sub="daripada gaji kita" subAt={16} />, sfx: 'coin_notif', v: 0.24},
         {from: rm3 - 0.1, to: baki - 0.05, render: (d, r) => <Choices dur={d} items={[{top: 'Gaji RM3,000', main: 'SIMPAN RM300', at: 3, good: true}, {top: 'Gaji RM5,000', main: 'SIMPAN RM500', at: r(rm5), good: true}]} />},
         {from: S('beza') + 0.9, to: E('beza') + 0.1, render: (d, r) => <Choices dur={d} items={[{top: 'Simpan dulu', main: 'HABIS, TAPI ADA SIMPANAN', at: r(at('beza', 'atas')), good: true}, {top: 'Belanja dulu', main: 'HABIS, SIMPANAN TAK ADA', at: r(bawah), bad: true}]} />},
-        {from: S('tukar') + 0.05, to: 9999, render: (d, r) => <ChecklistCard dur={d} label="Betulkan cara kita" rows={[{text: 'Dapat gaji', at: r(at('tukar', 'dapat'))}, {text: 'Tolak untuk tabungan', at: r(tukar)}, {text: 'Baru berbelanja', at: r(baru)}]} />, sfx: 'pop_hard'},
-      ].map((c) => (c.to === 9999 ? {...c, to: E('tukar') + 0.05} : c)),
+        {from: S('tukar') + 0.05, to: E('tukar') + 0.05, render: (d, r) => <ChecklistCard dur={d} label="Betulkan cara kita" rows={[{text: 'Dapat gaji', at: r(at('tukar', 'dapat'))}, {text: 'Tolak untuk tabungan', at: r(tukar)}, {text: 'Baru berbelanja', at: r(baru)}]} />, sfx: 'pop_hard'},
+      ],
       sfx: [{t: rm5, f: 'pop_msg', v: 0.28}, {t: bawah, f: 'pop_msg', v: 0.28}, {t: tukar, f: 'pop_msg', v: 0.26}, {t: baru, f: 'pop_msg', v: 0.26}],
       punches: [at('sebab', 'salah'), at('salah', 'confirm'), at('betul', 'tolak'), at('beza', 'bezanya'), at('tukar', 'kekayaan')],
     };

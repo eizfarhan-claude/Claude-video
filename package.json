@@ -48,7 +48,15 @@
     "preview:v49": "remotion render SimpanSikitSikit out/preview_SimpanSikitSikit.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'",
     "preview:v50": "remotion render LimaMatlamat out/preview_LimaMatlamat.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'",
     "preview:v51": "remotion render CaraCepatLimaDinar out/preview_CaraCepatLimaDinar.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'",
-    "preview:v52": "remotion render DividenSepuluhRibu out/preview_DividenSepuluhRibu.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'"
+    "preview:v52": "remotion render DividenSepuluhRibu out/preview_DividenSepuluhRibu.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'",
+    "preview:v53": "remotion render KayaVsMewah out/preview_v53_KayaVsMewah.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'",
+    "preview:v54": "remotion render GajiHabis out/preview_v54_GajiHabis.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'",
+    "preview:v55": "remotion render EmasJatuh30 out/preview_v55_EmasJatuh30.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'",
+    "preview:v56": "remotion render EmpatTipsTenang out/preview_v56_EmpatTipsTenang.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'",
+    "preview:v57": "remotion render DompetEmas out/preview_v57_DompetEmas.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'",
+    "preview:v58": "remotion render InflasiSejuta out/preview_v58_InflasiSejuta.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'",
+    "preview:v59": "remotion render SatuDinarKambing out/preview_v59_SatuDinarKambing.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'",
+    "preview:v60": "remotion render KahwinDenganEmas out/preview_v60_KahwinDenganEmas.mp4 --scale=0.5 --crf=24 --timeout=180000 --props='{\"preview\":true}'"
   },
   "dependencies": {
     "@fontsource/cinzel": "^5.3.0",

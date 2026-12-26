@@ -48,7 +48,7 @@ export const quickDef = (o: {
   const def: VideoDef = {
     id: o.id, tl, Overlays, sfx: allSfx, punches, zoom: {hook: [1.0]},
     music: {file: 'bgm.mp3', startAt: o.musicAt, gain: 0.5},
-    focus: {to: hookEnd}, smooth: 5, softZoom: true, audioTail: false,
+    focus: {to: hookEnd}, smooth: 5, softZoom: true, audioTail: false, bright: 1.14,
   };
   return {def, Comp: (p) => <Edit def={def} {...p} />};
 };

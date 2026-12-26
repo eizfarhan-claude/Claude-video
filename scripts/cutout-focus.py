@@ -5,6 +5,7 @@ import json, os, re, subprocess, sys
 for v in sys.argv[1:]:
     src = open(f'src/videos/{v}/index.tsx').read()
     m = re.search(r"focus: \{to: E\('([^']+)'\) \+ ([\d.]+)\}", src)
+    if not m and 'quickDef(' in src: m = re.match(r'(\w+) ([\d.]+)', 'hook 0.15')   # engine/quick.tsx: always the hook section
     if not m: print(v, 'no focus'); continue
     ws = json.load(open(f'src/videos/{v}/captions.json'))
     edl = json.load(open(f'src/videos/{v}/edl.json'))

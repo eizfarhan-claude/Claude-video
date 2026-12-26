@@ -22,6 +22,8 @@ export type VideoDef = {
   /** false = no audio tail under the cut (the previous clip's source must not bleed into the next take — v39/v40
    *  "audio mix / bunyi pelik"); the video still dissolves, voice gets 2-frame edge fades instead. Default true. */
   audioTail?: boolean;
+  /** brightness lift for dark footage (seminar rooms), applied to picture only, not graphics. 1 = off */
+  bright?: number;
   /** owner's standard since v37: no base zoom / drift (TikTok zooms in itself) — only the punch-ins on key words */
   softZoom?: boolean;
 };
@@ -48,7 +50,7 @@ const ClipVideo: React.FC<{def: VideoDef; clip: Clip; idx: number; hq: boolean; 
     ? interpolate(g, [0, 8, focusEnd - 10, focusEnd], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.inOut(Easing.cubic)})
     : 0;
   return (
-    <AbsoluteFill style={{transform: `scale(${noZoom ? 1 : Math.min(1.16, base + drift + punch)})`, transformOrigin: '50% 36%'}}>
+    <AbsoluteFill style={{transform: `scale(${noZoom ? 1 : Math.min(1.16, base + drift + punch)})`, transformOrigin: '50% 36%', filter: def.bright && def.bright !== 1 ? `brightness(${def.bright})` : undefined}}>
       <OffthreadVideo src={staticFile(`${def.id}/source/${hq ? 'video_4k' : 'video'}.mp4`)} startFrom={clip.srcFrom} muted style={{width: '100%', height: '100%'}} />
       {focusK > 0.001 && (
         <>
