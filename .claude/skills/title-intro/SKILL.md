@@ -66,6 +66,7 @@ body), then look at 3–4 stills inside the hook.
 - Outline + blur + zoom in, with the **table + laptop cut out together with the body** (no floating torso):
   `cutout-focus.py <id>` then `clean-cutout.py --fresh <id>`; speaker beside the table → `--no-table`.
   Look at 3 cut-outs per video on a green background: holes in the shirt between the hands must be filled.
+- ChecklistCard: start the card with its first row (`from: at(first word) - 0.35`, first `at: 3`), never an empty box waiting for the word.
 - Head touches the title card → `introShift: 48` in `quickDef` (v54).
 - Every new batch goes into the "Video Editor" artifact as jobs (preview + cover TT/IG), notes start with "Claude:".
 - Filler "ok / alright" at clip starts: `qa-starts.py` finds them, but check with a word-timed pass; quoted speech ("saya kata ok baik") stays.

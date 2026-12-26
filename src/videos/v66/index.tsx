@@ -20,7 +20,7 @@ const {def, Comp} = quickDef({
         {from: S('cikgu') + 0.35, to: pandai - 0.05, render: (d, r) => <TitleCard dur={d} icon={<IconGrad size={84} />} label="Pensyarah" title="SUKA MENGAJAR" size={66} sub="Cuma tambah satu ilmu" subAt={r(at('cikgu', 'nature'))} />, sfx: 'pop_hard'},
         {from: pandai + 0.05, to: inc - 0.9, render: (d) => <TitleCard dur={d} label="Tambah ilmu tentang emas" title="PANDAIKAN MASYARAKAT" size={56} />},
         {from: inc - 0.8, to: E('cikgu') + 0.05, render: (d, r) => <TitleCard dur={d} icon={<IconGrad size={84} />} label="Pensyarah, part-time sahaja" title="RM5,000 – RM10,000" size={58} sub="sebulan" subAt={r(at('cikgu', 'sebulan'))} />},
-        {from: S('nurse') + 0.2, to: at('nurse', 'tapi') - 0.05, render: (d, r) => <ChecklistCard dur={d} label="BEKAS JURURAWAT" rows={[{text: 'Kerja 3 shift', at: r(at('nurse', '3'))}, {text: 'Sibuk buat report', at: r(at('nurse', 'sibuk'))}]} />, sfx: 'pop_hard'},
+        {from: at('nurse', '3') - 0.35, to: at('nurse', 'tapi') - 0.05, render: (d, r) => <ChecklistCard dur={d} label="BEKAS JURURAWAT" rows={[{text: 'Kerja 3 shift', at: 3}, {text: 'Sibuk buat report', at: r(at('nurse', 'sibuk'))}]} />, sfx: 'pop_hard'},
         {from: jana - 0.1, to: E('nurse') + 0.1, render: (d) => <BigStat dur={d} label="BANDING KERJA HAKIKI" value={4} suffix=" KALI GANDA" countTo={12} />, sfx: 'coin_win', v: 0.2},
       ],
       punches: [at('hook', 'kerja'), at('saya', 'rm300'), at('suri', '5'), at('nurse', 'empat')],
