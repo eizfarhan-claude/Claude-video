@@ -1,6 +1,6 @@
 {
  "fps": 30,
- "durationInFrames": 1348,
+ "durationInFrames": 1326,
  "clips": [
   {
    "section": "hook",
@@ -65,7 +65,7 @@
   {
    "section": "sistem",
    "srcFrom": 2015,
-   "durationInFrames": 65,
+   "durationInFrames": 43,
    "outFrom": 1283
   }
  ],
@@ -829,25 +829,7 @@
   {
    "text": "sebab",
    "start": 44.14,
-   "end": 44.28,
-   "section": "sistem"
-  },
-  {
-   "text": "itulah",
-   "start": 44.28,
-   "end": 44.58,
-   "section": "sistem"
-  },
-  {
-   "text": "saya",
-   "start": 44.58,
-   "end": 44.7,
-   "section": "sistem"
-  },
-  {
-   "text": "sentiasa",
-   "start": 44.7,
-   "end": 44.933,
+   "end": 44.2,
    "section": "sistem"
   }
  ]
