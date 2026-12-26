@@ -60,7 +60,7 @@
 "section": "hook"
 },
 {
-"text": "semua",
+"text": "seumur",
 "start": 2.98,
 "end": 3.2,
 "section": "hook"
@@ -108,13 +108,13 @@
 "section": "buat"
 },
 {
-"text": "public",
+"text": "Public",
 "start": 6.7,
 "end": 6.96,
 "section": "buat"
 },
 {
-"text": "gold.",
+"text": "Gold.",
 "start": 6.96,
 "end": 7.2,
 "section": "buat"
@@ -126,7 +126,7 @@
 "section": "buat"
 },
 {
-"text": "gold",
+"text": "Gold",
 "start": 7.44,
 "end": 7.64,
 "section": "buat"
@@ -162,7 +162,7 @@
 "section": "buat"
 },
 {
-"text": "Structure",
+"text": "Struktur",
 "start": 9.62,
 "end": 10.08,
 "section": "buat"
@@ -192,7 +192,7 @@
 "section": "buat"
 },
 {
-"text": "Boleh",
+"text": "boleh",
 "start": 11.88,
 "end": 12.06,
 "section": "buat"
@@ -240,7 +240,7 @@
 "section": "waris"
 },
 {
-"text": "structure",
+"text": "struktur",
 "start": 14.72,
 "end": 14.9,
 "section": "waris"
@@ -254,24 +254,24 @@
 {
 "text": "lebih",
 "start": 15.34,
-"end": 15.54,
+"end": 15.6,
 "section": "waris"
 },
 {
 "text": "kukuh",
-"start": 15.54,
-"end": 16.0,
+"start": 15.6,
+"end": 15.86,
 "section": "waris"
 },
 {
-"text": "daripada",
-"start": 16.0,
-"end": 16.52,
+"text": "berbanding",
+"start": 15.86,
+"end": 16.337,
 "section": "waris"
 },
 {
 "text": "dengan",
-"start": 16.52,
+"start": 16.337,
 "end": 16.64,
 "section": "waris"
 },
@@ -312,7 +312,7 @@
 "section": "waris"
 },
 {
-"text": "Boleh",
+"text": "boleh",
 "start": 18.92,
 "end": 19.22,
 "section": "waris"
@@ -452,42 +452,42 @@
 {
 "text": "Kita",
 "start": 26.46,
-"end": 26.54,
+"end": 26.67,
 "section": "waris"
 },
 {
-"text": "tak",
-"start": 26.54,
-"end": 26.66,
+"text": "tetap",
+"start": 26.67,
+"end": 26.921,
 "section": "waris"
 },
 {
 "text": "dapat",
-"start": 26.66,
-"end": 26.84,
+"start": 26.921,
+"end": 27.173,
 "section": "waris"
 },
 {
-"text": "income,",
-"start": 26.84,
-"end": 27.16,
+"text": "income.",
+"start": 27.173,
+"end": 27.508,
 "section": "waris"
 },
 {
-"text": "ok.",
-"start": 27.34,
+"text": "Okay,",
+"start": 27.508,
 "end": 27.76,
 "section": "waris"
 },
 {
-"text": "Sebagai",
+"text": "macam",
 "start": 28.24,
-"end": 28.76,
+"end": 28.62,
 "section": "waris"
 },
 {
 "text": "mana?",
-"start": 28.76,
+"start": 28.62,
 "end": 29.0,
 "section": "waris"
 },
@@ -572,12 +572,12 @@
 {
 "text": "jaga.",
 "start": 33.24,
-"end": 33.58,
+"end": 33.49,
 "section": "sistem"
 },
 {
 "text": "Sebab",
-"start": 33.58,
+"start": 33.49,
 "end": 33.74,
 "section": "sistem"
 },
@@ -626,18 +626,12 @@
 {
 "text": "business",
 "start": 35.58,
-"end": 36.38,
+"end": 36.264,
 "section": "sistem"
 },
 {
-"text": "per",
-"start": 36.38,
-"end": 36.8,
-"section": "sistem"
-},
-{
-"text": "system.",
-"start": 36.8,
+"text": "bersistem.",
+"start": 36.264,
 "end": 37.1,
 "section": "sistem"
 },
@@ -726,7 +720,7 @@
 "section": "sistem"
 },
 {
-"text": "Kita",
+"text": "Okay,",
 "start": 42.66,
 "end": 42.78,
 "section": "sistem"
@@ -753,24 +747,6 @@
 "text": "pasif.",
 "start": 43.86,
 "end": 44.12,
-"section": "sistem"
-},
-{
-"text": "Sebab",
-"start": 44.12,
-"end": 44.3,
-"section": "sistem"
-},
-{
-"text": "itulah",
-"start": 44.3,
-"end": 44.6,
-"section": "sistem"
-},
-{
-"text": "saya...",
-"start": 44.6,
-"end": 44.72,
 "section": "sistem"
 }
 ]

@@ -1,6 +1,6 @@
 {
  "fps": 30,
- "durationInFrames": 1262,
+ "durationInFrames": 1250,
  "clips": [
   {
    "section": "hook",
@@ -35,50 +35,50 @@
   {
    "section": "bos",
    "srcFrom": 1180,
-   "durationInFrames": 40,
+   "durationInFrames": 28,
    "outFrom": 626
   },
   {
    "section": "bos",
    "srcFrom": 1309,
    "durationInFrames": 42,
-   "outFrom": 666
+   "outFrom": 654
   },
   {
    "section": "bos",
    "srcFrom": 1591,
    "durationInFrames": 36,
-   "outFrom": 708
+   "outFrom": 696
   },
   {
    "section": "bos",
    "srcFrom": 1644,
    "durationInFrames": 131,
-   "outFrom": 744
+   "outFrom": 732
   },
   {
    "section": "bos",
    "srcFrom": 1793,
    "durationInFrames": 76,
-   "outFrom": 875
+   "outFrom": 863
   },
   {
    "section": "bos",
    "srcFrom": 1877,
    "durationInFrames": 87,
-   "outFrom": 951
+   "outFrom": 939
   },
   {
    "section": "bos",
    "srcFrom": 1983,
    "durationInFrames": 77,
-   "outFrom": 1038
+   "outFrom": 1026
   },
   {
    "section": "masa",
    "srcFrom": 2645,
    "durationInFrames": 147,
-   "outFrom": 1115
+   "outFrom": 1103
   }
  ],
  "words": [
@@ -535,361 +535,361 @@
   {
    "text": "sebelum",
    "start": 21.413,
-   "end": 22.2,
+   "end": 21.8,
    "section": "bos"
   },
   {
    "text": "bos",
-   "start": 22.2,
-   "end": 22.287,
+   "start": 21.8,
+   "end": 21.887,
    "section": "bos"
   },
   {
    "text": "lah",
-   "start": 22.287,
-   "end": 22.527,
+   "start": 21.887,
+   "end": 22.127,
    "section": "bos"
   },
   {
    "text": "mekanikal.",
-   "start": 22.527,
-   "end": 23.367,
+   "start": 22.127,
+   "end": 22.967,
    "section": "bos"
   },
   {
    "text": "Saya",
-   "start": 23.467,
-   "end": 23.6,
+   "start": 23.067,
+   "end": 23.2,
    "section": "bos"
   },
   {
    "text": "balik",
-   "start": 23.6,
-   "end": 23.807,
+   "start": 23.2,
+   "end": 23.407,
    "section": "bos"
   },
   {
    "text": "pukul",
-   "start": 23.807,
-   "end": 24.067,
+   "start": 23.407,
+   "end": 23.667,
    "section": "bos"
   },
   {
    "text": "10",
-   "start": 24.067,
-   "end": 24.207,
+   "start": 23.667,
+   "end": 23.807,
    "section": "bos"
   },
   {
    "text": "malam",
-   "start": 24.207,
-   "end": 24.727,
+   "start": 23.807,
+   "end": 24.327,
    "section": "bos"
   },
   {
    "text": "balik",
-   "start": 24.94,
-   "end": 25.46,
+   "start": 24.54,
+   "end": 25.06,
    "section": "bos"
   },
   {
    "text": "pukul",
-   "start": 25.46,
-   "end": 25.76,
+   "start": 25.06,
+   "end": 25.36,
    "section": "bos"
   },
   {
    "text": "tengah-tengah",
-   "start": 25.76,
-   "end": 26.16,
+   "start": 25.36,
+   "end": 25.76,
    "section": "bos"
   },
   {
    "text": "malam",
-   "start": 26.16,
-   "end": 26.52,
+   "start": 25.76,
+   "end": 26.12,
    "section": "bos"
   },
   {
    "text": "hari",
-   "start": 26.52,
-   "end": 26.92,
+   "start": 26.12,
+   "end": 26.52,
    "section": "bos"
   },
   {
    "text": "tu",
-   "start": 26.92,
-   "end": 27.08,
+   "start": 26.52,
+   "end": 26.68,
    "section": "bos"
   },
   {
    "text": "saya",
-   "start": 27.08,
-   "end": 27.18,
+   "start": 26.68,
+   "end": 26.78,
    "section": "bos"
   },
   {
    "text": "jumpa",
-   "start": 27.18,
-   "end": 27.66,
+   "start": 26.78,
+   "end": 27.26,
    "section": "bos"
   },
   {
    "text": "dengan",
-   "start": 27.66,
-   "end": 28.14,
+   "start": 27.26,
+   "end": 27.74,
    "section": "bos"
   },
   {
    "text": "dia",
-   "start": 28.14,
-   "end": 28.72,
+   "start": 27.74,
+   "end": 28.32,
    "section": "bos"
   },
   {
    "text": "lagi",
-   "start": 28.72,
-   "end": 28.98,
+   "start": 28.32,
+   "end": 28.58,
    "section": "bos"
   },
   {
    "text": "datang",
-   "start": 28.98,
-   "end": 29.167,
+   "start": 28.58,
+   "end": 28.767,
    "section": "bos"
   },
   {
    "text": "pukul",
-   "start": 29.32,
-   "end": 29.48,
+   "start": 28.92,
+   "end": 29.08,
    "section": "bos"
   },
   {
    "text": "berapa",
-   "start": 29.48,
-   "end": 29.6,
+   "start": 29.08,
+   "end": 29.2,
    "section": "bos"
   },
   {
    "text": "balik",
-   "start": 29.6,
-   "end": 29.86,
+   "start": 29.2,
+   "end": 29.46,
    "section": "bos"
   },
   {
    "text": "sekarang?",
-   "start": 29.86,
-   "end": 30.06,
+   "start": 29.46,
+   "end": 29.66,
    "section": "bos"
   },
   {
    "text": "12",
-   "start": 30.2,
-   "end": 30.42,
+   "start": 29.8,
+   "end": 30.02,
    "section": "bos"
   },
   {
    "text": "malam,",
-   "start": 30.42,
-   "end": 30.9,
+   "start": 30.02,
+   "end": 30.5,
    "section": "bos"
   },
   {
    "text": "balik",
-   "start": 30.92,
-   "end": 31.34,
+   "start": 30.52,
+   "end": 30.94,
    "section": "bos"
   },
   {
    "text": "Sebab",
-   "start": 31.7,
-   "end": 32.153,
+   "start": 31.3,
+   "end": 31.753,
    "section": "bos"
   },
   {
    "text": "apa",
-   "start": 32.153,
-   "end": 32.393,
+   "start": 31.753,
+   "end": 31.993,
    "section": "bos"
   },
   {
    "text": "terlalu",
-   "start": 32.393,
-   "end": 33.193,
+   "start": 31.993,
+   "end": 32.793,
    "section": "bos"
   },
   {
    "text": "banyak",
-   "start": 33.193,
-   "end": 33.333,
+   "start": 32.793,
+   "end": 32.933,
    "section": "bos"
   },
   {
    "text": "kerja",
-   "start": 33.333,
-   "end": 33.753,
+   "start": 32.933,
+   "end": 33.353,
    "section": "bos"
   },
   {
    "text": "yang",
-   "start": 33.753,
-   "end": 33.833,
+   "start": 33.353,
+   "end": 33.433,
    "section": "bos"
   },
   {
    "text": "nak",
-   "start": 33.833,
-   "end": 33.953,
+   "start": 33.433,
+   "end": 33.553,
    "section": "bos"
   },
   {
    "text": "kena",
-   "start": 33.953,
-   "end": 34.113,
+   "start": 33.553,
+   "end": 33.713,
    "section": "bos"
   },
   {
    "text": "settlekan",
-   "start": 34.113,
-   "end": 34.513,
+   "start": 33.713,
+   "end": 34.113,
    "section": "bos"
   },
   {
    "text": "Dia",
-   "start": 34.6,
-   "end": 34.88,
+   "start": 34.2,
+   "end": 34.48,
    "section": "bos"
   },
   {
    "text": "tak",
-   "start": 34.88,
-   "end": 35.36,
+   "start": 34.48,
+   "end": 34.96,
    "section": "bos"
   },
   {
    "text": "ada",
-   "start": 35.36,
-   "end": 35.74,
+   "start": 34.96,
+   "end": 35.34,
    "section": "bos"
   },
   {
    "text": "pilihan,",
-   "start": 35.74,
-   "end": 36.06,
+   "start": 35.34,
+   "end": 35.66,
    "section": "bos"
   },
   {
    "text": "memang",
-   "start": 36.1,
-   "end": 36.26,
+   "start": 35.7,
+   "end": 35.86,
    "section": "bos"
   },
   {
    "text": "dia",
-   "start": 36.26,
-   "end": 36.46,
+   "start": 35.86,
+   "end": 36.06,
    "section": "bos"
   },
   {
    "text": "kena",
-   "start": 36.46,
-   "end": 36.64,
+   "start": 36.06,
+   "end": 36.24,
    "section": "bos"
   },
   {
    "text": "buat",
-   "start": 36.64,
-   "end": 36.78,
+   "start": 36.24,
+   "end": 36.38,
    "section": "bos"
   },
   {
    "text": "kerja",
-   "start": 36.78,
-   "end": 37.04,
+   "start": 36.38,
+   "end": 36.64,
    "section": "bos"
   },
   {
    "text": "Jadi",
-   "start": 37.28,
-   "end": 37.68,
+   "start": 36.88,
+   "end": 37.28,
    "section": "masa"
   },
   {
    "text": "cari",
-   "start": 37.68,
-   "end": 38.12,
+   "start": 37.28,
+   "end": 37.72,
    "section": "masa"
   },
   {
    "text": "jalan",
-   "start": 38.12,
-   "end": 38.46,
+   "start": 37.72,
+   "end": 38.06,
    "section": "masa"
   },
   {
    "text": "untuk",
-   "start": 38.46,
-   "end": 38.62,
+   "start": 38.06,
+   "end": 38.22,
    "section": "masa"
   },
   {
    "text": "kita",
-   "start": 38.62,
-   "end": 38.94,
+   "start": 38.22,
+   "end": 38.54,
    "section": "masa"
   },
   {
    "text": "bina",
-   "start": 38.94,
-   "end": 39.42,
+   "start": 38.54,
+   "end": 39.02,
    "section": "masa"
   },
   {
    "text": "kebebasan",
-   "start": 39.42,
-   "end": 39.94,
+   "start": 39.02,
+   "end": 39.54,
    "section": "masa"
   },
   {
    "text": "masa",
-   "start": 39.94,
-   "end": 40.08,
+   "start": 39.54,
+   "end": 39.68,
    "section": "masa"
   },
   {
    "text": "yang",
-   "start": 40.08,
-   "end": 40.42,
+   "start": 39.68,
+   "end": 40.02,
    "section": "masa"
   },
   {
    "text": "penting",
-   "start": 40.42,
-   "end": 40.76,
+   "start": 40.02,
+   "end": 40.36,
    "section": "masa"
   },
   {
    "text": "untuk",
-   "start": 40.76,
-   "end": 40.88,
+   "start": 40.36,
+   "end": 40.48,
    "section": "masa"
   },
   {
    "text": "bersama",
-   "start": 40.88,
-   "end": 41.22,
+   "start": 40.48,
+   "end": 40.82,
    "section": "masa"
   },
   {
    "text": "keluargalah.",
-   "start": 41.22,
-   "end": 41.84,
+   "start": 40.82,
+   "end": 41.44,
    "section": "masa"
   },
   {
    "text": "Okey?",
-   "start": 41.9,
-   "end": 42.067,
+   "start": 41.5,
+   "end": 41.667,
    "section": "masa"
   }
  ]
