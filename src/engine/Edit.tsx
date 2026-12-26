@@ -31,7 +31,7 @@ export type VideoDef = {
 export type EditProps = {preview: boolean; showSafeZones: boolean; hq?: boolean; /** comparison stills: camera without zoom/punch-ins */ noZoom?: boolean};
 
 /* camera: per-cut zoom + punch-ins. Origin on the face, max 1.16 → face never cropped/covered. */
-const ClipVideo: React.FC<{def: VideoDef; clip: Clip; idx: number; hq: boolean; noFocus?: boolean; noZoom?: boolean}> = ({def, clip, idx, hq, noFocus, noZoom}) => {
+const ClipVideo: React.FC<{def: VideoDef; clip: Clip; idx: number; hq: boolean; noZoom?: boolean}> = ({def, clip, idx, hq, noZoom}) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
   const clips = def.tl.edl.clips;
@@ -45,7 +45,7 @@ const ClipVideo: React.FC<{def: VideoDef; clip: Clip; idx: number; hq: boolean; 
     const s = spring({frame: g - p, fps, config: {damping: 9, stiffness: 160, mass: 0.6}});
     return acc + 0.06 * s * interpolate(g - p, [18, 40], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
   }, 0);
-  const focusEnd = def.focus && !noFocus ? sec(def.focus.to) : -1;
+  const focusEnd = def.focus ? sec(def.focus.to) : -1;
   const focusK = g < focusEnd
     ? interpolate(g, [0, 8, focusEnd - 10, focusEnd], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.inOut(Easing.cubic)})
     : 0;
@@ -57,7 +57,9 @@ const ClipVideo: React.FC<{def: VideoDef; clip: Clip; idx: number; hq: boolean; 
           <AbsoluteFill style={{opacity: focusK}}>
             <OffthreadVideo src={staticFile(`${def.id}/source/video.mp4`)} startFrom={clip.srcFrom} muted style={{width: '100%', height: '100%', filter: 'blur(18px) brightness(0.62) saturate(1.15)', transform: 'scale(1.06)'}} />
           </AbsoluteFill>
-          <Img src={staticFile(`${def.id}/fg/${clip.srcFrom + frame}.webp`)} style={{position: 'absolute', inset: 0, width: '100%', height: '100%', transform: `scale(${1 + 0.07 * focusK})`, transformOrigin: '50% 40%', filter: `drop-shadow(0 20px 40px rgba(0,0,0,${0.55 * focusK}))`}} />
+          {/* min(): the dissolving-out copy runs past the clip end, where no cut-out exists — hold its last one (without focus
+              the sharp background flashed for 5 frames at every cut inside the hook, v56 4.4s) */}
+          <Img src={staticFile(`${def.id}/fg/${clip.srcFrom + Math.min(frame, clip.durationInFrames - 1)}.webp`)} style={{position: 'absolute', inset: 0, width: '100%', height: '100%', transform: `scale(${1 + 0.07 * focusK})`, transformOrigin: '50% 40%', filter: `drop-shadow(0 20px 40px rgba(0,0,0,${0.55 * focusK}))`}} />
         </>
       )}
     </AbsoluteFill>
@@ -126,7 +128,7 @@ export const Edit: React.FC<EditProps & {def: VideoDef}> = ({def, preview, showS
               <AbsoluteFill style={{opacity: 1}}>
                 <Sequence from={-clips[i - 1].durationInFrames} layout="none">
                   <XfadeLayer frames={xf} offset={clips[i - 1].durationInFrames}>
-                    <ClipVideo def={def} clip={clips[i - 1]} idx={i - 1} hq={hq} noFocus noZoom={noZoom} />
+                    <ClipVideo def={def} clip={clips[i - 1]} idx={i - 1} hq={hq} noZoom={noZoom} />
                   </XfadeLayer>
                 </Sequence>
               </AbsoluteFill>
