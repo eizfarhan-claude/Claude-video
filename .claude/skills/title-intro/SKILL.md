@@ -61,3 +61,11 @@ Owner compared: outline + blur / outline without blur / **outline + blur + zoom 
 picture zooms 10 % anchored at the top of the head, everything eases back when the hook ends.
 The line exposes dirty masks: after `cutout-focus.py <id>` ALWAYS run `python3 scripts/clean-cutout.py <id>` (keeps only the
 body), then look at 3–4 stills inside the hook.
+
+## Seminar style (approved for v53–v67)
+- Outline + blur + zoom in, with the **table + laptop cut out together with the body** (no floating torso):
+  `cutout-focus.py <id>` then `clean-cutout.py --fresh <id>`; speaker beside the table → `--no-table`.
+  Look at 3 cut-outs per video on a green background: holes in the shirt between the hands must be filled.
+- Head touches the title card → `introShift: 48` in `quickDef` (v54).
+- Every new batch goes into the "Video Editor" artifact as jobs (preview + cover TT/IG), notes start with "Claude:".
+- Filler "ok / alright" at clip starts: `qa-starts.py` finds them, but check with a word-timed pass; quoted speech ("saya kata ok baik") stays.

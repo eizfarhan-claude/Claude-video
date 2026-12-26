@@ -1,6 +1,6 @@
 {
  "fps": 30,
- "durationInFrames": 1032,
+ "durationInFrames": 1016,
  "clips": [
   {
    "section": "hook",
@@ -83,8 +83,14 @@
   {
    "section": "telefon",
    "srcFrom": 2110,
-   "durationInFrames": 148,
+   "durationInFrames": 90,
    "outFrom": 884
+  },
+  {
+   "section": "telefon",
+   "srcFrom": 2216,
+   "durationInFrames": 42,
+   "outFrom": 974
   }
  ],
  "words": [
@@ -618,20 +624,20 @@
   },
   {
    "text": "Dalam",
-   "start": 32.973,
-   "end": 33.613,
+   "start": 32.467,
+   "end": 33.08,
    "section": "telefon"
   },
   {
    "text": "bisnes",
-   "start": 33.613,
-   "end": 33.893,
+   "start": 33.08,
+   "end": 33.36,
    "section": "telefon"
   },
   {
    "text": "Pabigo",
-   "start": 33.893,
-   "end": 34.213,
+   "start": 33.36,
+   "end": 33.68,
    "section": "telefon"
   }
  ]
