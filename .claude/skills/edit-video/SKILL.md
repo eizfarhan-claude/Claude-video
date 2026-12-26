@@ -152,9 +152,9 @@ captions must match his words exactly · cover face: eyes open, engaged · CTA "
 Source: one 44-min portrait stage recording (speaker small in frame, screen behind). Steps:
 1. Transcribe the whole audio once, list candidate topics, keep only parts that stand alone in 30–90 s.
    Skip dealer/income claims and lines that need the slide or the audience to make sense.
-2. `scripts/prep-seminar.py <id> <window>` (e.g. `358-392+596-672`) → speaker-following crop (zoom 2.15), grade, voice.
+2. `scripts/prep-seminar.py <id> <raw video> <whole voice.wav> <window>` (e.g. `358-392+596-672`; zoom 2.15 as 5th arg) → speaker-following crop , grade, voice.
    `AUDIO=1` = audio only (audition cuts before the slow video pass).
-3. Cuts: `scripts/islands.py <id> a:b` prints exact speech-burst edges; config → `build-edl.py` (`max_gap` optional);
+3. Cuts: `scripts/islands.py <id>` prints exact speech-burst edges; config → `build-edl.py` (`max_gap` optional);
    audition with `join-test.py`. Live talk is full of "okey / so / dan" between sentences — cut them all.
 4. Captions: save Whisper output as `data/<id>/captions_raw.json`, put fixes by index in `caption_edit.json`,
    apply with `scripts/cap-edit.py <id>` (repeatable). Then read the full text.
