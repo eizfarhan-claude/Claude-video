@@ -4,7 +4,7 @@ import React from 'react';
 import {Edit, EditProps, Sfx, VideoDef} from './Edit';
 import {IntroFlash, TitleIntro} from './kit2';
 import {Edl, makeTimeline, Timeline, Word} from './timeline';
-import {CtaCard, GItem, motionBusy, Schedule, Subtitles} from './kit';
+import {CtaCard, GItem, Schedule, Subtitles} from './kit';
 
 const INTRO_SFX: Sfx[] = [
   {t: 0.0, f: 'whoosh_impact', v: 0.26},
@@ -12,6 +12,13 @@ const INTRO_SFX: Sfx[] = [
   {t: 0.2, f: 'zoom_impact', v: 0.18},
   {t: 0.47, f: 'impact_deep', v: 0.13},
   {t: 0.7, f: 'sparkle', v: 0.12},
+];
+
+/** calm-screen rule with shorter windows than kit's motionBusy: fast live talk + many cards left only ~25-35 % of the
+ *  words captioned; this keeps captions off just while a card is really popping in/out (approved videos: 39-53 %) */
+const quickBusy = (items: GItem[], sfx: Sfx[]): [number, number][] => [
+  ...items.map((i) => [i.from, i.from + 0.35] as [number, number]),
+  ...sfx.map((s) => [s.t, s.t + 0.25] as [number, number]),
 ];
 
 export type QuickCard = GItem & {sfx?: string; v?: number};
@@ -38,11 +45,12 @@ export const quickDef = (o: {
     {t: end + 0.05, f: 'whoosh_small', v: 0.28},
     {t: end + 0.32, f: 'bell_notif', v: 0.26},
   ];
+  const busy = quickBusy(items, allSfx);
   const Overlays: React.FC<{hq: boolean}> = () => (
     <>
       <IntroFlash />
       <Schedule items={items} total={tl.total} />
-      <Subtitles words={words} busy={motionBusy(items, allSfx)} />
+      <Subtitles words={words} busy={busy} />
     </>
   );
   const def: VideoDef = {
