@@ -26,6 +26,8 @@ export type VideoDef = {
   bright?: number;
   /** glowing line around the speaker cut-out during the intro focus (owner asked, v53 sample) */
   outline?: boolean;
+  /** false = intro focus WITHOUT the blurred background: the whole picture zooms in smoothly instead (owner's v53 test) */
+  introBlur?: boolean;
   /** owner's standard since v37: no base zoom / drift (TikTok zooms in itself) — only the punch-ins on key words */
   softZoom?: boolean;
 };
@@ -57,17 +59,20 @@ const ClipVideo: React.FC<{def: VideoDef; clip: Clip; idx: number; hq: boolean; 
   const focusK = g < focusEnd
     ? interpolate(g, [0, 8, focusEnd - 10, focusEnd], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.inOut(Easing.cubic)})
     : 0;
+  const blur = def.introBlur !== false;
+  // no-blur intro: zoom the picture and the outlined cut-out together, anchored at the top of the head so it stays under the title
+  const introZoom = blur || noZoom ? 1 : 1 + 0.13 * focusK;
   return (
-    <AbsoluteFill style={{transform: `scale(${noZoom ? 1 : Math.min(1.16, base + drift + punch)})`, transformOrigin: '50% 36%', filter: def.bright && def.bright !== 1 ? `brightness(${def.bright})` : undefined}}>
+    <AbsoluteFill style={{transform: `scale(${introZoom}) scale(${noZoom ? 1 : Math.min(1.16, base + drift + punch)})`, transformOrigin: introZoom > 1 ? '50% 27%' : '50% 36%', filter: def.bright && def.bright !== 1 ? `brightness(${def.bright})` : undefined}}>
       <OffthreadVideo src={staticFile(`${def.id}/source/${hq ? 'video_4k' : 'video'}.mp4`)} startFrom={clip.srcFrom} muted style={{width: '100%', height: '100%'}} />
       {focusK > 0.001 && (
         <>
-          <AbsoluteFill style={{opacity: focusK}}>
+          {blur && <AbsoluteFill style={{opacity: focusK}}>
             <OffthreadVideo src={staticFile(`${def.id}/source/video.mp4`)} startFrom={clip.srcFrom} muted style={{width: '100%', height: '100%', filter: 'blur(18px) brightness(0.62) saturate(1.15)', transform: 'scale(1.06)'}} />
-          </AbsoluteFill>
+          </AbsoluteFill>}
           {/* min(): the dissolving-out copy runs past the clip end, where no cut-out exists — hold its last one (without focus
               the sharp background flashed for 5 frames at every cut inside the hook, v56 4.4s) */}
-          <Img src={staticFile(`${def.id}/fg/${clip.srcFrom + Math.min(frame, clip.durationInFrames - 1)}.webp`)} style={{position: 'absolute', inset: 0, width: '100%', height: '100%', transform: `scale(${1 + 0.07 * focusK})`, transformOrigin: '50% 40%', filter: `${def.outline ? outlineFilter(focusK) : ''}drop-shadow(0 20px 40px rgba(0,0,0,${0.55 * focusK}))`}} />
+          <Img src={staticFile(`${def.id}/fg/${clip.srcFrom + Math.min(frame, clip.durationInFrames - 1)}.webp`)} style={{position: 'absolute', inset: 0, width: '100%', height: '100%', transform: `scale(${blur ? 1 + 0.07 * focusK : 1})`, transformOrigin: '50% 40%', filter: `${def.outline ? outlineFilter(focusK) : ''}drop-shadow(0 20px 40px rgba(0,0,0,${(blur ? 0.55 : 0.35) * focusK}))`}} />
         </>
       )}
     </AbsoluteFill>

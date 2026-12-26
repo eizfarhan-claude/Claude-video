@@ -6,7 +6,9 @@ el = lambda n: cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (n, n))
 for v in sys.argv[1:]:
     F = sorted(glob.glob(f'public/{v}/fg/*.webp'), key=lambda p: int(os.path.basename(p)[:-5])); M = []
     for p in F:   # half-size masks are enough and fast
-        a = cv2.resize(cv2.imread(p, cv2.IMREAD_UNCHANGED)[:, :, 3], (540, 960), interpolation=cv2.INTER_AREA)
+        q = cv2.resize(cv2.imread(p, cv2.IMREAD_UNCHANGED), (540, 960), interpolation=cv2.INTER_AREA); a = q[:, :, 3].copy()
+        B, G, Rr = (q[:, :, k].astype(int) for k in range(3))   # bright pink packet on the seminar table is not the speaker
+        pink = cv2.dilate(((Rr > 190) & (Rr - G > 40) & (B > 120)).astype(np.uint8), el(17)); pink[:620] = 0; a[pink > 0] = 0
         b = cv2.morphologyEx((a > 150).astype(np.uint8), cv2.MORPH_OPEN, el(13))
         n, lab, st, _ = cv2.connectedComponentsWithStats(b)
         b = (lab == 1 + np.argmax(st[1:, 4])).astype(np.uint8) if n > 1 else b
