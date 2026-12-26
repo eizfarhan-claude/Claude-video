@@ -1,13 +1,7 @@
 [
 {
-"text": "Okay,",
-"start": 0,
-"end": 0.14,
-"section": "hook"
-},
-{
-"text": "so",
-"start": 0.18,
+"text": "So",
+"start": 0.0,
 "end": 0.34,
 "section": "hook"
 },
@@ -168,14 +162,14 @@
 "section": "tak"
 },
 {
-"text": "barang,",
+"text": "barang",
 "start": 9.86,
-"end": 10.1,
+"end": 10.07,
 "section": "tak"
 },
 {
 "text": "tak",
-"start": 10.14,
+"start": 10.07,
 "end": 10.19,
 "section": "tak"
 },
@@ -248,18 +242,18 @@
 {
 "text": "dan",
 "start": 15.0,
-"end": 15.44,
+"end": 15.312,
 "section": "fokus"
 },
 {
-"text": "penyebab",
-"start": 15.44,
-"end": 16.12,
+"text": "penyimpan",
+"start": 15.312,
+"end": 16.091,
 "section": "fokus"
 },
 {
 "text": "emas",
-"start": 16.12,
+"start": 16.091,
 "end": 16.48,
 "section": "fokus"
 },
@@ -332,42 +326,24 @@
 {
 "text": "Jadi",
 "start": 20.22,
-"end": 20.44,
+"end": 20.725,
 "section": "fokus"
 },
 {
-"text": "kita",
-"start": 20.44,
-"end": 20.68,
-"section": "mentor"
-},
-{
-"text": "bukan",
-"start": 20.68,
-"end": 20.9,
-"section": "mentor"
-},
-{
-"text": "jadi",
-"start": 20.9,
-"end": 21.24,
-"section": "mentor"
-},
-{
 "text": "dealer",
-"start": 21.24,
-"end": 21.6,
+"start": 20.725,
+"end": 21.431,
 "section": "mentor"
 },
 {
-"text": "ni.",
-"start": 21.6,
-"end": 21.86,
+"text": "ni,",
+"start": 21.431,
+"end": 21.835,
 "section": "mentor"
 },
 {
-"text": "Perlu",
-"start": 22.3,
+"text": "perlu",
+"start": 21.835,
 "end": 22.44,
 "section": "mentor"
 },
@@ -774,13 +750,13 @@
 "section": "tools"
 },
 {
-"text": "public",
+"text": "Public",
 "start": 43.82,
 "end": 44.14,
 "section": "tools"
 },
 {
-"text": "gold",
+"text": "Gold",
 "start": 44.14,
 "end": 44.36,
 "section": "tools"
@@ -798,14 +774,8 @@
 "section": "tools"
 },
 {
-"text": "Tool",
+"text": "Toolset",
 "start": 45.5,
-"end": 45.58,
-"section": "tools"
-},
-{
-"text": "set",
-"start": 45.58,
 "end": 45.82,
 "section": "tools"
 },
@@ -822,50 +792,44 @@
 "section": "tools"
 },
 {
-"text": "skill",
+"text": "skillset.",
 "start": 46.14,
-"end": 46.38,
-"section": "tools"
-},
-{
-"text": "set.",
-"start": 46.38,
 "end": 46.64,
 "section": "tools"
 },
 {
-"text": "Okey,",
+"text": "Day",
 "start": 46.72,
-"end": 46.9,
+"end": 46.979,
 "section": "tools"
 },
 {
-"text": "dewan",
-"start": 47.02,
-"end": 47.5,
+"text": "1",
+"start": 46.979,
+"end": 47.109,
 "section": "tools"
 },
 {
 "text": "jadi",
-"start": 47.5,
-"end": 47.66,
+"start": 47.109,
+"end": 47.433,
 "section": "tools"
 },
 {
-"text": "dealer,",
-"start": 47.66,
-"end": 47.96,
+"text": "dealer",
+"start": 47.433,
+"end": 47.886,
 "section": "tools"
 },
 {
-"text": "tuan",
-"start": 48.04,
-"end": 48.26,
+"text": "tu",
+"start": 47.886,
+"end": 48.081,
 "section": "tools"
 },
 {
 "text": "pun",
-"start": 48.26,
+"start": 48.081,
 "end": 48.34,
 "section": "tools"
 },
@@ -926,36 +890,36 @@
 {
 "text": "Termasuk",
 "start": 51.5,
-"end": 51.74,
+"end": 51.86,
 "section": "tools"
 },
 {
 "text": "bank",
-"start": 51.74,
-"end": 51.92,
+"start": 51.86,
+"end": 52.06,
 "section": "tools"
 },
 {
-"text": "positif",
-"start": 51.92,
-"end": 52.3,
+"text": "posting",
+"start": 52.06,
+"end": 52.38,
 "section": "tools"
 },
 {
 "text": "pun",
-"start": 52.3,
-"end": 52.44,
+"start": 52.38,
+"end": 52.54,
 "section": "tools"
 },
 {
 "text": "kita",
-"start": 52.44,
-"end": 52.66,
+"start": 52.54,
+"end": 52.74,
 "section": "tools"
 },
 {
-"text": "sedia.",
-"start": 52.66,
+"text": "sediakan.",
+"start": 52.74,
 "end": 53.14,
 "section": "tools"
 },
@@ -1116,7 +1080,7 @@
 "section": "mahal"
 },
 {
-"text": "genre",
+"text": "G100,",
 "start": 62.38,
 "end": 62.7,
 "section": "mahal"
@@ -1146,14 +1110,14 @@
 "section": "mahal"
 },
 {
-"text": "mentorship.",
+"text": "mentorship",
 "start": 63.94,
-"end": 64.4,
+"end": 64.861,
 "section": "mahal"
 },
 {
-"text": "Dari",
-"start": 65.0,
+"text": "dari",
+"start": 64.861,
 "end": 65.28,
 "section": "mahal"
 },
@@ -1166,24 +1130,18 @@
 {
 "text": "Muhammad",
 "start": 65.5,
-"end": 65.7,
+"end": 65.853,
 "section": "mahal"
 },
 {
 "text": "Zulkifli",
-"start": 65.7,
-"end": 66.22,
+"start": 65.853,
+"end": 66.207,
 "section": "mahal"
 },
 {
-"text": "Syafi",
-"start": 66.22,
-"end": 66.5,
-"section": "mahal"
-},
-{
-"text": "'i,",
-"start": 66.5,
+"text": "Shafi'i,",
+"start": 66.207,
 "end": 66.56,
 "section": "mahal"
 },
@@ -1194,7 +1152,7 @@
 "section": "mahal"
 },
 {
-"text": "deret",
+"text": "direct",
 "start": 67.26,
 "end": 67.92,
 "section": "mahal"

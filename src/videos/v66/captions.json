@@ -24,8 +24,20 @@
 "section": "hook"
 },
 {
-"text": "RM50,000-RM10,000,",
+"text": "RM5,000",
 "start": 1.06,
+"end": 1.386,
+"section": "hook"
+},
+{
+"text": "hingga",
+"start": 1.386,
+"end": 1.672,
+"section": "hook"
+},
+{
+"text": "RM10,000,",
+"start": 1.672,
 "end": 2.08,
 "section": "hook"
 },
@@ -78,7 +90,7 @@
 "section": "saya"
 },
 {
-"text": "2012,",
+"text": "2022,",
 "start": 4.16,
 "end": 4.64,
 "section": "saya"
@@ -92,18 +104,18 @@
 {
 "text": "RM300",
 "start": 5.6,
-"end": 6.26,
+"end": 6.158,
 "section": "saya"
 },
 {
 "text": "je",
-"start": 6.26,
-"end": 7.02,
+"start": 6.158,
+"end": 6.436,
 "section": "saya"
 },
 {
 "text": "income.",
-"start": 7.02,
+"start": 6.436,
 "end": 7.18,
 "section": "saya"
 },
@@ -228,50 +240,56 @@
 "section": "saya"
 },
 {
-"text": "Dua",
+"text": "Suri",
 "start": 14.76,
-"end": 14.92,
+"end": 14.981,
 "section": "suri"
 },
 {
 "text": "rumah",
-"start": 14.92,
-"end": 15.18,
+"start": 14.981,
+"end": 15.247,
 "section": "suri"
 },
 {
 "text": "dapat",
-"start": 15.18,
-"end": 15.44,
+"start": 15.247,
+"end": 15.512,
 "section": "suri"
 },
 {
 "text": "income",
-"start": 15.44,
-"end": 15.74,
+"start": 15.512,
+"end": 15.822,
 "section": "suri"
 },
 {
-"text": "RM5,000.",
-"start": 15.74,
+"text": "5",
+"start": 15.822,
+"end": 15.91,
+"section": "suri"
+},
+{
+"text": "angka.",
+"start": 15.91,
 "end": 16.22,
 "section": "suri"
 },
 {
-"text": "Dua",
+"text": "Duduk",
 "start": 16.5,
-"end": 16.96,
+"end": 16.775,
 "section": "suri"
 },
 {
 "text": "kat",
-"start": 16.96,
-"end": 17.08,
+"start": 16.775,
+"end": 16.959,
 "section": "suri"
 },
 {
 "text": "rumah,",
-"start": 17.08,
+"start": 16.959,
 "end": 17.28,
 "section": "suri"
 },
@@ -330,7 +348,7 @@
 "section": "suri"
 },
 {
-"text": "capai.",
+"text": "capai",
 "start": 19.7,
 "end": 20.14,
 "section": "suri"
@@ -372,7 +390,7 @@
 "section": "cikgu"
 },
 {
-"text": "persyarah.",
+"text": "pensyarah.",
 "start": 22.14,
 "end": 22.6,
 "section": "cikgu"
@@ -384,7 +402,7 @@
 "section": "cikgu"
 },
 {
-"text": "persyarah",
+"text": "pensyarah",
 "start": 22.8,
 "end": 23.2,
 "section": "cikgu"
@@ -468,68 +486,56 @@
 "section": "cikgu"
 },
 {
-"text": "tambah.",
+"text": "tambah",
 "start": 26.74,
-"end": 27.22,
-"section": "cikgu"
-},
-{
-"text": "Masa",
-"start": 27.54,
-"end": 27.68,
+"end": 27.184,
 "section": "cikgu"
 },
 {
 "text": "ilmu",
-"start": 27.68,
-"end": 28.6,
+"start": 27.184,
+"end": 27.502,
 "section": "cikgu"
 },
 {
-"text": "tetap",
-"start": 28.6,
-"end": 28.86,
+"text": "tentang",
+"start": 27.502,
+"end": 28.01,
 "section": "cikgu"
 },
 {
 "text": "emas",
-"start": 28.86,
-"end": 29.06,
+"start": 28.01,
+"end": 28.327,
 "section": "cikgu"
 },
 {
 "text": "dan",
-"start": 29.06,
-"end": 29.2,
+"start": 28.327,
+"end": 28.581,
 "section": "cikgu"
 },
 {
-"text": "pandai",
-"start": 29.2,
-"end": 29.58,
-"section": "cikgu"
-},
-{
-"text": "mempunyai",
-"start": 29.58,
-"end": 29.74,
+"text": "pandaikan",
+"start": 28.581,
+"end": 29.216,
 "section": "cikgu"
 },
 {
 "text": "masyarakat",
-"start": 29.74,
-"end": 30.14,
+"start": 29.216,
+"end": 29.915,
 "section": "cikgu"
 },
 {
-"text": "sifat",
-"start": 30.14,
-"end": 30.42,
+"text": "simpan",
+"start": 29.915,
+"end": 30.359,
 "section": "cikgu"
 },
 {
 "text": "emas,",
-"start": 30.42,
+"start": 30.359,
 "end": 30.74,
 "section": "cikgu"
 },
@@ -594,7 +600,7 @@
 "section": "nurse"
 },
 {
-"text": "jurawat,",
+"text": "jururawat,",
 "start": 35.9,
 "end": 36.3,
 "section": "nurse"
@@ -696,14 +702,14 @@
 "section": "nurse"
 },
 {
-"text": "jalan",
+"text": "jana",
 "start": 42.24,
-"end": 42.46,
+"end": 42.482,
 "section": "nurse"
 },
 {
-"text": "ikan",
-"start": 42.46,
+"text": "income",
+"start": 42.482,
 "end": 42.82,
 "section": "nurse"
 },
@@ -738,7 +744,7 @@
 "section": "nurse"
 },
 {
-"text": "hagi.",
+"text": "hakiki.",
 "start": 44.5,
 "end": 44.72,
 "section": "nurse"

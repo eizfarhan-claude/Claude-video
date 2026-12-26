@@ -6,14 +6,20 @@
 "section": "hook"
 },
 {
-"text": "Tumudur",
+"text": "Tuan",
 "start": 0.22,
-"end": 0.58,
+"end": 0.426,
+"section": "hook"
+},
+{
+"text": "Muda",
+"start": 0.426,
+"end": 0.632,
 "section": "hook"
 },
 {
 "text": "Rahman",
-"start": 0.58,
+"start": 0.632,
 "end": 0.92,
 "section": "hook"
 },
@@ -78,14 +84,14 @@
 "section": "hook"
 },
 {
-"text": "mengguna",
+"text": "guna",
 "start": 4.36,
-"end": 4.94,
+"end": 4.745,
 "section": "hook"
 },
 {
-"text": "gelarang",
-"start": 4.94,
+"text": "gelaran",
+"start": 4.745,
 "end": 5.36,
 "section": "hook"
 },
@@ -138,14 +144,14 @@
 "section": "siapa"
 },
 {
-"text": "tunggu",
+"text": "terus",
 "start": 8.54,
-"end": 8.84,
+"end": 8.78,
 "section": "siapa"
 },
 {
-"text": "pencet.",
-"start": 8.84,
+"text": "pencen.",
+"start": 8.78,
 "end": 9.1,
 "section": "siapa"
 },
@@ -162,7 +168,7 @@
 "section": "siapa"
 },
 {
-"text": "tunggu-tunggu",
+"text": "tunggu",
 "start": 9.9,
 "end": 10.34,
 "section": "siapa"
@@ -210,7 +216,7 @@
 "section": "siapa"
 },
 {
-"text": "pencet.",
+"text": "pencen.",
 "start": 12.78,
 "end": 13.12,
 "section": "siapa"
@@ -312,13 +318,13 @@
 "section": "siapa"
 },
 {
-"text": "public",
+"text": "Public",
 "start": 18.04,
 "end": 18.22,
 "section": "siapa"
 },
 {
-"text": "gold.",
+"text": "Gold.",
 "start": 18.22,
 "end": 18.54,
 "section": "siapa"
@@ -396,26 +402,20 @@
 "section": "sakit"
 },
 {
-"text": "Itu",
-"start": 22.86,
-"end": 22.91,
-"section": "sakit"
-},
-{
 "text": "beta",
-"start": 22.9,
-"end": 23.18,
+"start": 22.86,
+"end": 23.215,
 "section": "sakit"
 },
 {
-"text": "telisemia",
-"start": 23.18,
-"end": 23.98,
+"text": "talasemia",
+"start": 23.215,
+"end": 23.924,
 "section": "sakit"
 },
 {
-"text": "meja,",
-"start": 23.98,
+"text": "major,",
+"start": 23.924,
 "end": 24.42,
 "section": "sakit"
 },
@@ -486,14 +486,14 @@
 "section": "sakit"
 },
 {
-"text": "Then,",
+"text": "Dan",
 "start": 28.76,
-"end": 28.9,
+"end": 28.964,
 "section": "sakit"
 },
 {
 "text": "bila",
-"start": 28.98,
+"start": 28.964,
 "end": 29.22,
 "section": "sakit"
 },
@@ -570,32 +570,26 @@
 "section": "sakit"
 },
 {
-"text": "public",
+"text": "Public",
 "start": 32.22,
 "end": 32.42,
 "section": "sakit"
 },
 {
-"text": "gold,",
+"text": "Gold,",
 "start": 32.42,
 "end": 32.76,
 "section": "sakit"
 },
 {
-"text": "sampai",
+"text": "sampailah",
 "start": 32.84,
-"end": 33.22,
-"section": "tiada"
-},
-{
-"text": "lah",
-"start": 33.22,
-"end": 33.52,
+"end": 33.59,
 "section": "tiada"
 },
 {
 "text": "tahap",
-"start": 33.52,
+"start": 33.59,
 "end": 34.04,
 "section": "tiada"
 },
@@ -624,13 +618,13 @@
 "section": "tiada"
 },
 {
-"text": "3.",
+"text": "2023,",
 "start": 35.5,
 "end": 35.96,
 "section": "tiada"
 },
 {
-"text": "Beliau",
+"text": "beliau",
 "start": 36.62,
 "end": 36.8,
 "section": "tiada"
@@ -708,14 +702,8 @@
 "section": "income"
 },
 {
-"text": "tu",
+"text": "tuan-tuan",
 "start": 41.92,
-"end": 42.12,
-"section": "income"
-},
-{
-"text": "apa",
-"start": 42.12,
 "end": 42.22,
 "section": "income"
 },
@@ -774,8 +762,14 @@
 "section": "income"
 },
 {
-"text": "Lebih",
+"text": "Dia",
 "start": 46.78,
+"end": 46.932,
+"section": "ibu"
+},
+{
+"text": "lebih",
+"start": 46.932,
 "end": 47.16,
 "section": "ibu"
 },
@@ -846,15 +840,9 @@
 "section": "ibu"
 },
 {
-"text": "berkembang.",
+"text": "berkembang,",
 "start": 50.7,
 "end": 51.18,
-"section": "ibu"
-},
-{
-"text": "Okey,",
-"start": 51.22,
-"end": 51.8,
 "section": "ibu"
 },
 {
@@ -972,20 +960,26 @@
 "section": "ibu"
 },
 {
-"text": "Kesan",
+"text": "Sampailah",
 "start": 59.0,
-"end": 59.3,
+"end": 59.426,
 "section": "ibu"
 },
 {
-"text": "perlakuan",
-"start": 59.3,
-"end": 59.74,
+"text": "ke",
+"start": 59.426,
+"end": 59.554,
+"section": "ibu"
+},
+{
+"text": "hari",
+"start": 59.554,
+"end": 59.767,
 "section": "ibu"
 },
 {
 "text": "ini.",
-"start": 59.74,
+"start": 59.767,
 "end": 59.98,
 "section": "ibu"
 }

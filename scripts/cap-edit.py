@@ -18,5 +18,7 @@ for v in sys.argv[1:]:
     while i < len(W):
         if i in rep: o += rep[i][1]; i = rep[i][0] + 1
         else: o.append(W[i]); i += 1
+    for a, b in zip(o, o[1:]):
+        if a['text'].lower() == 'public' and b['text'].lower().startswith('gold'): a['text'] = 'Public'; b['text'] = 'G' + b['text'][1:]
     json.dump(o, open(p, 'w'), ensure_ascii=False, indent=0)
     print(v, ' '.join(w['text'] for w in o))
