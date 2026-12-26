@@ -19,7 +19,7 @@ const {def, Comp} = quickDef({
         {from: tak + 0.1, to: E('waris') - 0.1, render: (d, r) => <TitleCard dur={d} icon={<IconHouse size={84} />} label="Dah tak boleh buat kerja?" title="TETAP ADA INCOME" size={60} />},
         {from: S('sistem') + 0.3, to: sebab - 0.05, render: (d) => <TitleCard dur={d} icon={<IconRepeat size={84} />} label="Bisnes dalam bentuk sistem" title="SISTEM AKAN JAGA" size={60} />, sfx: 'pop_hard'},
         {from: sebab + 0.2, to: kita - 0.15, render: (d) => <TitleCard dur={d} icon={<IconStore size={84} />} label="Sebab itu dipanggil" title="BUSINESS OWNER" size={62} />},
-        {from: kita, to: E('sistem') + 0.1, render: (d, r) => <ChecklistCard dur={d} label="WALAUPUN KITA DAH TIADA" rows={[{text: 'Bisnes tetap jalan', at: r(at('sistem', 'jalan'))}, {text: 'Pendapatan pasif', at: r(at('sistem', 'pendapatan'))}]} />},
+        {from: at('sistem', 'jalan') - 0.35, to: E('sistem') + 0.1, render: (d, r) => <ChecklistCard dur={d} label="WALAUPUN KITA DAH TIADA" rows={[{text: 'Bisnes tetap jalan', at: 3}, {text: 'Pendapatan pasif', at: r(at('sistem', 'pendapatan'))}]} />},
       ],
       sfx: [{t: at('waris', 'sambung'), f: 'ui_click', v: 0.2}],
       punches: [at('hook', 'sekali'), at('waris', 'diwarisi'), at('sistem', 'sistem', 1), at('sistem', 'tetap')],
