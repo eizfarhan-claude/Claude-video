@@ -62,6 +62,13 @@ export const COVERS: Record<string, CoverBProps> = {
   v58: {id: 'v58', frame: 2002, kicker: 'Inflasi Malaysia', white: 'SIMPAN DUIT 10 TAHUN', gold: 'NILAINYA HILANG?', sub: 'Jumlah sama, kuasa beli lain'},
   v59: {id: 'v59', frame: 3394, kicker: 'Ramai salah faham', white: 'EMAS BERTAMBAH', gold: 'NILAI? TAK!', sub: '1 dinar = seekor kambing', whiteMax: 96},
   v60: {id: 'v60', frame: 34, kicker: '6 tahun simpan emas', white: 'KAHWIN + SETTLE KERETA', gold: 'DENGAN EMAS', sub: 'Kisah saya sendiri'},
+  v61: {id: 'v61', frame: 4848, kicker: 'Ramai salah faham', white: 'TUGAS DEALER', gold: 'SEBENARNYA APA?', sub: 'Tak perlu jual stok & postage'},
+  v62: {id: 'v62', frame: 1930, kicker: 'Ramai salah jawab', white: 'HARTA PALING MAHAL', gold: 'TELEFON ANDA?', sub: 'Harta tambah duit dalam poket'},
+  v63: {id: 'v63', frame: 2160, kicker: 'Tengok senior anda', white: 'MAKIN SENIOR,', gold: 'MAKIN SIBUK?', sub: 'Bina kebebasan masa untuk keluarga'},
+  v64: {id: 'v64', frame: 1776, kicker: 'Buat sekali seumur hidup', white: 'BISNES YANG BOLEH', gold: 'DIWARISI', sub: 'Waris sambung, sistem jaga'},
+  v65: {id: 'v65', frame: 0, kicker: 'Formula 1,000 penyimpan', white: 'INCOME RM5,000', gold: 'MACAM MANA KIRA?', sub: 'Contoh kiraan, bukan jaminan'},
+  v66: {id: 'v66', frame: 0, kicker: 'Dari pelbagai latar', white: 'STUDENT, SURI RUMAH,', gold: 'JURURAWAT PUN BOLEH?', sub: 'Bergantung pada usaha masing-masing'},
+  v67: {id: 'v67', frame: 0, kicker: 'Arwah Tuan Muda Rahman', white: 'BELIAU DAH TIADA,', gold: 'BISNESNYA MASIH ADA', sub: 'Dikongsi dengan izin keluarga'},
 };
 
 export const CoverStills: React.FC = () => (
