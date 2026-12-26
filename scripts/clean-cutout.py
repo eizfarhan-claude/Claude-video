@@ -8,6 +8,7 @@ Z, REF_X, REF_Y = 2.15, 420, 1030
 TABLE = np.float32([(270, 1500), (329, 1064), (341, 1036), (374, 1031), (378, 1022), (390, 1021), (391, 1014),
                     (420, 1012), (431, 1018), (441, 1028), (466, 1027), (470, 1032), (590, 1032), (597, 940), (751, 940), (743, 1029), (1000, 1029), (1000, 1500)])
 el = lambda n: cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (n, n))
+wall = lambda m: m[1] > 118 and m[1] > m[0] + 3   # BGR mean of a hole: bright and G > B = wall seen through the arm
 args = [a for a in sys.argv[1:] if a[0] != '-']; table = '--no-table' not in sys.argv
 ref = cv2.resize(cv2.imread('data/seminar/table_ref.png'), None, fx=Z / 2, fy=Z / 2, interpolation=cv2.INTER_AREA) if table else None
 for v in args:
@@ -55,8 +56,8 @@ for v in args:
             u = np.maximum(s, t / 255.)     # close the slits between body, packet and laptop so the line stays on the outside
             s = np.maximum(u, cv2.GaussianBlur(cv2.morphologyEx((u > .5).astype(np.uint8), cv2.MORPH_CLOSE, el(31)).astype(np.float32), (0, 0), 1.2) * (np.arange(1920)[:, None] > P[13, 1] - 40))
             im = cv2.imdecode(I[i], 1); k, lab, st, _ = cv2.connectedComponentsWithStats((s < .5).astype(np.uint8), connectivity=4)
-            for c in range(1, k):       # holes closed in by body + laptop + table: fill the dark ones (trousers), leave wall
-                if st[c, 4] < 40000 and st[c, 0] > 0 and st[c, 0] + st[c, 2] < 1080 and cv2.cvtColor(im, cv2.COLOR_BGR2GRAY)[lab == c].mean() < 80:
+            for c in range(1, k):       # holes closed in by body + laptop + table: fill trousers / lilac shirt / hands, leave the beige wall
+                if st[c, 4] < 40000 and st[c, 0] > 0 and st[c, 0] + st[c, 2] < 1080 and not wall(im[lab == c].mean(0)):
                     s = np.maximum(s, cv2.GaussianBlur(cv2.dilate((lab == c).astype(np.uint8), el(9)).astype(np.float32), (0, 0), 1.2))
         im = cv2.imdecode(I[i], 1); cv2.imwrite(f'{d}/{n}.webp', np.dstack([im, (s * 255).astype(np.uint8)]), [cv2.IMWRITE_WEBP_QUALITY, 92])
     print(v, len(num), 'cut-outs cleaned')
