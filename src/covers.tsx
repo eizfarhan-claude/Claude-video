@@ -54,6 +54,14 @@ export const COVERS: Record<string, CoverBProps> = {
   v42: {id: 'v42', frame: 2385, kicker: 'Hadiah hujung tahun', white: 'TERIMA KASIH FOLLOWER!', gold: 'EBOOK EMAS PERCUMA', sub: 'Download di pg2u.my/izzat'},
   v50: {id: 'v50', frame: 380, kicker: 'Simpanan emas', white: '5 MATLAMAT DENGAN', gold: '5 DINAR EMAS', sub: 'Kahwin, rumah, umrah, haji & persaraan'},
   v51: {id: 'v51', frame: 2460, kicker: 'Simpanan emas', white: 'CARA CEPAT MILIKI', gold: '5 DINAR EMAS', sub: 'RM600 sebulan selama 2 tahun'},
+  v53: {id: 'v53', frame: 1714, kicker: 'Formula kaya', white: 'KAYA LAIN,', gold: 'MEWAH PUN LAIN', sub: 'Ramai keliru dua benda ini'},
+  v54: {id: 'v54', frame: 2434, kicker: 'Kesilapan ramai', white: 'GAJI MASUK,', gold: 'TERUS HABIS?', sub: 'Simpan dulu, baru belanja'},
+  v55: {id: 'v55', frame: 1162, kicker: 'Disember 2026', white: 'HARGA EMAS JATUH', gold: 'RUGI ATAU PELUANG?', sub: 'Apa patut penyimpan emas buat'},
+  v56: {id: 'v56', frame: 874, kicker: 'Harga naik atau turun', white: '4 TIPS SIMPAN EMAS', gold: 'DENGAN TENANG', sub: 'Tak perlu risau tengok harga'},
+  v57: {id: 'v57', frame: 706, kicker: 'Cuba letak dalam dompet', white: 'EMAS ATAU DUIT', gold: 'MANA HABIS DULU?', sub: 'Cara mudah jaga simpanan'},
+  v58: {id: 'v58', frame: 2002, kicker: 'Inflasi Malaysia', white: 'SIMPAN DUIT 10 TAHUN', gold: 'NILAINYA HILANG?', sub: 'Jumlah sama, kuasa beli lain'},
+  v59: {id: 'v59', frame: 3394, kicker: 'Ramai salah faham', white: 'EMAS BERTAMBAH', gold: 'NILAI? TAK!', sub: '1 dinar = seekor kambing'},
+  v60: {id: 'v60', frame: 34, kicker: '6 tahun simpan emas', white: 'KAHWIN + SETTLE KERETA', gold: 'DENGAN EMAS', sub: 'Kisah saya sendiri'},
 };
 
 export const CoverStills: React.FC = () => (
