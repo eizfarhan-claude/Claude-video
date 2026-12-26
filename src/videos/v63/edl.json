@@ -1,6 +1,6 @@
 {
  "fps": 30,
- "durationInFrames": 1250,
+ "durationInFrames": 1238,
  "clips": [
   {
    "section": "hook",
@@ -76,8 +76,8 @@
   },
   {
    "section": "masa",
-   "srcFrom": 2645,
-   "durationInFrames": 147,
+   "srcFrom": 2657,
+   "durationInFrames": 135,
    "outFrom": 1103
   }
  ],
@@ -810,86 +810,86 @@
   },
   {
    "text": "Jadi",
-   "start": 36.88,
-   "end": 37.28,
+   "start": 36.767,
+   "end": 36.88,
    "section": "masa"
   },
   {
    "text": "cari",
-   "start": 37.28,
-   "end": 37.72,
+   "start": 36.88,
+   "end": 37.32,
    "section": "masa"
   },
   {
    "text": "jalan",
-   "start": 37.72,
-   "end": 38.06,
+   "start": 37.32,
+   "end": 37.66,
    "section": "masa"
   },
   {
    "text": "untuk",
-   "start": 38.06,
-   "end": 38.22,
+   "start": 37.66,
+   "end": 37.82,
    "section": "masa"
   },
   {
    "text": "kita",
-   "start": 38.22,
-   "end": 38.54,
+   "start": 37.82,
+   "end": 38.14,
    "section": "masa"
   },
   {
    "text": "bina",
-   "start": 38.54,
-   "end": 39.02,
+   "start": 38.14,
+   "end": 38.62,
    "section": "masa"
   },
   {
    "text": "kebebasan",
-   "start": 39.02,
-   "end": 39.54,
+   "start": 38.62,
+   "end": 39.14,
    "section": "masa"
   },
   {
    "text": "masa",
-   "start": 39.54,
-   "end": 39.68,
+   "start": 39.14,
+   "end": 39.28,
    "section": "masa"
   },
   {
    "text": "yang",
-   "start": 39.68,
-   "end": 40.02,
+   "start": 39.28,
+   "end": 39.62,
    "section": "masa"
   },
   {
    "text": "penting",
-   "start": 40.02,
-   "end": 40.36,
+   "start": 39.62,
+   "end": 39.96,
    "section": "masa"
   },
   {
    "text": "untuk",
-   "start": 40.36,
-   "end": 40.48,
+   "start": 39.96,
+   "end": 40.08,
    "section": "masa"
   },
   {
    "text": "bersama",
-   "start": 40.48,
-   "end": 40.82,
+   "start": 40.08,
+   "end": 40.42,
    "section": "masa"
   },
   {
    "text": "keluargalah.",
-   "start": 40.82,
-   "end": 41.44,
+   "start": 40.42,
+   "end": 41.04,
    "section": "masa"
   },
   {
    "text": "Okey?",
-   "start": 41.5,
-   "end": 41.667,
+   "start": 41.1,
+   "end": 41.267,
    "section": "masa"
   }
  ]

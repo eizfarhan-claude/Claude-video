@@ -68,7 +68,7 @@ export const COVERS: Record<string, CoverBProps> = {
   v64: {id: 'v64', frame: 1776, kicker: 'Buat sekali seumur hidup', white: 'BISNES YANG BOLEH', gold: 'DIWARISI', sub: 'Waris sambung, sistem jaga'},
   v65: {id: 'v65', frame: 960, kicker: 'Formula 1,000 penyimpan', white: 'INCOME RM5,000', gold: 'MACAM MANA KIRA?', sub: 'Contoh kiraan, bukan jaminan'},
   v66: {id: 'v66', frame: 4320, kicker: 'Dari pelbagai latar', white: 'STUDENT, SURI RUMAH,', gold: 'JURURAWAT PUN BOLEH?', sub: 'Bergantung pada usaha masing-masing'},
-  v67: {id: 'v67', frame: 0, kicker: 'Arwah Tuan Muda Rahman', white: 'BELIAU DAH TIADA,', gold: 'BISNESNYA MASIH ADA', sub: 'Dikongsi dengan izin keluarga'},
+  v67: {id: 'v67', frame: 360, kicker: 'Arwah Tuan Muda Rahman', white: 'BELIAU DAH TIADA,', gold: 'BISNESNYA MASIH ADA', sub: 'Dikongsi dengan izin keluarga'},
 };
 
 export const CoverStills: React.FC = () => (
