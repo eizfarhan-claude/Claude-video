@@ -68,3 +68,8 @@ Owner's timestamps ("0.58", "1.01") are m.ss on the delivered video = output sec
 - Every VideoDef gets `smooth: 5` (soft crossfade on jump cuts) and `softZoom: true` (no base zoom/drift, only punch-ins on key words — TikTok zooms in again) — owner approved.
 - Clip ends must not cut the last word ("100 gram tak jelas", v34) — check decay with `scripts/energy20.py <id> a:b`.
 - Finals go back into the Video Editor job: web copy (~30 MB) + cover TT/IG + caption.
+
+## Pending for v53–v67 (seminar batch)
+- Owner paused the preview re-render: previews in the Video Editor have NO watermark on purpose. The yellow watermark
+  "Seminar Kaya Dengan Emas, Temerloh" is already in the code (`quickDef` default) and **must be visible in every final**.
+- No small disclaimer line in v64–v67. Render finals only when the owner says so (approve in the app or "render").
