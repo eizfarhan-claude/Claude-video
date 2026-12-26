@@ -7,7 +7,7 @@ import {ChecklistCard, IconHouse, IconKid, IconRepeat, IconShield, IconStore, Ti
 import {IconArrowUp} from '../../engine/ui';
 
 const {def, Comp} = quickDef({
-  id: 'v64', edl, captions, musicAt: 190, note: 'Pendapatan tidak dijamin, bergantung pada usaha.',
+  id: 'v64', edl, captions, musicAt: 190,
   tag: 'Buat sekali seumur hidup', line1: 'BISNES YANG BOLEH', line2: 'DIWARISI', cta: 'Nak bina bisnes bersistem?',
   build: ({at, sectionStart: S, sectionEnd: E}) => {
     const struktur = at('buat', 'struktur'), wa = at('waris', 'boleh'), tak = at('waris', 'andai', 1), sebab = at('sistem', 'sebab'), kita = at('sistem', 'meninggal');

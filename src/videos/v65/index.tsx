@@ -8,7 +8,7 @@ import {BigStat, PillRow} from '../../engine/kit2';
 import {IconArrowUp, IconCoin, IconTarget} from '../../engine/ui';
 
 const {def, Comp} = quickDef({
-  id: 'v65', edl, captions, musicAt: 40, note: 'Contoh kiraan. Pendapatan tidak dijamin.',
+  id: 'v65', edl, captions, musicAt: 40,
   tag: 'Formula 1,000 penyimpan', line1: 'INCOME RM5,000', line2: 'MACAM MANA KIRA?', cta: 'Nak faham formula ni?',
   build: ({at, sectionStart: S, sectionEnd: E}) => {
     const purata = at('formula', 'purata'), rm5 = at('kira', 'rm5,000'), ada = at('purata', 'sebab'), sg = at('purata', '1'), g = at('purata', '500'), pencen = at('lima', 'pencen'), jadi = at('lima', 'jadi');

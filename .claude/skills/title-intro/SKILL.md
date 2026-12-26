@@ -70,5 +70,6 @@ body), then look at 3–4 stills inside the hook.
 - Head touches the title card → `introShift: 48` in `quickDef` (v54).
 - Every new batch goes into the "Video Editor" artifact as jobs (preview + cover TT/IG), notes start with "Claude:".
 - Filler "ok / alright" at clip starts: `qa-starts.py` finds them, but check with a word-timed pass; quoted speech ("saya kata ok baik") stays.
-- **Watermark** on every seminar video: "Seminar Kaya Dengan Emas, Temerloh" (see-through, centred, y 1420, under the captions) = `watermark` in
+- **Watermark** on every seminar video: "Seminar Kaya Dengan Emas, Temerloh" (clear YELLOW #FFD400 with black outline, 38 px, centred, y 1418, under the captions; owner found the pale one unclear) = `watermark` in
   `quickDef`. It is the default there: pass another text (or `''`) for videos that are not from this seminar.
+- **No small disclaimer line** under the captions ("Pengalaman individu. Pendapatan tidak dijamin") — owner had it removed; do not use `note` unless asked.

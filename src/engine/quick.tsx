@@ -32,7 +32,7 @@ export const quickDef = (o: {
   cta: string;
   /** small permanent line under the captions, e.g. 'Pendapatan tidak dijamin…' on income videos */
   note?: string;
-  /** see-through line under the captions for the whole video (owner, seminar batch); default = the Temerloh seminar, '' = none */
+  /** yellow line under the captions for the whole video (owner, seminar batch); default = the Temerloh seminar, '' = none */
   watermark?: string;
   /** respectful mode (kisah arwah): softer intro/card SFX, no bell, and `end` replaces the pin/beg-biru card */
   calm?: boolean; end?: (dur: number) => React.ReactNode;
@@ -59,8 +59,8 @@ export const quickDef = (o: {
       <IntroFlash />
       <Schedule items={items} total={tl.total} />
       <Subtitles words={words} busy={busy} />
-      <div style={{...FOOT, top: 1420, fontSize: 30, letterSpacing: 0.4, color: 'rgba(255,255,255,.84)'}}>{o.watermark ?? 'Seminar Kaya Dengan Emas, Temerloh'}</div>
-      {o.note && <div style={{...FOOT, top: 1458, fontSize: 23, color: 'rgba(255,255,255,.88)'}}>{o.note}</div>}
+      <div style={{...FOOT, top: 1418, fontSize: 38, fontWeight: 800, color: '#FFD400', WebkitTextStroke: '6px rgba(0,0,0,.85)', paintOrder: 'stroke fill'}}>{o.watermark ?? 'Seminar Kaya Dengan Emas, Temerloh'}</div>
+      {o.note && <div style={{...FOOT, top: 1466, fontSize: 22, color: 'rgba(255,255,255,.88)'}}>{o.note}</div>}
     </>
   );
   const def: VideoDef = {

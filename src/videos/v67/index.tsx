@@ -8,7 +8,7 @@ import {BigStat} from '../../engine/kit2';
 import {IconClock} from '../../engine/ui';
 
 const {def, Comp} = quickDef({
-  id: 'v67', edl, captions, musicAt: 100, calm: true, note: 'Dikongsi dengan izin keluarga. Pendapatan tidak dijamin.',
+  id: 'v67', edl, captions, musicAt: 100, calm: true,
   tag: 'Kisah arwah Tuan Muda Rahman', line1: 'BELIAU DAH TIADA,', line2: 'BISNESNYA MASIH ADA', cta: '',
   end: (d) => <TitleCard dur={d} label="Al-Fatihah" title="TUAN MUDA RAHMAN" size={58} />,
   build: ({at, sectionStart: S, sectionEnd: E}) => {

@@ -8,7 +8,7 @@ import {BigStat} from '../../engine/kit2';
 import {IconClock} from '../../engine/ui';
 
 const {def, Comp} = quickDef({
-  id: 'v66', edl, captions, musicAt: 60, note: 'Pengalaman individu. Pendapatan tidak dijamin.',
+  id: 'v66', edl, captions, musicAt: 60,
   tag: 'Dari pelbagai latar', line1: 'STUDENT, SURI RUMAH,', line2: 'JURURAWAT PUN BOLEH?', cta: 'Nak tahu cara mula?',
   build: ({at, sectionStart: S, sectionEnd: E}) => {
     const predict = at('saya', 'predict'), pandai = at('cikgu', 'tambah'), inc = at('cikgu', 'rm5,000-rm10,000'), jana = at('nurse', 'jana');
