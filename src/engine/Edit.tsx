@@ -19,6 +19,9 @@ export type VideoDef = {
   /** smooth jump cuts (owner v34/v36 "smoothkan audio dan video antara cutting"): N-frame video cross-dissolve +
    *  audio crossfade, made by letting the previous clip's source run on for N frames under the new clip. */
   smooth?: number;
+  /** false = no audio tail under the cut (the previous clip's source must not bleed into the next take — v39/v40
+   *  "audio mix / bunyi pelik"); the video still dissolves, voice gets 2-frame edge fades instead. Default true. */
+  audioTail?: boolean;
   /** owner's standard since v37: no base zoom / drift (TikTok zooms in itself) — only the punch-ins on key words */
   softZoom?: boolean;
 };
@@ -125,14 +128,14 @@ export const Edit: React.FC<EditProps & {def: VideoDef}> = ({def, preview, showS
                   </XfadeLayer>
                 </Sequence>
               </AbsoluteFill>
-              <Sequence durationInFrames={xf} layout="none">
+              {def.audioTail !== false && <Sequence durationInFrames={xf} layout="none">
                 <Audio src={staticFile(`${def.id}/source/voice.wav`)} startFrom={clips[i - 1].srcFrom + clips[i - 1].durationInFrames} endAt={clips[i - 1].srcFrom + clips[i - 1].durationInFrames + xf}
                   volume={(f) => interpolate(f, [0, xf], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})} />
-              </Sequence>
+              </Sequence>}
             </>
           )}
           <Audio src={staticFile(`${def.id}/source/voice.wav`)} startFrom={c.srcFrom} endAt={c.srcFrom + c.durationInFrames}
-            volume={(f) => xf > 0
+            volume={(f) => xf > 0 && def.audioTail !== false
               ? interpolate(f, [0, jump(i) ? Math.min(xf, 4) : 0.001], [jump(i) ? 0 : 1, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})
               : edgeFade(f, c.durationInFrames, !joined(clips[i - 1], c), !joined(c, clips[i + 1]))} />
         </Sequence>
