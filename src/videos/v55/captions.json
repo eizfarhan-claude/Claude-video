@@ -12,20 +12,20 @@
 "section": "hook"
 },
 {
-"text": "RM1,",
+"text": "1",
 "start": 0.4,
-"end": 0.62,
+"end": 0.549,
 "section": "hook"
 },
 {
-"text": "RM5,",
-"start": 0.64,
-"end": 1.08,
+"text": "gram",
+"start": 0.549,
+"end": 0.92,
 "section": "hook"
 },
 {
-"text": "RM6.",
-"start": 1.18,
+"text": "RM526.",
+"start": 0.92,
 "end": 1.44,
 "section": "hook"
 },
@@ -66,14 +66,8 @@
 "section": "hook"
 },
 {
-"text": "RM7,",
+"text": "RM764",
 "start": 3.8,
-"end": 4.26,
-"section": "hook"
-},
-{
-"text": "RM6",
-"start": 4.38,
 "end": 4.74,
 "section": "hook"
 },
@@ -105,12 +99,6 @@
 "text": "ni.",
 "start": 6.1,
 "end": 6.34,
-"section": "hook"
-},
-{
-"text": "So",
-"start": 6.4,
-"end": 6.56,
 "section": "hook"
 },
 {
@@ -210,20 +198,14 @@
 "section": "panik"
 },
 {
-"text": "Kalau",
+"text": "golongan",
 "start": 12.82,
-"end": 13.0,
-"section": "panik"
-},
-{
-"text": "orang",
-"start": 13.0,
-"end": 13.14,
+"end": 13.09,
 "section": "panik"
 },
 {
 "text": "yang",
-"start": 13.14,
+"start": 13.09,
 "end": 13.24,
 "section": "panik"
 },
@@ -240,7 +222,7 @@
 "section": "panik"
 },
 {
-"text": "mahu",
+"text": "emas",
 "start": 14.2,
 "end": 14.36,
 "section": "panik"
@@ -264,14 +246,8 @@
 "section": "panik"
 },
 {
-"text": "ruginya",
+"text": "ruginya,",
 "start": 15.38,
-"end": 15.7,
-"section": "panik"
-},
-{
-"text": "aku",
-"start": 15.7,
 "end": 15.94,
 "section": "panik"
 },
@@ -288,28 +264,16 @@
 "section": "panik"
 },
 {
-"text": "emas",
+"text": "emas.",
 "start": 16.64,
-"end": 16.92,
-"section": "panik"
-},
-{
-"text": "ni,",
-"start": 16.92,
 "end": 17.06,
 "section": "panik"
 },
 {
-"text": "harga",
+"text": "Golongan",
 "start": 17.1,
-"end": 17.74,
-"section": "panik"
-},
-{
-"text": "orang",
-"start": 17.74,
 "end": 17.92,
-"section": "happy"
+"section": "panik"
 },
 {
 "text": "yang",
@@ -354,7 +318,7 @@
 "section": "happy"
 },
 {
-"text": "mahu",
+"text": "emas",
 "start": 20.22,
 "end": 20.34,
 "section": "happy"
@@ -510,7 +474,7 @@
 "section": "diskaun"
 },
 {
-"text": "reput",
+"text": "rebut,",
 "start": 31.06,
 "end": 31.42,
 "section": "diskaun"
@@ -546,7 +510,7 @@
 "section": "ilmu"
 },
 {
-"text": "oh",
+"text": "oh,",
 "start": 32.8,
 "end": 32.98,
 "section": "ilmu"
@@ -560,18 +524,12 @@
 {
 "text": "simpan",
 "start": 33.4,
-"end": 33.7,
+"end": 33.842,
 "section": "ilmu"
 },
 {
-"text": "emas",
-"start": 33.7,
-"end": 33.9,
-"section": "ilmu"
-},
-{
-"text": "rugi.",
-"start": 33.9,
+"text": "emas.",
+"start": 33.842,
 "end": 34.22,
 "section": "ilmu"
 },
@@ -636,7 +594,7 @@
 "section": "peluang"
 },
 {
-"text": "majlis",
+"text": "emas",
 "start": 37.94,
 "end": 38.14,
 "section": "peluang"
@@ -666,13 +624,13 @@
 "section": "peluang"
 },
 {
-"text": "sebenarnya...",
+"text": "sebenarnya",
 "start": 38.86,
 "end": 39.56,
 "section": "peluang"
 },
 {
-"text": "Adalah",
+"text": "adalah",
 "start": 39.9,
 "end": 40.2,
 "section": "peluang"

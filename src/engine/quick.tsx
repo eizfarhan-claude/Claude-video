@@ -1,0 +1,54 @@
+/* quickDef — the owner's standard video (title intro + focus + top-band cards + captions + quiet music) without the
+   per-file boilerplate. A video file only lists its cards, extra SFX and punch-ins. Used from v53 (seminar batch). */
+import React from 'react';
+import {Edit, EditProps, Sfx, VideoDef} from './Edit';
+import {IntroFlash, TitleIntro} from './kit2';
+import {Edl, makeTimeline, Timeline, Word} from './timeline';
+import {CtaCard, GItem, motionBusy, Schedule, Subtitles} from './kit';
+
+const INTRO_SFX: Sfx[] = [
+  {t: 0.0, f: 'whoosh_impact', v: 0.26},
+  {t: 0.1, f: 'tech_slide', v: 0.12},
+  {t: 0.2, f: 'zoom_impact', v: 0.18},
+  {t: 0.47, f: 'impact_deep', v: 0.13},
+  {t: 0.7, f: 'sparkle', v: 0.12},
+];
+
+export type QuickCard = GItem & {sfx?: string; v?: number};
+export const quickDef = (o: {
+  id: string; edl: unknown; captions: unknown; tag: string; line1: string; line2: string; musicAt: number;
+  build: (tl: Timeline) => {cards: QuickCard[]; sfx?: Sfx[]; punches: number[]};
+  /** closing card over the tail (no spoken CTA in seminar footage): starts right after the last word */
+  cta: string;
+}): {def: VideoDef; Comp: React.FC<EditProps>} => {
+  const words = o.captions as Word[];
+  const tl = makeTimeline({...(o.edl as Edl), words}, 75);
+  const {cards, sfx = [], punches} = o.build(tl);
+  const hookEnd = tl.sectionEnd('hook') + 0.15;
+  const end = tl.edl.durationInFrames / 30;
+  const items: GItem[] = [
+    {from: 0, to: hookEnd, render: (d) => <TitleIntro dur={d} tag={o.tag} line1={o.line1} line2={o.line2} l2At={14} />},
+    ...cards,
+    {from: end + 0.05, to: 9999, render: (d) => <CtaCard dur={d} head={o.cta} pin={8} guide={18} guideText="Isi BEG BIRU" />},
+  ];
+  const allSfx: Sfx[] = [
+    ...INTRO_SFX,
+    ...cards.map((c) => ({t: c.from, f: c.sfx ?? 'whoosh_small', v: c.v ?? 0.3})),
+    ...sfx,
+    {t: end + 0.05, f: 'whoosh_small', v: 0.28},
+    {t: end + 0.32, f: 'bell_notif', v: 0.26},
+  ];
+  const Overlays: React.FC<{hq: boolean}> = () => (
+    <>
+      <IntroFlash />
+      <Schedule items={items} total={tl.total} />
+      <Subtitles words={words} busy={motionBusy(items, allSfx)} />
+    </>
+  );
+  const def: VideoDef = {
+    id: o.id, tl, Overlays, sfx: allSfx, punches, zoom: {hook: [1.0]},
+    music: {file: 'bgm.mp3', startAt: o.musicAt, gain: 0.5},
+    focus: {to: hookEnd}, smooth: 5, softZoom: true, audioTail: false,
+  };
+  return {def, Comp: (p) => <Edit def={def} {...p} />};
+};
