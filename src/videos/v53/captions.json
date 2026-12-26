@@ -1,0 +1,830 @@
+[
+{
+"text": "Kaya",
+"start": 0,
+"end": 0.32,
+"section": "hook"
+},
+{
+"text": "lain,",
+"start": 0.32,
+"end": 0.56,
+"section": "hook"
+},
+{
+"text": "mewah",
+"start": 0.8,
+"end": 1.5,
+"section": "hook"
+},
+{
+"text": "pun",
+"start": 1.5,
+"end": 1.6,
+"section": "hook"
+},
+{
+"text": "lain.",
+"start": 1.6,
+"end": 1.8,
+"section": "hook"
+},
+{
+"text": "Kaya",
+"start": 2.0,
+"end": 2.52,
+"section": "hook"
+},
+{
+"text": "ni",
+"start": 2.52,
+"end": 2.7,
+"section": "hook"
+},
+{
+"text": "adalah",
+"start": 2.7,
+"end": 2.9,
+"section": "hook"
+},
+{
+"text": "tentang",
+"start": 2.9,
+"end": 3.22,
+"section": "hook"
+},
+{
+"text": "apa",
+"start": 3.22,
+"end": 3.64,
+"section": "hook"
+},
+{
+"text": "yang",
+"start": 3.64,
+"end": 3.82,
+"section": "hook"
+},
+{
+"text": "kita",
+"start": 3.82,
+"end": 4.08,
+"section": "hook"
+},
+{
+"text": "simpan.",
+"start": 4.08,
+"end": 4.46,
+"section": "hook"
+},
+{
+"text": "Mewah",
+"start": 4.66,
+"end": 5.18,
+"section": "mewah"
+},
+{
+"text": "adalah",
+"start": 5.18,
+"end": 5.3,
+"section": "mewah"
+},
+{
+"text": "tentang",
+"start": 5.3,
+"end": 5.66,
+"section": "mewah"
+},
+{
+"text": "apa",
+"start": 5.66,
+"end": 6.04,
+"section": "mewah"
+},
+{
+"text": "yang",
+"start": 6.04,
+"end": 6.16,
+"section": "mewah"
+},
+{
+"text": "kita",
+"start": 6.16,
+"end": 6.4,
+"section": "mewah"
+},
+{
+"text": "belanja.",
+"start": 6.4,
+"end": 6.78,
+"section": "mewah"
+},
+{
+"text": "Jadi",
+"start": 6.94,
+"end": 7.46,
+"section": "mewah"
+},
+{
+"text": "dua",
+"start": 7.46,
+"end": 7.86,
+"section": "mewah"
+},
+{
+"text": "benda",
+"start": 7.86,
+"end": 8.14,
+"section": "mewah"
+},
+{
+"text": "yang",
+"start": 8.14,
+"end": 8.24,
+"section": "mewah"
+},
+{
+"text": "berbeza,",
+"start": 8.24,
+"end": 8.72,
+"section": "mewah"
+},
+{
+"text": "kalau",
+"start": 8.8,
+"end": 9.28,
+"section": "mewah"
+},
+{
+"text": "tengok",
+"start": 9.28,
+"end": 9.7,
+"section": "mewah"
+},
+{
+"text": "orang",
+"start": 9.7,
+"end": 10.04,
+"section": "mewah"
+},
+{
+"text": "kaya",
+"start": 10.04,
+"end": 10.44,
+"section": "mewah"
+},
+{
+"text": "dia",
+"start": 10.44,
+"end": 10.6,
+"section": "mewah"
+},
+{
+"text": "boleh",
+"start": 10.6,
+"end": 10.78,
+"section": "mewah"
+},
+{
+"text": "hidup",
+"start": 10.78,
+"end": 11.0,
+"section": "mewah"
+},
+{
+"text": "mewah.",
+"start": 11.0,
+"end": 11.24,
+"section": "mewah"
+},
+{
+"text": "Tapi",
+"start": 11.3,
+"end": 11.64,
+"section": "mewah"
+},
+{
+"text": "orang",
+"start": 11.64,
+"end": 12.0,
+"section": "mewah"
+},
+{
+"text": "mewah",
+"start": 12.0,
+"end": 12.38,
+"section": "mewah"
+},
+{
+"text": "belum",
+"start": 12.38,
+"end": 12.64,
+"section": "mewah"
+},
+{
+"text": "tentu",
+"start": 12.64,
+"end": 12.9,
+"section": "mewah"
+},
+{
+"text": "dia",
+"start": 13.28,
+"end": 13.34,
+"section": "mewah"
+},
+{
+"text": "kaya.",
+"start": 13.34,
+"end": 13.64,
+"section": "mewah"
+},
+{
+"text": "Sebab",
+"start": 13.72,
+"end": 14.12,
+"section": "mewah"
+},
+{
+"text": "kaya",
+"start": 14.12,
+"end": 14.36,
+"section": "mewah"
+},
+{
+"text": "ni",
+"start": 14.36,
+"end": 14.46,
+"section": "mewah"
+},
+{
+"text": "tentang",
+"start": 14.46,
+"end": 14.64,
+"section": "mewah"
+},
+{
+"text": "apa",
+"start": 14.64,
+"end": 14.96,
+"section": "mewah"
+},
+{
+"text": "yang",
+"start": 14.96,
+"end": 15.12,
+"section": "mewah"
+},
+{
+"text": "kita",
+"start": 15.12,
+"end": 15.36,
+"section": "mewah"
+},
+{
+"text": "ada.",
+"start": 15.36,
+"end": 15.52,
+"section": "mewah"
+},
+{
+"text": "majoriti",
+"start": 15.82,
+"end": 16.26,
+"section": "jutawan"
+},
+{
+"text": "kita",
+"start": 16.26,
+"end": 16.44,
+"section": "jutawan"
+},
+{
+"text": "tak",
+"start": 16.44,
+"end": 16.64,
+"section": "jutawan"
+},
+{
+"text": "tahu.",
+"start": 16.64,
+"end": 16.84,
+"section": "jutawan"
+},
+{
+"text": "Boleh",
+"start": 17.08,
+"end": 17.48,
+"section": "jutawan"
+},
+{
+"text": "jadi",
+"start": 17.48,
+"end": 17.66,
+"section": "jutawan"
+},
+{
+"text": "sebelah",
+"start": 17.66,
+"end": 18.2,
+"section": "jutawan"
+},
+{
+"text": "kita",
+"start": 18.2,
+"end": 18.36,
+"section": "jutawan"
+},
+{
+"text": "ni",
+"start": 18.36,
+"end": 18.56,
+"section": "jutawan"
+},
+{
+"text": "adalah",
+"start": 18.56,
+"end": 18.7,
+"section": "jutawan"
+},
+{
+"text": "jutawan.",
+"start": 18.7,
+"end": 19.08,
+"section": "jutawan"
+},
+{
+"text": "Boleh",
+"start": 19.2,
+"end": 19.58,
+"section": "jutawan"
+},
+{
+"text": "jadi.",
+"start": 19.58,
+"end": 19.74,
+"section": "jutawan"
+},
+{
+"text": "Sebab",
+"start": 20.0,
+"end": 20.4,
+"section": "jutawan"
+},
+{
+"text": "kita",
+"start": 20.4,
+"end": 20.52,
+"section": "jutawan"
+},
+{
+"text": "tak",
+"start": 20.52,
+"end": 20.68,
+"section": "jutawan"
+},
+{
+"text": "tahu",
+"start": 20.68,
+"end": 20.86,
+"section": "jutawan"
+},
+{
+"text": "berapa",
+"start": 20.86,
+"end": 21.16,
+"section": "jutawan"
+},
+{
+"text": "banyak",
+"start": 21.16,
+"end": 21.5,
+"section": "jutawan"
+},
+{
+"text": "simpanan",
+"start": 21.5,
+"end": 22.18,
+"section": "jutawan"
+},
+{
+"text": "yang",
+"start": 22.18,
+"end": 22.34,
+"section": "jutawan"
+},
+{
+"text": "dia",
+"start": 22.34,
+"end": 22.84,
+"section": "jutawan"
+},
+{
+"text": "ada.",
+"start": 22.84,
+"end": 23.1,
+"section": "jutawan"
+},
+{
+"text": "Formula",
+"start": 23.38,
+"end": 23.54,
+"section": "formula"
+},
+{
+"text": "macam",
+"start": 23.54,
+"end": 23.84,
+"section": "formula"
+},
+{
+"text": "mana",
+"start": 23.84,
+"end": 24.1,
+"section": "formula"
+},
+{
+"text": "kita",
+"start": 24.1,
+"end": 24.28,
+"section": "formula"
+},
+{
+"text": "nak",
+"start": 24.28,
+"end": 24.46,
+"section": "formula"
+},
+{
+"text": "kaya,",
+"start": 24.46,
+"end": 24.74,
+"section": "formula"
+},
+{
+"text": "kaya",
+"start": 24.8,
+"end": 25.02,
+"section": "formula"
+},
+{
+"text": "ni",
+"start": 25.02,
+"end": 25.16,
+"section": "formula"
+},
+{
+"text": "senang",
+"start": 25.16,
+"end": 25.5,
+"section": "formula"
+},
+{
+"text": "sahaja,",
+"start": 25.5,
+"end": 25.92,
+"section": "formula"
+},
+{
+"text": "ialah",
+"start": 25.96,
+"end": 26.56,
+"section": "formula"
+},
+{
+"text": "tentang",
+"start": 26.56,
+"end": 26.94,
+"section": "formula"
+},
+{
+"text": "membina",
+"start": 26.94,
+"end": 28.26,
+"section": "formula"
+},
+{
+"text": "tabungan,",
+"start": 28.26,
+"end": 28.76,
+"section": "formula"
+},
+{
+"text": "membina",
+"start": 28.78,
+"end": 29.68,
+"section": "formula"
+},
+{
+"text": "harta",
+"start": 29.68,
+"end": 30.1,
+"section": "formula"
+},
+{
+"text": "pada",
+"start": 30.1,
+"end": 30.48,
+"section": "formula"
+},
+{
+"text": "masa",
+"start": 30.48,
+"end": 30.8,
+"section": "formula"
+},
+{
+"text": "yang",
+"start": 30.8,
+"end": 31.06,
+"section": "formula"
+},
+{
+"text": "sama",
+"start": 31.06,
+"end": 31.28,
+"section": "formula"
+},
+{
+"text": "kita",
+"start": 31.28,
+"end": 31.86,
+"section": "formula"
+},
+{
+"text": "nak",
+"start": 31.86,
+"end": 32.18,
+"section": "formula"
+},
+{
+"text": "kurangkan",
+"start": 32.18,
+"end": 32.78,
+"section": "formula"
+},
+{
+"text": "hutang.",
+"start": 32.78,
+"end": 33.16,
+"section": "formula"
+},
+{
+"text": "Jadi",
+"start": 33.2,
+"end": 33.56,
+"section": "semak"
+},
+{
+"text": "kalau",
+"start": 33.56,
+"end": 33.8,
+"section": "semak"
+},
+{
+"text": "setiap",
+"start": 33.8,
+"end": 34.32,
+"section": "semak"
+},
+{
+"text": "bulan",
+"start": 34.32,
+"end": 34.62,
+"section": "semak"
+},
+{
+"text": "kita",
+"start": 34.62,
+"end": 34.74,
+"section": "semak"
+},
+{
+"text": "tengok",
+"start": 34.74,
+"end": 35.06,
+"section": "semak"
+},
+{
+"text": "bajet",
+"start": 35.44,
+"end": 35.78,
+"section": "semak"
+},
+{
+"text": "kita,",
+"start": 35.78,
+"end": 35.94,
+"section": "semak"
+},
+{
+"text": "tengok",
+"start": 36.08,
+"end": 36.64,
+"section": "semak"
+},
+{
+"text": "kewangan",
+"start": 36.64,
+"end": 36.98,
+"section": "semak"
+},
+{
+"text": "kita,",
+"start": 36.98,
+"end": 37.3,
+"section": "semak"
+},
+{
+"text": "apa",
+"start": 37.4,
+"end": 37.76,
+"section": "semak"
+},
+{
+"text": "yang",
+"start": 37.76,
+"end": 38.14,
+"section": "semak"
+},
+{
+"text": "bertambah?",
+"start": 38.14,
+"end": 38.6,
+"section": "semak"
+},
+{
+"text": "Adakah",
+"start": 38.62,
+"end": 38.96,
+"section": "semak"
+},
+{
+"text": "tabungan",
+"start": 38.96,
+"end": 39.5,
+"section": "semak"
+},
+{
+"text": "kita",
+"start": 39.5,
+"end": 39.66,
+"section": "semak"
+},
+{
+"text": "bertambah?",
+"start": 39.66,
+"end": 40.26,
+"section": "semak"
+},
+{
+"text": "Adakah",
+"start": 40.28,
+"end": 40.9,
+"section": "semak"
+},
+{
+"text": "harta",
+"start": 40.9,
+"end": 41.3,
+"section": "semak"
+},
+{
+"text": "kita",
+"start": 41.3,
+"end": 41.52,
+"section": "semak"
+},
+{
+"text": "bertambah",
+"start": 41.52,
+"end": 42.24,
+"section": "semak"
+},
+{
+"text": "ataupun",
+"start": 42.24,
+"end": 42.54,
+"section": "semak"
+},
+{
+"text": "hutang",
+"start": 42.54,
+"end": 42.98,
+"section": "semak"
+},
+{
+"text": "yang",
+"start": 42.98,
+"end": 43.04,
+"section": "semak"
+},
+{
+"text": "bertambah?",
+"start": 43.04,
+"end": 43.54,
+"section": "semak"
+},
+{
+"text": "Di",
+"start": 44.16,
+"end": 44.21,
+"section": "semak"
+},
+{
+"text": "situ",
+"start": 44.16,
+"end": 44.4,
+"section": "semak"
+},
+{
+"text": "kita",
+"start": 44.4,
+"end": 44.58,
+"section": "semak"
+},
+{
+"text": "boleh",
+"start": 44.58,
+"end": 45.0,
+"section": "semak"
+},
+{
+"text": "nampak",
+"start": 45.0,
+"end": 45.46,
+"section": "semak"
+},
+{
+"text": "kita",
+"start": 45.46,
+"end": 45.58,
+"section": "semak"
+},
+{
+"text": "bergerak",
+"start": 45.58,
+"end": 46.14,
+"section": "semak"
+},
+{
+"text": "ke",
+"start": 46.14,
+"end": 46.26,
+"section": "semak"
+},
+{
+"text": "arah",
+"start": 46.26,
+"end": 46.52,
+"section": "semak"
+},
+{
+"text": "kekayaan",
+"start": 46.52,
+"end": 47.02,
+"section": "semak"
+},
+{
+"text": "ataupun",
+"start": 47.02,
+"end": 47.82,
+"section": "semak"
+},
+{
+"text": "kita",
+"start": 47.82,
+"end": 48.04,
+"section": "semak"
+},
+{
+"text": "sedang",
+"start": 48.04,
+"end": 48.34,
+"section": "semak"
+},
+{
+"text": "bergerak",
+"start": 48.34,
+"end": 48.72,
+"section": "semak"
+},
+{
+"text": "ke",
+"start": 48.72,
+"end": 48.86,
+"section": "semak"
+},
+{
+"text": "arah",
+"start": 48.86,
+"end": 49.14,
+"section": "semak"
+},
+{
+"text": "kemiskinan.",
+"start": 49.14,
+"end": 49.62,
+"section": "semak"
+}
+]
