@@ -1,6 +1,6 @@
 {
  "fps": 30,
- "durationInFrames": 1063,
+ "durationInFrames": 1074,
  "clips": [
   {
    "section": "hook",
@@ -23,62 +23,62 @@
   {
    "section": "harta",
    "srcFrom": 556,
-   "durationInFrames": 51,
+   "durationInFrames": 62,
    "outFrom": 231
   },
   {
    "section": "harta",
    "srcFrom": 621,
    "durationInFrames": 43,
-   "outFrom": 282
+   "outFrom": 293
   },
   {
    "section": "harta",
    "srcFrom": 667,
    "durationInFrames": 72,
-   "outFrom": 325
+   "outFrom": 336
   },
   {
    "section": "harta",
    "srcFrom": 765,
    "durationInFrames": 134,
-   "outFrom": 397
+   "outFrom": 408
   },
   {
    "section": "harta",
    "srcFrom": 929,
    "durationInFrames": 136,
-   "outFrom": 531
+   "outFrom": 542
   },
   {
    "section": "telefon",
    "srcFrom": 1834,
    "durationInFrames": 69,
-   "outFrom": 667
+   "outFrom": 678
   },
   {
    "section": "telefon",
    "srcFrom": 1915,
    "durationInFrames": 37,
-   "outFrom": 736
+   "outFrom": 747
   },
   {
    "section": "telefon",
    "srcFrom": 1958,
    "durationInFrames": 50,
-   "outFrom": 773
+   "outFrom": 784
   },
   {
    "section": "telefon",
    "srcFrom": 2012,
    "durationInFrames": 92,
-   "outFrom": 823
+   "outFrom": 834
   },
   {
    "section": "telefon",
    "srcFrom": 2110,
    "durationInFrames": 148,
-   "outFrom": 915
+   "outFrom": 926
   }
  ],
  "words": [
@@ -246,386 +246,386 @@
   },
   {
    "text": "Salah",
-   "start": 9.4,
-   "end": 9.62,
+   "start": 9.767,
+   "end": 9.987,
    "section": "harta"
   },
   {
    "text": "satunya",
-   "start": 9.62,
-   "end": 10.0,
+   "start": 9.987,
+   "end": 10.367,
    "section": "harta"
   },
   {
    "text": "adalah",
-   "start": 10.0,
-   "end": 10.24,
+   "start": 10.367,
+   "end": 10.607,
    "section": "harta"
   },
   {
    "text": "harta",
-   "start": 10.24,
-   "end": 10.833,
+   "start": 10.607,
+   "end": 11.2,
    "section": "harta"
   },
   {
    "text": "yang",
-   "start": 11.14,
-   "end": 11.4,
+   "start": 11.507,
+   "end": 11.767,
    "section": "harta"
   },
   {
    "text": "boleh",
-   "start": 11.4,
-   "end": 11.58,
+   "start": 11.767,
+   "end": 11.947,
    "section": "harta"
   },
   {
    "text": "menjadi",
-   "start": 11.58,
-   "end": 11.78,
+   "start": 11.947,
+   "end": 12.147,
    "section": "harta"
   },
   {
    "text": "income,",
-   "start": 11.78,
-   "end": 12.06,
+   "start": 12.147,
+   "end": 12.427,
    "section": "harta"
   },
   {
    "text": "bisnes.",
-   "start": 12.22,
-   "end": 13.02,
+   "start": 12.587,
+   "end": 13.387,
    "section": "harta"
   },
   {
    "text": "Ok.",
-   "start": 13.12,
-   "end": 13.233,
+   "start": 13.487,
+   "end": 13.6,
    "section": "harta"
   },
   {
    "text": "Jadi",
-   "start": 13.233,
-   "end": 13.313,
+   "start": 13.6,
+   "end": 13.68,
    "section": "harta"
   },
   {
    "text": "penulis",
-   "start": 13.313,
-   "end": 13.853,
+   "start": 13.68,
+   "end": 14.22,
    "section": "harta"
   },
   {
    "text": "buku,",
-   "start": 13.853,
-   "end": 14.253,
+   "start": 14.22,
+   "end": 14.62,
    "section": "harta"
   },
   {
    "text": "tanah",
-   "start": 14.253,
-   "end": 15.953,
+   "start": 14.62,
+   "end": 16.32,
    "section": "harta"
   },
   {
    "text": "yang",
-   "start": 15.953,
-   "end": 16.113,
+   "start": 16.32,
+   "end": 16.48,
    "section": "harta"
   },
   {
    "text": "mendatangkan",
-   "start": 16.113,
-   "end": 17.033,
+   "start": 16.48,
+   "end": 17.4,
    "section": "harta"
   },
   {
    "text": "hasil",
-   "start": 17.033,
-   "end": 17.473,
+   "start": 17.4,
+   "end": 17.84,
    "section": "harta"
   },
   {
    "text": "Jadi",
-   "start": 17.473,
-   "end": 17.7,
+   "start": 17.84,
+   "end": 18.067,
    "section": "harta"
   },
   {
    "text": "mudahnya",
-   "start": 17.7,
-   "end": 18.253,
+   "start": 18.067,
+   "end": 18.62,
    "section": "harta"
   },
   {
    "text": "harta",
-   "start": 18.253,
-   "end": 18.633,
+   "start": 18.62,
+   "end": 19.0,
    "section": "harta"
   },
   {
    "text": "ini",
-   "start": 18.633,
-   "end": 18.913,
+   "start": 19.0,
+   "end": 19.28,
    "section": "harta"
   },
   {
    "text": "adalah",
-   "start": 18.913,
-   "end": 19.153,
+   "start": 19.28,
+   "end": 19.52,
    "section": "harta"
   },
   {
    "text": "something",
-   "start": 19.153,
-   "end": 19.673,
+   "start": 19.52,
+   "end": 20.04,
    "section": "harta"
   },
   {
    "text": "yang",
-   "start": 19.673,
-   "end": 20.373,
+   "start": 20.04,
+   "end": 20.74,
    "section": "harta"
   },
   {
    "text": "mana",
-   "start": 20.373,
-   "end": 20.593,
+   "start": 20.74,
+   "end": 20.96,
    "section": "harta"
   },
   {
    "text": "tambah",
-   "start": 20.593,
-   "end": 21.473,
+   "start": 20.96,
+   "end": 21.84,
    "section": "harta"
   },
   {
    "text": "duit",
-   "start": 21.473,
-   "end": 21.673,
+   "start": 21.84,
+   "end": 22.04,
    "section": "harta"
   },
   {
    "text": "dalam",
-   "start": 21.673,
-   "end": 21.833,
+   "start": 22.04,
+   "end": 22.2,
    "section": "harta"
   },
   {
    "text": "poket",
-   "start": 21.833,
-   "end": 22.133,
+   "start": 22.2,
+   "end": 22.5,
    "section": "harta"
   },
   {
    "text": "Dilebabnya",
-   "start": 22.233,
-   "end": 22.7,
+   "start": 22.6,
+   "end": 23.067,
    "section": "telefon"
   },
   {
    "text": "ikut,",
-   "start": 22.7,
-   "end": 22.9,
+   "start": 23.067,
+   "end": 23.267,
    "section": "telefon"
   },
   {
    "text": "harta",
-   "start": 22.9,
-   "end": 23.22,
+   "start": 23.267,
+   "end": 23.587,
    "section": "telefon"
   },
   {
    "text": "dia",
-   "start": 23.22,
-   "end": 23.4,
+   "start": 23.587,
+   "end": 23.767,
    "section": "telefon"
   },
   {
    "text": "apa?",
-   "start": 23.4,
-   "end": 23.56,
+   "start": 23.767,
+   "end": 23.927,
    "section": "telefon"
   },
   {
    "text": "Telefon",
-   "start": 23.7,
-   "end": 24.3,
+   "start": 24.067,
+   "end": 24.667,
    "section": "telefon"
   },
   {
    "text": "je",
-   "start": 24.3,
-   "end": 24.38,
+   "start": 24.667,
+   "end": 24.747,
    "section": "telefon"
   },
   {
    "text": "Dilebabnya",
-   "start": 24.533,
-   "end": 24.9,
+   "start": 24.9,
+   "end": 25.267,
    "section": "telefon"
   },
   {
    "text": "ikut,",
-   "start": 24.9,
-   "end": 25.1,
+   "start": 25.267,
+   "end": 25.467,
    "section": "telefon"
   },
   {
    "text": "telefon",
-   "start": 25.1,
-   "end": 25.26,
+   "start": 25.467,
+   "end": 25.627,
    "section": "telefon"
   },
   {
    "text": "Dia",
-   "start": 25.78,
-   "end": 25.92,
+   "start": 26.147,
+   "end": 26.287,
    "section": "telefon"
   },
   {
    "text": "hanya",
-   "start": 25.92,
-   "end": 26.14,
+   "start": 26.287,
+   "end": 26.507,
    "section": "telefon"
   },
   {
    "text": "guna",
-   "start": 26.14,
-   "end": 26.52,
+   "start": 26.507,
+   "end": 26.887,
    "section": "telefon"
   },
   {
    "text": "telefon",
-   "start": 26.52,
-   "end": 26.8,
+   "start": 26.887,
+   "end": 27.167,
    "section": "telefon"
   },
   {
    "text": "ni",
-   "start": 26.8,
-   "end": 27.1,
+   "start": 27.167,
+   "end": 27.467,
    "section": "telefon"
   },
   {
    "text": "Untuk",
-   "start": 27.433,
-   "end": 27.787,
+   "start": 27.8,
+   "end": 28.153,
    "section": "telefon"
   },
   {
    "text": "run",
-   "start": 27.787,
-   "end": 27.927,
+   "start": 28.153,
+   "end": 28.293,
    "section": "telefon"
   },
   {
    "text": "bisnes",
-   "start": 27.927,
-   "end": 28.347,
+   "start": 28.293,
+   "end": 28.713,
    "section": "telefon"
   },
   {
    "text": "Pabigo",
-   "start": 28.347,
-   "end": 28.667,
+   "start": 28.713,
+   "end": 29.033,
    "section": "telefon"
   },
   {
    "text": "Dan",
-   "start": 28.667,
-   "end": 29.067,
+   "start": 29.033,
+   "end": 29.433,
    "section": "telefon"
   },
   {
    "text": "dia",
-   "start": 29.067,
-   "end": 29.247,
+   "start": 29.433,
+   "end": 29.613,
    "section": "telefon"
   },
   {
    "text": "dapat",
-   "start": 29.247,
-   "end": 29.487,
+   "start": 29.613,
+   "end": 29.853,
    "section": "telefon"
   },
   {
    "text": "income",
-   "start": 29.487,
-   "end": 29.687,
+   "start": 29.853,
+   "end": 30.053,
    "section": "telefon"
   },
   {
    "text": "bulan-bulan",
-   "start": 29.687,
-   "end": 30.327,
+   "start": 30.053,
+   "end": 30.693,
    "section": "telefon"
   },
   {
    "text": "So,",
-   "start": 30.327,
-   "end": 30.5,
+   "start": 30.693,
+   "end": 30.867,
    "section": "telefon"
   },
   {
    "text": "telefon",
-   "start": 30.707,
-   "end": 31.407,
+   "start": 31.073,
+   "end": 31.773,
    "section": "telefon"
   },
   {
    "text": "adalah",
-   "start": 31.407,
-   "end": 31.787,
+   "start": 31.773,
+   "end": 32.153,
    "section": "telefon"
   },
   {
    "text": "Harta",
-   "start": 31.787,
-   "end": 32.527,
+   "start": 32.153,
+   "end": 32.893,
    "section": "telefon"
   },
   {
    "text": "yang",
-   "start": 32.527,
-   "end": 32.727,
+   "start": 32.893,
+   "end": 33.093,
    "section": "telefon"
   },
   {
    "text": "paling",
-   "start": 32.727,
-   "end": 32.927,
+   "start": 33.093,
+   "end": 33.293,
    "section": "telefon"
   },
   {
    "text": "mahal",
-   "start": 32.927,
-   "end": 33.247,
+   "start": 33.293,
+   "end": 33.613,
    "section": "telefon"
   },
   {
    "text": "lah",
-   "start": 33.247,
-   "end": 33.367,
+   "start": 33.613,
+   "end": 33.733,
    "section": "telefon"
   },
   {
    "text": "Dalam",
-   "start": 34.007,
-   "end": 34.647,
+   "start": 34.373,
+   "end": 35.013,
    "section": "telefon"
   },
   {
    "text": "bisnes",
-   "start": 34.647,
-   "end": 34.927,
+   "start": 35.013,
+   "end": 35.293,
    "section": "telefon"
   },
   {
    "text": "Pabigo",
-   "start": 34.927,
-   "end": 35.247,
+   "start": 35.293,
+   "end": 35.613,
    "section": "telefon"
   }
  ]

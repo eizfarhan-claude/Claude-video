@@ -4,6 +4,7 @@ import React from 'react';
 import {Edit, EditProps, Sfx, VideoDef} from './Edit';
 import {IntroFlash, TitleIntro} from './kit2';
 import {Edl, makeTimeline, Timeline, Word} from './timeline';
+import {FONT} from './theme';
 import {CtaCard, GItem, Schedule, Subtitles} from './kit';
 
 const INTRO_SFX: Sfx[] = [
@@ -27,6 +28,10 @@ export const quickDef = (o: {
   build: (tl: Timeline) => {cards: QuickCard[]; sfx?: Sfx[]; punches: number[]};
   /** closing card over the tail (no spoken CTA in seminar footage): starts right after the last word */
   cta: string;
+  /** small permanent line under the captions, e.g. 'Pendapatan tidak dijamin…' on income videos */
+  note?: string;
+  /** respectful mode (kisah arwah): softer intro/card SFX, no bell, and `end` replaces the pin/beg-biru card */
+  calm?: boolean; end?: (dur: number) => React.ReactNode;
 }): {def: VideoDef; Comp: React.FC<EditProps>} => {
   const words = o.captions as Word[];
   const tl = makeTimeline({...(o.edl as Edl), words}, 75);
@@ -36,14 +41,13 @@ export const quickDef = (o: {
   const items: GItem[] = [
     {from: 0, to: hookEnd, render: (d) => <TitleIntro dur={d} tag={o.tag} line1={o.line1} line2={o.line2} l2At={14} l2Max={o.l2Max} />},
     ...cards,
-    {from: end + 0.05, to: 9999, render: (d) => <CtaCard dur={d} head={o.cta} pin={8} guide={18} guideText="Isi BEG BIRU" />},
+    {from: end + 0.05, to: 9999, render: (d) => o.end ? o.end(d) : <CtaCard dur={d} head={o.cta} pin={8} guide={18} guideText="Isi BEG BIRU" />},
   ];
   const allSfx: Sfx[] = [
-    ...INTRO_SFX,
-    ...cards.map((c) => ({t: c.from, f: c.sfx ?? 'whoosh_small', v: c.v ?? 0.3})),
+    ...(o.calm ? [{t: 0, f: 'whoosh_cine', v: 0.12}] : INTRO_SFX),
+    ...cards.map((c) => ({t: c.from, f: c.sfx ?? 'whoosh_small', v: c.v ?? (o.calm ? 0.14 : 0.3)})),
     ...sfx,
-    {t: end + 0.05, f: 'whoosh_small', v: 0.28},
-    {t: end + 0.32, f: 'bell_notif', v: 0.26},
+    ...(o.calm ? [] : [{t: end + 0.05, f: 'whoosh_small', v: 0.28}, {t: end + 0.32, f: 'bell_notif', v: 0.26}]),
   ];
   const busy = quickBusy(items, allSfx);
   const Overlays: React.FC<{hq: boolean}> = () => (
@@ -51,6 +55,7 @@ export const quickDef = (o: {
       <IntroFlash />
       <Schedule items={items} total={tl.total} />
       <Subtitles words={words} busy={busy} />
+      {o.note && <div style={{position: 'absolute', left: 0, width: 1080, top: 1436, textAlign: 'center', fontFamily: FONT, fontWeight: 700, fontSize: 26, color: 'rgba(255,255,255,.92)', textShadow: '0 2px 6px #000, 0 0 3px #000'}}>{o.note}</div>}
     </>
   );
   const def: VideoDef = {
