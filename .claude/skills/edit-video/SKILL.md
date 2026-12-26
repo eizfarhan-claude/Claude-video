@@ -163,3 +163,8 @@ Source: one 44-min portrait stage recording (speaker small in frame, screen behi
 6. Cover: `scripts/cover-crop.sh <id> <frame> <faceX> <faceY>` (crops to the face, enlarges, brightens).
    Long white title too close to the edge → `whiteMax: 96` in the `COVERS` entry.
 7. Previews: bundle once (`npx remotion bundle`), render all from the bundle, one at a time (≈2–4 min each).
+8. After cuts: `scripts/qa-stutter.py` (repeats) **and** `scripts/qa-starts.py` (each clip start alone — shows which "okey" is
+   real; qa-stutter's prompt sometimes invents them). Whisper + a render at the same time runs out of memory: one after the other.
+9. Look at a contact sheet of every preview: audience members walk past the camera → `scripts/patch-walker.py` swaps the
+   picture for clean footage (voice untouched); re-run it after any `prep-seminar.py`.
+   Replay for v59: `python3 scripts/patch-walker.py v59 58.36 59.74 57.95`.
