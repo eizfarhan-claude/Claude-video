@@ -1,0 +1,1358 @@
+{
+ "fps": 30,
+ "durationInFrames": 2105,
+ "clips": [
+  {
+   "section": "hook",
+   "srcFrom": 84,
+   "durationInFrames": 112,
+   "outFrom": 0
+  },
+  {
+   "section": "tak",
+   "srcFrom": 196,
+   "durationInFrames": 133,
+   "outFrom": 112
+  },
+  {
+   "section": "tak",
+   "srcFrom": 334,
+   "durationInFrames": 71,
+   "outFrom": 245
+  },
+  {
+   "section": "fokus",
+   "srcFrom": 405,
+   "durationInFrames": 91,
+   "outFrom": 316
+  },
+  {
+   "section": "fokus",
+   "srcFrom": 501,
+   "durationInFrames": 203,
+   "outFrom": 407
+  },
+  {
+   "section": "mentor",
+   "srcFrom": 2987,
+   "durationInFrames": 99,
+   "outFrom": 610
+  },
+  {
+   "section": "mentor",
+   "srcFrom": 3088,
+   "durationInFrames": 21,
+   "outFrom": 709
+  },
+  {
+   "section": "mentor",
+   "srcFrom": 3130,
+   "durationInFrames": 138,
+   "outFrom": 730
+  },
+  {
+   "section": "team",
+   "srcFrom": 3271,
+   "durationInFrames": 185,
+   "outFrom": 868
+  },
+  {
+   "section": "team",
+   "srcFrom": 3468,
+   "durationInFrames": 245,
+   "outFrom": 1053
+  },
+  {
+   "section": "tools",
+   "srcFrom": 3838,
+   "durationInFrames": 105,
+   "outFrom": 1298
+  },
+  {
+   "section": "tools",
+   "srcFrom": 4235,
+   "durationInFrames": 142,
+   "outFrom": 1403
+  },
+  {
+   "section": "tools",
+   "srcFrom": 4384,
+   "durationInFrames": 52,
+   "outFrom": 1545
+  },
+  {
+   "section": "mahal",
+   "srcFrom": 4455,
+   "durationInFrames": 85,
+   "outFrom": 1597
+  },
+  {
+   "section": "mahal",
+   "srcFrom": 4644,
+   "durationInFrames": 172,
+   "outFrom": 1682
+  },
+  {
+   "section": "mahal",
+   "srcFrom": 4828,
+   "durationInFrames": 251,
+   "outFrom": 1854
+  }
+ ],
+ "words": [
+  {
+   "text": "ok",
+   "start": 0.0,
+   "end": 0.04,
+   "section": "hook"
+  },
+  {
+   "text": "so",
+   "start": 0.04,
+   "end": 0.38,
+   "section": "hook"
+  },
+  {
+   "text": "apa",
+   "start": 0.38,
+   "end": 0.68,
+   "section": "hook"
+  },
+  {
+   "text": "tugas",
+   "start": 0.68,
+   "end": 1.18,
+   "section": "hook"
+  },
+  {
+   "text": "dealer",
+   "start": 1.18,
+   "end": 1.36,
+   "section": "hook"
+  },
+  {
+   "text": "sebenarnya",
+   "start": 1.36,
+   "end": 1.82,
+   "section": "hook"
+  },
+  {
+   "text": "tugas",
+   "start": 1.82,
+   "end": 2.28,
+   "section": "hook"
+  },
+  {
+   "text": "dealer",
+   "start": 2.28,
+   "end": 2.42,
+   "section": "hook"
+  },
+  {
+   "text": "sebenarnya",
+   "start": 2.42,
+   "end": 2.88,
+   "section": "hook"
+  },
+  {
+   "text": "senang",
+   "start": 2.88,
+   "end": 3.26,
+   "section": "hook"
+  },
+  {
+   "text": "sahaja",
+   "start": 3.26,
+   "end": 3.56,
+   "section": "hook"
+  },
+  {
+   "text": "kita",
+   "start": 3.56,
+   "end": 3.7,
+   "section": "hook"
+  },
+  {
+   "text": "tak",
+   "start": 3.733,
+   "end": 3.88,
+   "section": "tak"
+  },
+  {
+   "text": "perlu",
+   "start": 3.88,
+   "end": 4.02,
+   "section": "tak"
+  },
+  {
+   "text": "jual",
+   "start": 4.02,
+   "end": 4.26,
+   "section": "tak"
+  },
+  {
+   "text": "stok,",
+   "start": 4.26,
+   "end": 4.56,
+   "section": "tak"
+  },
+  {
+   "text": "tak",
+   "start": 4.58,
+   "end": 4.68,
+   "section": "tak"
+  },
+  {
+   "text": "perlu",
+   "start": 4.68,
+   "end": 4.9,
+   "section": "tak"
+  },
+  {
+   "text": "Hantar",
+   "start": 5.42,
+   "end": 5.76,
+   "section": "tak"
+  },
+  {
+   "text": "barang",
+   "start": 5.76,
+   "end": 6.14,
+   "section": "tak"
+  },
+  {
+   "text": "tak",
+   "start": 6.14,
+   "end": 6.26,
+   "section": "tak"
+  },
+  {
+   "text": "perlu",
+   "start": 6.26,
+   "end": 6.44,
+   "section": "tak"
+  },
+  {
+   "text": "nak",
+   "start": 6.44,
+   "end": 6.72,
+   "section": "tak"
+  },
+  {
+   "text": "COD",
+   "start": 6.72,
+   "end": 7.2,
+   "section": "tak"
+  },
+  {
+   "text": "tak",
+   "start": 7.2,
+   "end": 7.38,
+   "section": "tak"
+  },
+  {
+   "text": "perlu",
+   "start": 7.38,
+   "end": 7.58,
+   "section": "tak"
+  },
+  {
+   "text": "nak",
+   "start": 7.58,
+   "end": 7.84,
+   "section": "tak"
+  },
+  {
+   "text": "postage",
+   "start": 8.167,
+   "end": 9.833,
+   "section": "tak"
+  },
+  {
+   "text": "barang",
+   "start": 9.833,
+   "end": 10.093,
+   "section": "tak"
+  },
+  {
+   "text": "tak",
+   "start": 10.093,
+   "end": 10.173,
+   "section": "tak"
+  },
+  {
+   "text": "perlu",
+   "start": 10.173,
+   "end": 10.333,
+   "section": "tak"
+  },
+  {
+   "text": "Kita",
+   "start": 10.333,
+   "end": 10.533,
+   "section": "tak"
+  },
+  {
+   "text": "hanya",
+   "start": 10.533,
+   "end": 10.793,
+   "section": "fokus"
+  },
+  {
+   "text": "fokus",
+   "start": 10.793,
+   "end": 11.293,
+   "section": "fokus"
+  },
+  {
+   "text": "kepada",
+   "start": 11.293,
+   "end": 11.493,
+   "section": "fokus"
+  },
+  {
+   "text": "konsisten",
+   "start": 11.493,
+   "end": 12.313,
+   "section": "fokus"
+  },
+  {
+   "text": "disiplin",
+   "start": 12.313,
+   "end": 12.833,
+   "section": "fokus"
+  },
+  {
+   "text": "belajar",
+   "start": 12.833,
+   "end": 13.173,
+   "section": "fokus"
+  },
+  {
+   "text": "Konsisten",
+   "start": 13.567,
+   "end": 13.947,
+   "section": "fokus"
+  },
+  {
+   "text": "sampaikan",
+   "start": 13.947,
+   "end": 14.507,
+   "section": "fokus"
+  },
+  {
+   "text": "ilmu",
+   "start": 14.507,
+   "end": 15.007,
+   "section": "fokus"
+  },
+  {
+   "text": "dan",
+   "start": 15.007,
+   "end": 15.447,
+   "section": "fokus"
+  },
+  {
+   "text": "penyepak",
+   "start": 15.447,
+   "end": 16.167,
+   "section": "fokus"
+  },
+  {
+   "text": "emas",
+   "start": 16.167,
+   "end": 16.447,
+   "section": "fokus"
+  },
+  {
+   "text": "yang",
+   "start": 16.447,
+   "end": 16.587,
+   "section": "fokus"
+  },
+  {
+   "text": "mana",
+   "start": 16.587,
+   "end": 16.787,
+   "section": "fokus"
+  },
+  {
+   "text": "dah",
+   "start": 16.787,
+   "end": 16.967,
+   "section": "fokus"
+  },
+  {
+   "text": "bagi",
+   "start": 16.967,
+   "end": 17.427,
+   "section": "fokus"
+  },
+  {
+   "text": "trust",
+   "start": 17.427,
+   "end": 17.587,
+   "section": "fokus"
+  },
+  {
+   "text": "kepada",
+   "start": 17.587,
+   "end": 17.847,
+   "section": "fokus"
+  },
+  {
+   "text": "kita,",
+   "start": 17.847,
+   "end": 18.227,
+   "section": "fokus"
+  },
+  {
+   "text": "kita",
+   "start": 18.327,
+   "end": 18.707,
+   "section": "fokus"
+  },
+  {
+   "text": "servis",
+   "start": 18.707,
+   "end": 19.227,
+   "section": "fokus"
+  },
+  {
+   "text": "pelanggan",
+   "start": 19.227,
+   "end": 19.587,
+   "section": "fokus"
+  },
+  {
+   "text": "sebaiknya.",
+   "start": 19.587,
+   "end": 20.127,
+   "section": "fokus"
+  },
+  {
+   "text": "Jadi",
+   "start": 20.333,
+   "end": 20.407,
+   "section": "mentor"
+  },
+  {
+   "text": "dealer",
+   "start": 20.407,
+   "end": 20.967,
+   "section": "mentor"
+  },
+  {
+   "text": "ni",
+   "start": 20.967,
+   "end": 21.867,
+   "section": "mentor"
+  },
+  {
+   "text": "perlu",
+   "start": 21.867,
+   "end": 22.367,
+   "section": "mentor"
+  },
+  {
+   "text": "study",
+   "start": 22.367,
+   "end": 22.647,
+   "section": "mentor"
+  },
+  {
+   "text": "sendiri",
+   "start": 22.647,
+   "end": 22.947,
+   "section": "mentor"
+  },
+  {
+   "text": "tak",
+   "start": 22.947,
+   "end": 23.387,
+   "section": "mentor"
+  },
+  {
+   "text": "ada.",
+   "start": 23.387,
+   "end": 23.507,
+   "section": "mentor"
+  },
+  {
+   "text": "Kita",
+   "start": 23.547,
+   "end": 23.633,
+   "section": "mentor"
+  },
+  {
+   "text": "ada",
+   "start": 23.68,
+   "end": 24.04,
+   "section": "mentor"
+  },
+  {
+   "text": "mentor",
+   "start": 24.333,
+   "end": 24.8,
+   "section": "mentor"
+  },
+  {
+   "text": "yang",
+   "start": 24.8,
+   "end": 25.16,
+   "section": "mentor"
+  },
+  {
+   "text": "akan",
+   "start": 25.16,
+   "end": 25.38,
+   "section": "mentor"
+  },
+  {
+   "text": "bagi",
+   "start": 25.38,
+   "end": 25.74,
+   "section": "mentor"
+  },
+  {
+   "text": "kita",
+   "start": 25.74,
+   "end": 25.82,
+   "section": "mentor"
+  },
+  {
+   "text": "ilmu",
+   "start": 25.82,
+   "end": 26.22,
+   "section": "mentor"
+  },
+  {
+   "text": "dan",
+   "start": 26.22,
+   "end": 26.46,
+   "section": "mentor"
+  },
+  {
+   "text": "kita",
+   "start": 26.46,
+   "end": 26.7,
+   "section": "mentor"
+  },
+  {
+   "text": "sebarkan",
+   "start": 26.7,
+   "end": 27.08,
+   "section": "mentor"
+  },
+  {
+   "text": "ilmu",
+   "start": 27.08,
+   "end": 27.5,
+   "section": "mentor"
+  },
+  {
+   "text": "tadi",
+   "start": 27.5,
+   "end": 27.64,
+   "section": "mentor"
+  },
+  {
+   "text": "kepada",
+   "start": 27.64,
+   "end": 27.88,
+   "section": "mentor"
+  },
+  {
+   "text": "masyarakat.",
+   "start": 27.88,
+   "end": 28.68,
+   "section": "mentor"
+  },
+  {
+   "text": "Yang",
+   "start": 28.933,
+   "end": 29.0,
+   "section": "team"
+  },
+  {
+   "text": "kedua,",
+   "start": 29.0,
+   "end": 29.34,
+   "section": "team"
+  },
+  {
+   "text": "kita",
+   "start": 29.34,
+   "end": 29.56,
+   "section": "team"
+  },
+  {
+   "text": "ada",
+   "start": 29.56,
+   "end": 29.76,
+   "section": "team"
+  },
+  {
+   "text": "support",
+   "start": 29.76,
+   "end": 30.04,
+   "section": "team"
+  },
+  {
+   "text": "system,",
+   "start": 30.04,
+   "end": 30.44,
+   "section": "team"
+  },
+  {
+   "text": "team",
+   "start": 30.52,
+   "end": 30.84,
+   "section": "team"
+  },
+  {
+   "text": "yang",
+   "start": 30.84,
+   "end": 30.94,
+   "section": "team"
+  },
+  {
+   "text": "kita",
+   "start": 30.94,
+   "end": 31.12,
+   "section": "team"
+  },
+  {
+   "text": "akan",
+   "start": 31.12,
+   "end": 31.3,
+   "section": "team"
+  },
+  {
+   "text": "grow",
+   "start": 31.3,
+   "end": 31.5,
+   "section": "team"
+  },
+  {
+   "text": "bersama-sama",
+   "start": 31.5,
+   "end": 32.22,
+   "section": "team"
+  },
+  {
+   "text": "dan",
+   "start": 32.22,
+   "end": 32.48,
+   "section": "team"
+  },
+  {
+   "text": "kita",
+   "start": 32.48,
+   "end": 32.98,
+   "section": "team"
+  },
+  {
+   "text": "akan",
+   "start": 32.98,
+   "end": 33.18,
+   "section": "team"
+  },
+  {
+   "text": "grow",
+   "start": 33.18,
+   "end": 33.54,
+   "section": "team"
+  },
+  {
+   "text": "dalam",
+   "start": 33.54,
+   "end": 33.98,
+   "section": "team"
+  },
+  {
+   "text": "profesi",
+   "start": 33.98,
+   "end": 34.46,
+   "section": "team"
+  },
+  {
+   "text": "masing-masing.",
+   "start": 34.46,
+   "end": 34.98,
+   "section": "team"
+  },
+  {
+   "text": "Ada",
+   "start": 35.1,
+   "end": 35.22,
+   "section": "team"
+  },
+  {
+   "text": "yang",
+   "start": 35.22,
+   "end": 35.42,
+   "section": "team"
+  },
+  {
+   "text": "kerja",
+   "start": 35.42,
+   "end": 35.72,
+   "section": "team"
+  },
+  {
+   "text": "sebagai",
+   "start": 35.72,
+   "end": 35.84,
+   "section": "team"
+  },
+  {
+   "text": "cikgu",
+   "start": 35.84,
+   "end": 36.32,
+   "section": "team"
+  },
+  {
+   "text": "dan",
+   "start": 36.32,
+   "end": 36.42,
+   "section": "team"
+  },
+  {
+   "text": "duduk",
+   "start": 36.42,
+   "end": 36.74,
+   "section": "team"
+  },
+  {
+   "text": "dalam",
+   "start": 36.74,
+   "end": 36.88,
+   "section": "team"
+  },
+  {
+   "text": "golongan",
+   "start": 36.88,
+   "end": 37.78,
+   "section": "team"
+  },
+  {
+   "text": "cikgu.",
+   "start": 37.78,
+   "end": 38.08,
+   "section": "team"
+  },
+  {
+   "text": "Yang",
+   "start": 38.14,
+   "end": 38.48,
+   "section": "team"
+  },
+  {
+   "text": "bekerja",
+   "start": 38.48,
+   "end": 38.82,
+   "section": "team"
+  },
+  {
+   "text": "sebagai",
+   "start": 38.82,
+   "end": 38.94,
+   "section": "team"
+  },
+  {
+   "text": "engineer",
+   "start": 38.94,
+   "end": 39.36,
+   "section": "team"
+  },
+  {
+   "text": "duduk",
+   "start": 39.36,
+   "end": 39.74,
+   "section": "team"
+  },
+  {
+   "text": "dalam",
+   "start": 39.74,
+   "end": 39.82,
+   "section": "team"
+  },
+  {
+   "text": "golongan",
+   "start": 39.82,
+   "end": 40.2,
+   "section": "team"
+  },
+  {
+   "text": "engineer.",
+   "start": 40.2,
+   "end": 40.44,
+   "section": "team"
+  },
+  {
+   "text": "Yang",
+   "start": 40.66,
+   "end": 40.94,
+   "section": "team"
+  },
+  {
+   "text": "bekerja",
+   "start": 40.94,
+   "end": 41.26,
+   "section": "team"
+  },
+  {
+   "text": "sebagai",
+   "start": 41.26,
+   "end": 41.44,
+   "section": "team"
+  },
+  {
+   "text": "doktor",
+   "start": 41.44,
+   "end": 41.8,
+   "section": "team"
+  },
+  {
+   "text": "akan",
+   "start": 41.8,
+   "end": 41.96,
+   "section": "team"
+  },
+  {
+   "text": "duduk",
+   "start": 41.96,
+   "end": 42.24,
+   "section": "team"
+  },
+  {
+   "text": "dalam",
+   "start": 42.24,
+   "end": 42.4,
+   "section": "team"
+  },
+  {
+   "text": "profesi",
+   "start": 42.4,
+   "end": 42.7,
+   "section": "team"
+  },
+  {
+   "text": "doktor.",
+   "start": 42.7,
+   "end": 43.06,
+   "section": "team"
+  },
+  {
+   "text": "yang",
+   "start": 43.267,
+   "end": 43.313,
+   "section": "tools"
+  },
+  {
+   "text": "ketiga",
+   "start": 43.313,
+   "end": 43.753,
+   "section": "tools"
+  },
+  {
+   "text": "public",
+   "start": 43.753,
+   "end": 44.173,
+   "section": "tools"
+  },
+  {
+   "text": "good",
+   "start": 44.173,
+   "end": 44.353,
+   "section": "tools"
+  },
+  {
+   "text": "sediakan",
+   "start": 44.353,
+   "end": 44.733,
+   "section": "tools"
+  },
+  {
+   "text": "apa?",
+   "start": 44.733,
+   "end": 45.053,
+   "section": "tools"
+  },
+  {
+   "text": "tool",
+   "start": 45.153,
+   "end": 45.573,
+   "section": "tools"
+  },
+  {
+   "text": "set",
+   "start": 45.573,
+   "end": 45.793,
+   "section": "tools"
+  },
+  {
+   "text": "dan",
+   "start": 45.793,
+   "end": 45.973,
+   "section": "tools"
+  },
+  {
+   "text": "juga",
+   "start": 45.973,
+   "end": 46.133,
+   "section": "tools"
+  },
+  {
+   "text": "skill",
+   "start": 46.133,
+   "end": 46.393,
+   "section": "tools"
+  },
+  {
+   "text": "set",
+   "start": 46.393,
+   "end": 46.633,
+   "section": "tools"
+  },
+  {
+   "text": "tuapan",
+   "start": 46.633,
+   "end": 46.767,
+   "section": "tools"
+  },
+  {
+   "text": "Ok",
+   "start": 46.767,
+   "end": 46.84,
+   "section": "tools"
+  },
+  {
+   "text": "Day",
+   "start": 46.84,
+   "end": 47.28,
+   "section": "tools"
+  },
+  {
+   "text": "1",
+   "start": 47.28,
+   "end": 47.5,
+   "section": "tools"
+  },
+  {
+   "text": "jadi",
+   "start": 47.5,
+   "end": 47.66,
+   "section": "tools"
+  },
+  {
+   "text": "dealer",
+   "start": 47.66,
+   "end": 47.96,
+   "section": "tools"
+  },
+  {
+   "text": "tu",
+   "start": 47.96,
+   "end": 48.14,
+   "section": "tools"
+  },
+  {
+   "text": "apa-apa",
+   "start": 48.14,
+   "end": 48.4,
+   "section": "tools"
+  },
+  {
+   "text": "dah",
+   "start": 48.4,
+   "end": 48.46,
+   "section": "tools"
+  },
+  {
+   "text": "dapat",
+   "start": 48.46,
+   "end": 48.72,
+   "section": "tools"
+  },
+  {
+   "text": "video",
+   "start": 48.72,
+   "end": 49.08,
+   "section": "tools"
+  },
+  {
+   "text": "Gambar",
+   "start": 49.08,
+   "end": 49.66,
+   "section": "tools"
+  },
+  {
+   "text": "emas",
+   "start": 49.66,
+   "end": 50.0,
+   "section": "tools"
+  },
+  {
+   "text": "Jadi",
+   "start": 50.0,
+   "end": 50.14,
+   "section": "tools"
+  },
+  {
+   "text": "hanya",
+   "start": 50.14,
+   "end": 50.66,
+   "section": "tools"
+  },
+  {
+   "text": "post",
+   "start": 50.66,
+   "end": 51.0,
+   "section": "tools"
+  },
+  {
+   "text": "sahaja",
+   "start": 51.0,
+   "end": 51.34,
+   "section": "tools"
+  },
+  {
+   "text": "Termasuk",
+   "start": 51.507,
+   "end": 51.747,
+   "section": "tools"
+  },
+  {
+   "text": "bank",
+   "start": 51.747,
+   "end": 51.907,
+   "section": "tools"
+  },
+  {
+   "text": "positif",
+   "start": 51.907,
+   "end": 52.307,
+   "section": "tools"
+  },
+  {
+   "text": "pun",
+   "start": 52.307,
+   "end": 52.427,
+   "section": "tools"
+  },
+  {
+   "text": "kita",
+   "start": 52.427,
+   "end": 52.627,
+   "section": "tools"
+  },
+  {
+   "text": "sediakan",
+   "start": 52.627,
+   "end": 53.227,
+   "section": "tools"
+  },
+  {
+   "text": "Dan",
+   "start": 53.227,
+   "end": 53.233,
+   "section": "tools"
+  },
+  {
+   "text": "yang",
+   "start": 53.233,
+   "end": 53.413,
+   "section": "mahal"
+  },
+  {
+   "text": "keempat",
+   "start": 53.413,
+   "end": 53.833,
+   "section": "mahal"
+  },
+  {
+   "text": "yang",
+   "start": 53.833,
+   "end": 53.933,
+   "section": "mahal"
+  },
+  {
+   "text": "paling",
+   "start": 53.933,
+   "end": 54.133,
+   "section": "mahal"
+  },
+  {
+   "text": "mahal",
+   "start": 54.133,
+   "end": 54.433,
+   "section": "mahal"
+  },
+  {
+   "text": "dalam",
+   "start": 54.433,
+   "end": 54.613,
+   "section": "mahal"
+  },
+  {
+   "text": "bisnes",
+   "start": 54.613,
+   "end": 54.933,
+   "section": "mahal"
+  },
+  {
+   "text": "adalah",
+   "start": 54.933,
+   "end": 55.093,
+   "section": "mahal"
+  },
+  {
+   "text": "mentorship",
+   "start": 55.093,
+   "end": 55.733,
+   "section": "mahal"
+  },
+  {
+   "text": "Inilah",
+   "start": 55.733,
+   "end": 56.067,
+   "section": "mahal"
+  },
+  {
+   "text": "Ramai",
+   "start": 56.067,
+   "end": 56.347,
+   "section": "mahal"
+  },
+  {
+   "text": "business",
+   "start": 56.347,
+   "end": 56.507,
+   "section": "mahal"
+  },
+  {
+   "text": "owner",
+   "start": 56.507,
+   "end": 56.807,
+   "section": "mahal"
+  },
+  {
+   "text": "dekat",
+   "start": 56.807,
+   "end": 57.147,
+   "section": "mahal"
+  },
+  {
+   "text": "luar",
+   "start": 57.147,
+   "end": 57.387,
+   "section": "mahal"
+  },
+  {
+   "text": "sana",
+   "start": 57.387,
+   "end": 57.547,
+   "section": "mahal"
+  },
+  {
+   "text": "sanggup",
+   "start": 57.547,
+   "end": 58.067,
+   "section": "mahal"
+  },
+  {
+   "text": "bayar",
+   "start": 58.067,
+   "end": 58.467,
+   "section": "mahal"
+  },
+  {
+   "text": "RM60,000-RM70,000",
+   "start": 58.467,
+   "end": 59.927,
+   "section": "mahal"
+  },
+  {
+   "text": "hanya",
+   "start": 59.927,
+   "end": 60.187,
+   "section": "mahal"
+  },
+  {
+   "text": "untuk",
+   "start": 60.187,
+   "end": 60.747,
+   "section": "mahal"
+  },
+  {
+   "text": "dapat",
+   "start": 60.747,
+   "end": 61.067,
+   "section": "mahal"
+  },
+  {
+   "text": "mentorship",
+   "start": 61.067,
+   "end": 61.447,
+   "section": "mahal"
+  },
+  {
+   "text": "Tetapi",
+   "start": 61.8,
+   "end": 62.207,
+   "section": "mahal"
+  },
+  {
+   "text": "dalam",
+   "start": 62.207,
+   "end": 62.367,
+   "section": "mahal"
+  },
+  {
+   "text": "jangkaan",
+   "start": 62.367,
+   "end": 62.887,
+   "section": "mahal"
+  },
+  {
+   "text": "kita",
+   "start": 62.887,
+   "end": 63.047,
+   "section": "mahal"
+  },
+  {
+   "text": "dah",
+   "start": 63.047,
+   "end": 63.547,
+   "section": "mahal"
+  },
+  {
+   "text": "pun",
+   "start": 63.547,
+   "end": 63.827,
+   "section": "mahal"
+  },
+  {
+   "text": "ada",
+   "start": 63.827,
+   "end": 64.007,
+   "section": "mahal"
+  },
+  {
+   "text": "mentorship",
+   "start": 64.007,
+   "end": 64.407,
+   "section": "mahal"
+  },
+  {
+   "text": "dari",
+   "start": 64.407,
+   "end": 65.107,
+   "section": "mahal"
+  },
+  {
+   "text": "Tuan",
+   "start": 65.107,
+   "end": 65.487,
+   "section": "mahal"
+  },
+  {
+   "text": "Muhammad",
+   "start": 65.487,
+   "end": 65.687,
+   "section": "mahal"
+  },
+  {
+   "text": "Zulkifli",
+   "start": 65.687,
+   "end": 66.187,
+   "section": "mahal"
+  },
+  {
+   "text": "Syafi",
+   "start": 66.187,
+   "end": 66.447,
+   "section": "mahal"
+  },
+  {
+   "text": "'i",
+   "start": 66.447,
+   "end": 66.527,
+   "section": "mahal"
+  },
+  {
+   "text": "Kita",
+   "start": 66.527,
+   "end": 67.107,
+   "section": "mahal"
+  },
+  {
+   "text": "direct",
+   "start": 67.107,
+   "end": 67.827,
+   "section": "mahal"
+  },
+  {
+   "text": "belajar",
+   "start": 67.827,
+   "end": 68.207,
+   "section": "mahal"
+  },
+  {
+   "text": "dengan",
+   "start": 68.207,
+   "end": 68.367,
+   "section": "mahal"
+  },
+  {
+   "text": "dia",
+   "start": 68.367,
+   "end": 68.527,
+   "section": "mahal"
+  },
+  {
+   "text": "tanpa",
+   "start": 68.527,
+   "end": 68.847,
+   "section": "mahal"
+  },
+  {
+   "text": "perlu",
+   "start": 68.847,
+   "end": 69.067,
+   "section": "mahal"
+  },
+  {
+   "text": "bayar",
+   "start": 69.067,
+   "end": 69.387,
+   "section": "mahal"
+  },
+  {
+   "text": "walaupun",
+   "start": 69.387,
+   "end": 69.647,
+   "section": "mahal"
+  },
+  {
+   "text": "satu",
+   "start": 69.647,
+   "end": 69.827,
+   "section": "mahal"
+  },
+  {
+   "text": "sen",
+   "start": 69.827,
+   "end": 70.027,
+   "section": "mahal"
+  },
+  {
+   "text": "Sebab",
+   "start": 70.027,
+   "end": 70.167,
+   "section": "mahal"
+  }
+ ]
+}
