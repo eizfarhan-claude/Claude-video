@@ -24,11 +24,19 @@ export type VideoDef = {
   audioTail?: boolean;
   /** brightness lift for dark footage (seminar rooms), applied to picture only, not graphics. 1 = off */
   bright?: number;
+  /** glowing line around the speaker cut-out during the intro focus (owner asked, v53 sample) */
+  outline?: boolean;
   /** owner's standard since v37: no base zoom / drift (TikTok zooms in itself) — only the punch-ins on key words */
   softZoom?: boolean;
 };
 
 export type EditProps = {preview: boolean; showSafeZones: boolean; hq?: boolean; /** comparison stills: camera without zoom/punch-ins */ noZoom?: boolean};
+
+/** white line (4 chained shadows = an even ~5 px dilation of the cut-out) + soft gold glow; grows in and out with the focus */
+const outlineFilter = (k: number) => {
+  const w = 5 * k;
+  return `drop-shadow(${w}px 0 0 #fff) drop-shadow(${-w}px 0 0 #fff) drop-shadow(0 ${w}px 0 #fff) drop-shadow(0 ${-w}px 0 #fff) drop-shadow(0 0 ${16 * k}px rgba(245,200,76,${0.95 * k})) `;
+};
 
 /* camera: per-cut zoom + punch-ins. Origin on the face, max 1.16 → face never cropped/covered. */
 const ClipVideo: React.FC<{def: VideoDef; clip: Clip; idx: number; hq: boolean; noZoom?: boolean}> = ({def, clip, idx, hq, noZoom}) => {
@@ -59,7 +67,7 @@ const ClipVideo: React.FC<{def: VideoDef; clip: Clip; idx: number; hq: boolean; 
           </AbsoluteFill>
           {/* min(): the dissolving-out copy runs past the clip end, where no cut-out exists — hold its last one (without focus
               the sharp background flashed for 5 frames at every cut inside the hook, v56 4.4s) */}
-          <Img src={staticFile(`${def.id}/fg/${clip.srcFrom + Math.min(frame, clip.durationInFrames - 1)}.webp`)} style={{position: 'absolute', inset: 0, width: '100%', height: '100%', transform: `scale(${1 + 0.07 * focusK})`, transformOrigin: '50% 40%', filter: `drop-shadow(0 20px 40px rgba(0,0,0,${0.55 * focusK}))`}} />
+          <Img src={staticFile(`${def.id}/fg/${clip.srcFrom + Math.min(frame, clip.durationInFrames - 1)}.webp`)} style={{position: 'absolute', inset: 0, width: '100%', height: '100%', transform: `scale(${1 + 0.07 * focusK})`, transformOrigin: '50% 40%', filter: `${def.outline ? outlineFilter(focusK) : ''}drop-shadow(0 20px 40px rgba(0,0,0,${0.55 * focusK}))`}} />
         </>
       )}
     </AbsoluteFill>

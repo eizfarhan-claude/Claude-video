@@ -23,7 +23,7 @@ const quickBusy = (items: GItem[], sfx: Sfx[]): [number, number][] => [
 
 export type QuickCard = GItem & {sfx?: string; v?: number};
 export const quickDef = (o: {
-  id: string; edl: unknown; captions: unknown; tag: string; line1: string; line2: string; l2Max?: number; musicAt: number;
+  id: string; edl: unknown; captions: unknown; tag: string; line1: string; line2: string; l2Max?: number; outline?: boolean; musicAt: number;
   build: (tl: Timeline) => {cards: QuickCard[]; sfx?: Sfx[]; punches: number[]};
   /** closing card over the tail (no spoken CTA in seminar footage): starts right after the last word */
   cta: string;
@@ -56,7 +56,7 @@ export const quickDef = (o: {
   const def: VideoDef = {
     id: o.id, tl, Overlays, sfx: allSfx, punches, zoom: {hook: [1.0]},
     music: {file: 'bgm.mp3', startAt: o.musicAt, gain: 0.5},
-    focus: {to: hookEnd}, smooth: 5, softZoom: true, audioTail: false, bright: 1.14,
+    focus: {to: hookEnd}, smooth: 5, softZoom: true, audioTail: false, bright: 1.14, outline: o.outline,
   };
   return {def, Comp: (p) => <Edit def={def} {...p} />};
 };

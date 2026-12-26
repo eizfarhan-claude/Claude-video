@@ -9,7 +9,7 @@ import {IconBank, IconTarget} from '../../engine/ui';
 
 const {def, Comp} = quickDef({
   id: 'v53', edl, captions, musicAt: 40,
-  tag: 'Formula kaya', line1: 'KAYA LAIN,', line2: 'MEWAH PUN LAIN', cta: 'Nak mula bina simpanan?',
+  tag: 'Formula kaya', line1: 'KAYA LAIN,', line2: 'MEWAH PUN LAIN', outline: true, cta: 'Nak mula bina simpanan?',
   build: ({at, sectionStart: S, sectionEnd: E}) => {
     const kalau = at('mewah', 'kalau'), tapi = at('mewah', 'tapi'), sebab = at('mewah', 'sebab');
     const bina = at('formula', 'membina'), harta = at('formula', 'membina', 1), hutang = at('formula', 'kurangkan');
