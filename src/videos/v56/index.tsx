@@ -9,7 +9,7 @@ import {IconArrowUp, IconCard, IconClock, IconCoin} from '../../engine/ui';
 
 const {def, Comp} = quickDef({
   id: 'v56', edl, captions, musicAt: 100,
-  tag: 'Harga naik atau turun', line1: '4 TIPS SIMPAN EMAS', line2: 'DENGAN TENANG', cta: 'Nak mula simpan emas?',
+  tag: 'Harga naik atau turun', line1: '4 TIPS SIMPAN EMAS', line2: 'DENGAN TENANG', l2Max: 86, cta: 'Nak mula simpan emas?',
   build: ({at, sectionStart: S, sectionEnd: E}) => {
     const memo = at('satu', 'bukan'), fizikal = at('satu', 'kita'), jangan = at('dua', 'jangan'), betul = at('dua', 'cara', 1), lebih = at('dua', 'lebih'), dca = at('dua', 'jadi');
     const tgl = at('empat', 'hari'), ambil = at('empat', 'kita'), tak = at('empat', 'tak'), compare = at('empat', 'jadi');

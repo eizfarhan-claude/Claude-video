@@ -16,7 +16,7 @@ const INTRO_SFX: Sfx[] = [
 
 export type QuickCard = GItem & {sfx?: string; v?: number};
 export const quickDef = (o: {
-  id: string; edl: unknown; captions: unknown; tag: string; line1: string; line2: string; musicAt: number;
+  id: string; edl: unknown; captions: unknown; tag: string; line1: string; line2: string; l2Max?: number; musicAt: number;
   build: (tl: Timeline) => {cards: QuickCard[]; sfx?: Sfx[]; punches: number[]};
   /** closing card over the tail (no spoken CTA in seminar footage): starts right after the last word */
   cta: string;
@@ -27,7 +27,7 @@ export const quickDef = (o: {
   const hookEnd = tl.sectionEnd('hook') + 0.15;
   const end = tl.edl.durationInFrames / 30;
   const items: GItem[] = [
-    {from: 0, to: hookEnd, render: (d) => <TitleIntro dur={d} tag={o.tag} line1={o.line1} line2={o.line2} l2At={14} />},
+    {from: 0, to: hookEnd, render: (d) => <TitleIntro dur={d} tag={o.tag} line1={o.line1} line2={o.line2} l2At={14} l2Max={o.l2Max} />},
     ...cards,
     {from: end + 0.05, to: 9999, render: (d) => <CtaCard dur={d} head={o.cta} pin={8} guide={18} guideText="Isi BEG BIRU" />},
   ];
