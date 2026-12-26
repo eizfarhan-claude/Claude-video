@@ -1,6 +1,6 @@
 {
  "fps": 30,
- "durationInFrames": 1326,
+ "durationInFrames": 1292,
  "clips": [
   {
    "section": "hook",
@@ -41,32 +41,38 @@
   {
    "section": "waris",
    "srcFrom": 1368,
-   "durationInFrames": 146,
+   "durationInFrames": 93,
    "outFrom": 733
+  },
+  {
+   "section": "waris",
+   "srcFrom": 1483,
+   "durationInFrames": 31,
+   "outFrom": 826
   },
   {
    "section": "sistem",
    "srcFrom": 1545,
    "durationInFrames": 106,
-   "outFrom": 879
+   "outFrom": 857
   },
   {
    "section": "sistem",
    "srcFrom": 1685,
    "durationInFrames": 135,
-   "outFrom": 985
+   "outFrom": 963
   },
   {
    "section": "sistem",
-   "srcFrom": 1840,
-   "durationInFrames": 163,
-   "outFrom": 1120
+   "srcFrom": 1844,
+   "durationInFrames": 159,
+   "outFrom": 1098
   },
   {
    "section": "sistem",
-   "srcFrom": 2015,
-   "durationInFrames": 43,
-   "outFrom": 1283
+   "srcFrom": 2023,
+   "durationInFrames": 35,
+   "outFrom": 1257
   }
  ],
  "words": [
@@ -553,283 +559,283 @@
   {
    "text": "Okay,",
    "start": 27.153,
-   "end": 27.793,
+   "end": 27.533,
    "section": "waris"
   },
   {
    "text": "sebagaimana?",
-   "start": 27.973,
-   "end": 28.953,
+   "start": 27.533,
+   "end": 28.22,
    "section": "waris"
   },
   {
    "text": "Kita",
-   "start": 29.3,
-   "end": 29.36,
+   "start": 28.567,
+   "end": 28.627,
    "section": "sistem"
   },
   {
    "text": "buat",
-   "start": 29.36,
-   "end": 29.68,
+   "start": 28.627,
+   "end": 28.947,
    "section": "sistem"
   },
   {
    "text": "bisnes",
-   "start": 29.68,
-   "end": 30.04,
+   "start": 28.947,
+   "end": 29.307,
    "section": "sistem"
   },
   {
    "text": "dalam",
-   "start": 30.04,
-   "end": 30.26,
+   "start": 29.307,
+   "end": 29.527,
    "section": "sistem"
   },
   {
    "text": "bentuk",
-   "start": 30.26,
-   "end": 30.6,
+   "start": 29.527,
+   "end": 29.867,
    "section": "sistem"
   },
   {
    "text": "sistem",
-   "start": 30.6,
-   "end": 30.86,
+   "start": 29.867,
+   "end": 30.127,
    "section": "sistem"
   },
   {
    "text": "Sistem",
-   "start": 30.86,
-   "end": 31.46,
+   "start": 30.127,
+   "end": 30.727,
    "section": "sistem"
   },
   {
    "text": "akan",
-   "start": 31.46,
-   "end": 31.62,
+   "start": 30.727,
+   "end": 30.887,
    "section": "sistem"
   },
   {
    "text": "jaga",
-   "start": 31.62,
-   "end": 32.12,
+   "start": 30.887,
+   "end": 31.387,
    "section": "sistem"
   },
   {
    "text": "bisnes",
-   "start": 32.12,
-   "end": 32.44,
+   "start": 31.387,
+   "end": 31.707,
    "section": "sistem"
   },
   {
    "text": "kita",
-   "start": 32.44,
-   "end": 32.68,
+   "start": 31.707,
+   "end": 31.947,
    "section": "sistem"
   },
   {
    "text": "Ok,",
-   "start": 32.68,
-   "end": 32.833,
+   "start": 31.947,
+   "end": 32.1,
    "section": "sistem"
   },
   {
    "text": "sistem",
-   "start": 32.833,
-   "end": 32.987,
+   "start": 32.1,
+   "end": 32.253,
    "section": "sistem"
   },
   {
    "text": "akan",
-   "start": 32.987,
-   "end": 33.227,
+   "start": 32.253,
+   "end": 32.493,
    "section": "sistem"
   },
   {
    "text": "jaga",
-   "start": 33.227,
-   "end": 33.587,
+   "start": 32.493,
+   "end": 32.853,
    "section": "sistem"
   },
   {
    "text": "Sebab",
-   "start": 33.587,
-   "end": 33.747,
+   "start": 32.853,
+   "end": 33.013,
    "section": "sistem"
   },
   {
    "text": "itu",
-   "start": 33.747,
-   "end": 33.867,
+   "start": 33.013,
+   "end": 33.133,
    "section": "sistem"
   },
   {
    "text": "kita",
-   "start": 33.867,
-   "end": 34.027,
+   "start": 33.133,
+   "end": 33.293,
    "section": "sistem"
   },
   {
    "text": "business",
-   "start": 34.027,
-   "end": 34.327,
+   "start": 33.293,
+   "end": 33.593,
    "section": "sistem"
   },
   {
    "text": "owner",
-   "start": 34.327,
-   "end": 34.667,
+   "start": 33.593,
+   "end": 33.933,
    "section": "sistem"
   },
   {
    "text": "Kita",
-   "start": 34.667,
-   "end": 34.987,
+   "start": 33.933,
+   "end": 34.253,
    "section": "sistem"
   },
   {
    "text": "panggil",
-   "start": 34.987,
-   "end": 35.327,
+   "start": 34.253,
+   "end": 34.593,
    "section": "sistem"
   },
   {
    "text": "sebagai",
-   "start": 35.327,
-   "end": 35.587,
+   "start": 34.593,
+   "end": 34.853,
    "section": "sistem"
   },
   {
    "text": "business",
-   "start": 35.587,
-   "end": 36.347,
+   "start": 34.853,
+   "end": 35.613,
    "section": "sistem"
   },
   {
    "text": "per",
-   "start": 36.347,
-   "end": 36.807,
+   "start": 35.613,
+   "end": 36.073,
    "section": "sistem"
   },
   {
    "text": "sistem",
-   "start": 36.807,
-   "end": 37.107,
+   "start": 36.073,
+   "end": 36.373,
    "section": "sistem"
   },
   {
    "text": "sistem",
-   "start": 37.36,
-   "end": 37.66,
+   "start": 36.6,
+   "end": 36.793,
    "section": "sistem"
   },
   {
    "text": "akan",
-   "start": 37.66,
-   "end": 37.9,
+   "start": 36.793,
+   "end": 37.033,
    "section": "sistem"
   },
   {
    "text": "jaga",
-   "start": 37.9,
-   "end": 38.32,
+   "start": 37.033,
+   "end": 37.453,
    "section": "sistem"
   },
   {
    "text": "bisnes",
-   "start": 38.32,
-   "end": 38.62,
+   "start": 37.453,
+   "end": 37.753,
    "section": "sistem"
   },
   {
    "text": "kita",
-   "start": 38.62,
-   "end": 38.84,
+   "start": 37.753,
+   "end": 37.973,
    "section": "sistem"
   },
   {
    "text": "kita",
-   "start": 38.84,
-   "end": 39.46,
+   "start": 37.973,
+   "end": 38.593,
    "section": "sistem"
   },
   {
    "text": "meninggal,",
-   "start": 39.46,
-   "end": 40.12,
+   "start": 38.593,
+   "end": 39.253,
    "section": "sistem"
   },
   {
    "text": "bisnes",
-   "start": 40.12,
-   "end": 40.66,
+   "start": 39.253,
+   "end": 39.793,
    "section": "sistem"
   },
   {
    "text": "kita",
-   "start": 40.66,
-   "end": 40.92,
+   "start": 39.793,
+   "end": 40.053,
    "section": "sistem"
   },
   {
    "text": "tetap",
-   "start": 40.92,
-   "end": 41.46,
+   "start": 40.053,
+   "end": 40.593,
    "section": "sistem"
   },
   {
    "text": "jalan",
-   "start": 41.46,
-   "end": 41.84,
+   "start": 40.593,
+   "end": 40.973,
    "section": "sistem"
   },
   {
    "text": "macam",
-   "start": 41.84,
-   "end": 42.1,
+   "start": 40.973,
+   "end": 41.233,
    "section": "sistem"
   },
   {
    "text": "biasa",
-   "start": 42.1,
-   "end": 42.58,
+   "start": 41.233,
+   "end": 41.713,
    "section": "sistem"
   },
   {
    "text": "ok,",
-   "start": 42.58,
-   "end": 42.767,
+   "start": 41.713,
+   "end": 41.9,
    "section": "sistem"
   },
   {
    "text": "tetap",
-   "start": 42.8,
-   "end": 43.14,
+   "start": 41.9,
+   "end": 42.007,
    "section": "sistem"
   },
   {
    "text": "ada",
-   "start": 43.14,
-   "end": 43.34,
+   "start": 42.007,
+   "end": 42.207,
    "section": "sistem"
   },
   {
    "text": "pendapatan",
-   "start": 43.34,
-   "end": 43.86,
+   "start": 42.207,
+   "end": 42.727,
    "section": "sistem"
   },
   {
    "text": "pasif,",
-   "start": 43.86,
-   "end": 44.14,
+   "start": 42.727,
+   "end": 43.007,
    "section": "sistem"
   },
   {
    "text": "sebab",
-   "start": 44.14,
-   "end": 44.2,
+   "start": 43.007,
+   "end": 43.067,
    "section": "sistem"
   }
  ]

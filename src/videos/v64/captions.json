@@ -1,752 +1,734 @@
 [
-{
-"text": "Tapi",
-"start": 0,
-"end": 0.12,
-"section": "hook"
-},
-{
-"text": "kalau",
-"start": 0.12,
-"end": 0.3,
-"section": "hook"
-},
-{
-"text": "kita",
-"start": 0.3,
-"end": 0.48,
-"section": "hook"
-},
-{
-"text": "nak",
-"start": 0.48,
-"end": 0.64,
-"section": "hook"
-},
-{
-"text": "buat",
-"start": 0.64,
-"end": 0.76,
-"section": "hook"
-},
-{
-"text": "bisnes",
-"start": 0.76,
-"end": 1.1,
-"section": "hook"
-},
-{
-"text": "sekali",
-"start": 1.1,
-"end": 1.28,
-"section": "hook"
-},
-{
-"text": "je",
-"start": 1.28,
-"end": 1.62,
-"section": "hook"
-},
-{
-"text": "dan",
-"start": 1.62,
-"end": 2.14,
-"section": "hook"
-},
-{
-"text": "nikmati",
-"start": 2.14,
-"end": 2.98,
-"section": "hook"
-},
-{
-"text": "seumur",
-"start": 2.98,
-"end": 3.2,
-"section": "hook"
-},
-{
-"text": "hidup,",
-"start": 3.2,
-"end": 3.58,
-"section": "hook"
-},
-{
-"text": "buat",
-"start": 3.58,
-"end": 3.84,
-"section": "hook"
-},
-{
-"text": "bisnes",
-"start": 3.84,
-"end": 4.3,
-"section": "buat"
-},
-{
-"text": "network",
-"start": 4.3,
-"end": 5.04,
-"section": "buat"
-},
-{
-"text": "marketing",
-"start": 5.04,
-"end": 5.68,
-"section": "buat"
-},
-{
-"text": "ataupun",
-"start": 5.68,
-"end": 6.36,
-"section": "buat"
-},
-{
-"text": "bisnes",
-"start": 6.36,
-"end": 6.7,
-"section": "buat"
-},
-{
-"text": "Public",
-"start": 6.7,
-"end": 6.96,
-"section": "buat"
-},
-{
-"text": "Gold.",
-"start": 6.96,
-"end": 7.2,
-"section": "buat"
-},
-{
-"text": "Public",
-"start": 7.24,
-"end": 7.44,
-"section": "buat"
-},
-{
-"text": "Gold",
-"start": 7.44,
-"end": 7.64,
-"section": "buat"
-},
-{
-"text": "konsep",
-"start": 7.64,
-"end": 8.06,
-"section": "buat"
-},
-{
-"text": "dia",
-"start": 8.06,
-"end": 8.16,
-"section": "buat"
-},
-{
-"text": "adalah",
-"start": 8.16,
-"end": 8.36,
-"section": "buat"
-},
-{
-"text": "network",
-"start": 8.36,
-"end": 9.02,
-"section": "buat"
-},
-{
-"text": "marketing.",
-"start": 9.02,
-"end": 9.52,
-"section": "buat"
-},
-{
-"text": "Struktur",
-"start": 9.62,
-"end": 10.08,
-"section": "buat"
-},
-{
-"text": "bisnes",
-"start": 10.08,
-"end": 10.64,
-"section": "buat"
-},
-{
-"text": "network",
-"start": 10.64,
-"end": 10.86,
-"section": "buat"
-},
-{
-"text": "marketing",
-"start": 10.86,
-"end": 11.24,
-"section": "buat"
-},
-{
-"text": "ni",
-"start": 11.24,
-"end": 11.46,
-"section": "buat"
-},
-{
-"text": "boleh",
-"start": 11.88,
-"end": 12.06,
-"section": "buat"
-},
-{
-"text": "dikatakan",
-"start": 12.06,
-"end": 12.54,
-"section": "buat"
-},
-{
-"text": "boleh",
-"start": 12.54,
-"end": 12.72,
-"section": "buat"
-},
-{
-"text": "bertahan",
-"start": 12.72,
-"end": 13.08,
-"section": "buat"
-},
-{
-"text": "lagi",
-"start": 13.08,
-"end": 13.24,
-"section": "buat"
-},
-{
-"text": "100",
-"start": 13.24,
-"end": 13.48,
-"section": "buat"
-},
-{
-"text": "tahun.",
-"start": 13.48,
-"end": 13.84,
-"section": "buat"
-},
-{
-"text": "Sebab",
-"start": 14.24,
-"end": 14.72,
-"section": "waris"
-},
-{
-"text": "struktur",
-"start": 14.72,
-"end": 14.9,
-"section": "waris"
-},
-{
-"text": "dia",
-"start": 14.9,
-"end": 15.34,
-"section": "waris"
-},
-{
-"text": "lebih",
-"start": 15.34,
-"end": 15.6,
-"section": "waris"
-},
-{
-"text": "kukuh",
-"start": 15.6,
-"end": 15.86,
-"section": "waris"
-},
-{
-"text": "berbanding",
-"start": 15.86,
-"end": 16.337,
-"section": "waris"
-},
-{
-"text": "dengan",
-"start": 16.337,
-"end": 16.64,
-"section": "waris"
-},
-{
-"text": "bisnes",
-"start": 16.64,
-"end": 17.02,
-"section": "waris"
-},
-{
-"text": "yang",
-"start": 17.02,
-"end": 17.16,
-"section": "waris"
-},
-{
-"text": "lain.",
-"start": 17.16,
-"end": 17.34,
-"section": "waris"
-},
-{
-"text": "Dan",
-"start": 17.46,
-"end": 17.86,
-"section": "waris"
-},
-{
-"text": "bisnes",
-"start": 17.86,
-"end": 18.34,
-"section": "waris"
-},
-{
-"text": "ni,",
-"start": 18.34,
-"end": 18.5,
-"section": "waris"
-},
-{
-"text": "boleh",
-"start": 18.92,
-"end": 19.22,
-"section": "waris"
-},
-{
-"text": "diwarisi",
-"start": 19.22,
-"end": 19.8,
-"section": "waris"
-},
-{
-"text": "kepada",
-"start": 19.8,
-"end": 20.24,
-"section": "waris"
-},
-{
-"text": "waris",
-"start": 20.24,
-"end": 20.76,
-"section": "waris"
-},
-{
-"text": "kita,",
-"start": 20.76,
-"end": 20.94,
-"section": "waris"
-},
-{
-"text": "andai",
-"start": 21.08,
-"end": 21.62,
-"section": "waris"
-},
-{
-"text": "kata",
-"start": 21.62,
-"end": 21.84,
-"section": "waris"
-},
-{
-"text": "kita",
-"start": 21.84,
-"end": 21.96,
-"section": "waris"
-},
-{
-"text": "meninggal,",
-"start": 21.96,
-"end": 22.56,
-"section": "waris"
-},
-{
-"text": "waris",
-"start": 22.58,
-"end": 23.0,
-"section": "waris"
-},
-{
-"text": "kita",
-"start": 23.0,
-"end": 23.1,
-"section": "waris"
-},
-{
-"text": "sambung",
-"start": 23.1,
-"end": 23.5,
-"section": "waris"
-},
-{
-"text": "balik",
-"start": 23.5,
-"end": 23.74,
-"section": "waris"
-},
-{
-"text": "bisnes",
-"start": 23.74,
-"end": 24.0,
-"section": "waris"
-},
-{
-"text": "kita.",
-"start": 24.0,
-"end": 24.2,
-"section": "waris"
-},
-{
-"text": "Andai",
-"start": 24.32,
-"end": 24.6,
-"section": "waris"
-},
-{
-"text": "kata",
-"start": 24.6,
-"end": 24.88,
-"section": "waris"
-},
-{
-"text": "kita",
-"start": 24.88,
-"end": 25.06,
-"section": "waris"
-},
-{
-"text": "dah",
-"start": 25.06,
-"end": 25.24,
-"section": "waris"
-},
-{
-"text": "tak",
-"start": 25.24,
-"end": 25.36,
-"section": "waris"
-},
-{
-"text": "boleh",
-"start": 25.36,
-"end": 25.52,
-"section": "waris"
-},
-{
-"text": "buat",
-"start": 25.52,
-"end": 25.7,
-"section": "waris"
-},
-{
-"text": "kerja.",
-"start": 25.7,
-"end": 26.04,
-"section": "waris"
-},
-{
-"text": "Kita",
-"start": 26.46,
-"end": 26.67,
-"section": "waris"
-},
-{
-"text": "tetap",
-"start": 26.67,
-"end": 26.921,
-"section": "waris"
-},
-{
-"text": "dapat",
-"start": 26.921,
-"end": 27.173,
-"section": "waris"
-},
-{
-"text": "income.",
-"start": 27.173,
-"end": 27.508,
-"section": "waris"
-},
-{
-"text": "Okay,",
-"start": 27.508,
-"end": 27.76,
-"section": "waris"
-},
-{
-"text": "macam",
-"start": 28.24,
-"end": 28.62,
-"section": "waris"
-},
-{
-"text": "mana?",
-"start": 28.62,
-"end": 29.0,
-"section": "waris"
-},
-{
-"text": "Kita",
-"start": 29.04,
-"end": 29.36,
-"section": "waris"
-},
-{
-"text": "buat",
-"start": 29.36,
-"end": 29.68,
-"section": "sistem"
-},
-{
-"text": "bisnes",
-"start": 29.68,
-"end": 30.04,
-"section": "sistem"
-},
-{
-"text": "dalam",
-"start": 30.04,
-"end": 30.26,
-"section": "sistem"
-},
-{
-"text": "bentuk",
-"start": 30.26,
-"end": 30.6,
-"section": "sistem"
-},
-{
-"text": "sistem.",
-"start": 30.6,
-"end": 30.86,
-"section": "sistem"
-},
-{
-"text": "Sistem",
-"start": 31.02,
-"end": 31.44,
-"section": "sistem"
-},
-{
-"text": "akan",
-"start": 31.44,
-"end": 31.6,
-"section": "sistem"
-},
-{
-"text": "jaga",
-"start": 31.6,
-"end": 32.12,
-"section": "sistem"
-},
-{
-"text": "bisnes",
-"start": 32.12,
-"end": 32.44,
-"section": "sistem"
-},
-{
-"text": "kita.",
-"start": 32.44,
-"end": 32.66,
-"section": "sistem"
-},
-{
-"text": "Sistem",
-"start": 32.78,
-"end": 33.12,
-"section": "sistem"
-},
-{
-"text": "akan",
-"start": 33.12,
-"end": 33.24,
-"section": "sistem"
-},
-{
-"text": "jaga.",
-"start": 33.24,
-"end": 33.49,
-"section": "sistem"
-},
-{
-"text": "Sebab",
-"start": 33.49,
-"end": 33.74,
-"section": "sistem"
-},
-{
-"text": "itu",
-"start": 33.74,
-"end": 33.86,
-"section": "sistem"
-},
-{
-"text": "kita",
-"start": 33.86,
-"end": 34.0,
-"section": "sistem"
-},
-{
-"text": "business",
-"start": 34.0,
-"end": 34.32,
-"section": "sistem"
-},
-{
-"text": "owner,",
-"start": 34.32,
-"end": 34.7,
-"section": "sistem"
-},
-{
-"text": "kita",
-"start": 34.84,
-"end": 35.0,
-"section": "sistem"
-},
-{
-"text": "panggil",
-"start": 35.0,
-"end": 35.32,
-"section": "sistem"
-},
-{
-"text": "sebagai",
-"start": 35.32,
-"end": 35.58,
-"section": "sistem"
-},
-{
-"text": "business",
-"start": 35.58,
-"end": 36.264,
-"section": "sistem"
-},
-{
-"text": "bersistem.",
-"start": 36.264,
-"end": 37.1,
-"section": "sistem"
-},
-{
-"text": "Ok,",
-"start": 37.26,
-"end": 37.36,
-"section": "sistem"
-},
-{
-"text": "sistem",
-"start": 37.38,
-"end": 37.68,
-"section": "sistem"
-},
-{
-"text": "akan",
-"start": 37.68,
-"end": 37.88,
-"section": "sistem"
-},
-{
-"text": "jaga",
-"start": 37.88,
-"end": 38.32,
-"section": "sistem"
-},
-{
-"text": "bisnes",
-"start": 38.32,
-"end": 38.62,
-"section": "sistem"
-},
-{
-"text": "kita.",
-"start": 38.62,
-"end": 38.88,
-"section": "sistem"
-},
-{
-"text": "Kita",
-"start": 39.42,
-"end": 39.54,
-"section": "sistem"
-},
-{
-"text": "meninggal,",
-"start": 39.54,
-"end": 40.12,
-"section": "sistem"
-},
-{
-"text": "bisnes",
-"start": 40.14,
-"end": 40.68,
-"section": "sistem"
-},
-{
-"text": "kita",
-"start": 40.68,
-"end": 40.92,
-"section": "sistem"
-},
-{
-"text": "tetap",
-"start": 40.92,
-"end": 41.48,
-"section": "sistem"
-},
-{
-"text": "jalan",
-"start": 41.48,
-"end": 41.84,
-"section": "sistem"
-},
-{
-"text": "macam",
-"start": 41.84,
-"end": 42.12,
-"section": "sistem"
-},
-{
-"text": "biasa.",
-"start": 42.12,
-"end": 42.6,
-"section": "sistem"
-},
-{
-"text": "Okay,",
-"start": 42.66,
-"end": 42.78,
-"section": "sistem"
-},
-{
-"text": "tetap",
-"start": 42.78,
-"end": 43.14,
-"section": "sistem"
-},
-{
-"text": "ada",
-"start": 43.14,
-"end": 43.34,
-"section": "sistem"
-},
-{
-"text": "pendapatan",
-"start": 43.34,
-"end": 43.86,
-"section": "sistem"
-},
-{
-"text": "pasif.",
-"start": 43.86,
-"end": 44.12,
-"section": "sistem"
-}
+ {
+  "text": "Tapi",
+  "start": 0.0,
+  "end": 0.119,
+  "section": "hook"
+ },
+ {
+  "text": "kalau",
+  "start": 0.12,
+  "end": 0.299,
+  "section": "hook"
+ },
+ {
+  "text": "kita",
+  "start": 0.3,
+  "end": 0.479,
+  "section": "hook"
+ },
+ {
+  "text": "nak",
+  "start": 0.48,
+  "end": 0.639,
+  "section": "hook"
+ },
+ {
+  "text": "buat",
+  "start": 0.64,
+  "end": 0.759,
+  "section": "hook"
+ },
+ {
+  "text": "bisnes",
+  "start": 0.76,
+  "end": 1.099,
+  "section": "hook"
+ },
+ {
+  "text": "sekali",
+  "start": 1.1,
+  "end": 1.279,
+  "section": "hook"
+ },
+ {
+  "text": "je",
+  "start": 1.28,
+  "end": 1.619,
+  "section": "hook"
+ },
+ {
+  "text": "dan",
+  "start": 1.62,
+  "end": 2.139,
+  "section": "hook"
+ },
+ {
+  "text": "nikmati",
+  "start": 2.14,
+  "end": 2.979,
+  "section": "hook"
+ },
+ {
+  "text": "seumur",
+  "start": 2.98,
+  "end": 3.199,
+  "section": "hook"
+ },
+ {
+  "text": "hidup,",
+  "start": 3.2,
+  "end": 3.579,
+  "section": "hook"
+ },
+ {
+  "text": "buat",
+  "start": 3.58,
+  "end": 3.839,
+  "section": "hook"
+ },
+ {
+  "text": "bisnes",
+  "start": 3.84,
+  "end": 4.299,
+  "section": "buat"
+ },
+ {
+  "text": "network",
+  "start": 4.3,
+  "end": 5.039,
+  "section": "buat"
+ },
+ {
+  "text": "marketing",
+  "start": 5.04,
+  "end": 5.679,
+  "section": "buat"
+ },
+ {
+  "text": "ataupun",
+  "start": 5.68,
+  "end": 6.359,
+  "section": "buat"
+ },
+ {
+  "text": "bisnes",
+  "start": 6.36,
+  "end": 6.699,
+  "section": "buat"
+ },
+ {
+  "text": "Public",
+  "start": 6.7,
+  "end": 6.959,
+  "section": "buat"
+ },
+ {
+  "text": "Gold.",
+  "start": 6.96,
+  "end": 7.199,
+  "section": "buat"
+ },
+ {
+  "text": "Public",
+  "start": 7.24,
+  "end": 7.439,
+  "section": "buat"
+ },
+ {
+  "text": "Gold",
+  "start": 7.44,
+  "end": 7.639,
+  "section": "buat"
+ },
+ {
+  "text": "konsep",
+  "start": 7.64,
+  "end": 8.059,
+  "section": "buat"
+ },
+ {
+  "text": "dia",
+  "start": 8.06,
+  "end": 8.159,
+  "section": "buat"
+ },
+ {
+  "text": "adalah",
+  "start": 8.16,
+  "end": 8.359,
+  "section": "buat"
+ },
+ {
+  "text": "network",
+  "start": 8.36,
+  "end": 9.019,
+  "section": "buat"
+ },
+ {
+  "text": "marketing.",
+  "start": 9.02,
+  "end": 9.519,
+  "section": "buat"
+ },
+ {
+  "text": "Struktur",
+  "start": 9.62,
+  "end": 10.079,
+  "section": "buat"
+ },
+ {
+  "text": "bisnes",
+  "start": 10.08,
+  "end": 10.639,
+  "section": "buat"
+ },
+ {
+  "text": "network",
+  "start": 10.64,
+  "end": 10.859,
+  "section": "buat"
+ },
+ {
+  "text": "marketing",
+  "start": 10.86,
+  "end": 11.239,
+  "section": "buat"
+ },
+ {
+  "text": "ni",
+  "start": 11.24,
+  "end": 11.459,
+  "section": "buat"
+ },
+ {
+  "text": "boleh",
+  "start": 11.88,
+  "end": 12.059,
+  "section": "buat"
+ },
+ {
+  "text": "dikatakan",
+  "start": 12.06,
+  "end": 12.539,
+  "section": "buat"
+ },
+ {
+  "text": "boleh",
+  "start": 12.54,
+  "end": 12.719,
+  "section": "buat"
+ },
+ {
+  "text": "bertahan",
+  "start": 12.72,
+  "end": 13.079,
+  "section": "buat"
+ },
+ {
+  "text": "lagi",
+  "start": 13.08,
+  "end": 13.239,
+  "section": "buat"
+ },
+ {
+  "text": "100",
+  "start": 13.24,
+  "end": 13.479,
+  "section": "buat"
+ },
+ {
+  "text": "tahun.",
+  "start": 13.48,
+  "end": 13.839,
+  "section": "buat"
+ },
+ {
+  "text": "Sebab",
+  "start": 14.24,
+  "end": 14.719,
+  "section": "waris"
+ },
+ {
+  "text": "struktur",
+  "start": 14.72,
+  "end": 14.899,
+  "section": "waris"
+ },
+ {
+  "text": "dia",
+  "start": 14.9,
+  "end": 15.339,
+  "section": "waris"
+ },
+ {
+  "text": "lebih",
+  "start": 15.34,
+  "end": 15.599,
+  "section": "waris"
+ },
+ {
+  "text": "kukuh",
+  "start": 15.6,
+  "end": 15.859,
+  "section": "waris"
+ },
+ {
+  "text": "berbanding",
+  "start": 15.86,
+  "end": 16.336,
+  "section": "waris"
+ },
+ {
+  "text": "dengan",
+  "start": 16.337,
+  "end": 16.639,
+  "section": "waris"
+ },
+ {
+  "text": "bisnes",
+  "start": 16.64,
+  "end": 17.019,
+  "section": "waris"
+ },
+ {
+  "text": "yang",
+  "start": 17.02,
+  "end": 17.159,
+  "section": "waris"
+ },
+ {
+  "text": "lain.",
+  "start": 17.16,
+  "end": 17.339,
+  "section": "waris"
+ },
+ {
+  "text": "Dan",
+  "start": 17.46,
+  "end": 17.859,
+  "section": "waris"
+ },
+ {
+  "text": "bisnes",
+  "start": 17.86,
+  "end": 18.339,
+  "section": "waris"
+ },
+ {
+  "text": "ni,",
+  "start": 18.34,
+  "end": 18.499,
+  "section": "waris"
+ },
+ {
+  "text": "boleh",
+  "start": 18.92,
+  "end": 19.219,
+  "section": "waris"
+ },
+ {
+  "text": "diwarisi",
+  "start": 19.22,
+  "end": 19.799,
+  "section": "waris"
+ },
+ {
+  "text": "kepada",
+  "start": 19.8,
+  "end": 20.239,
+  "section": "waris"
+ },
+ {
+  "text": "waris",
+  "start": 20.24,
+  "end": 20.759,
+  "section": "waris"
+ },
+ {
+  "text": "kita,",
+  "start": 20.76,
+  "end": 20.939,
+  "section": "waris"
+ },
+ {
+  "text": "andai",
+  "start": 21.08,
+  "end": 21.619,
+  "section": "waris"
+ },
+ {
+  "text": "kata",
+  "start": 21.62,
+  "end": 21.839,
+  "section": "waris"
+ },
+ {
+  "text": "kita",
+  "start": 21.84,
+  "end": 21.959,
+  "section": "waris"
+ },
+ {
+  "text": "meninggal,",
+  "start": 21.96,
+  "end": 22.559,
+  "section": "waris"
+ },
+ {
+  "text": "waris",
+  "start": 22.58,
+  "end": 22.999,
+  "section": "waris"
+ },
+ {
+  "text": "kita",
+  "start": 23.0,
+  "end": 23.099,
+  "section": "waris"
+ },
+ {
+  "text": "sambung",
+  "start": 23.1,
+  "end": 23.499,
+  "section": "waris"
+ },
+ {
+  "text": "balik",
+  "start": 23.5,
+  "end": 23.739,
+  "section": "waris"
+ },
+ {
+  "text": "bisnes",
+  "start": 23.74,
+  "end": 23.999,
+  "section": "waris"
+ },
+ {
+  "text": "kita.",
+  "start": 24.0,
+  "end": 24.199,
+  "section": "waris"
+ },
+ {
+  "text": "Andai",
+  "start": 24.32,
+  "end": 24.599,
+  "section": "waris"
+ },
+ {
+  "text": "kata",
+  "start": 24.6,
+  "end": 24.879,
+  "section": "waris"
+ },
+ {
+  "text": "kita",
+  "start": 24.88,
+  "end": 25.059,
+  "section": "waris"
+ },
+ {
+  "text": "dah",
+  "start": 25.06,
+  "end": 25.239,
+  "section": "waris"
+ },
+ {
+  "text": "tak",
+  "start": 25.24,
+  "end": 25.359,
+  "section": "waris"
+ },
+ {
+  "text": "boleh",
+  "start": 25.36,
+  "end": 25.519,
+  "section": "waris"
+ },
+ {
+  "text": "buat",
+  "start": 25.52,
+  "end": 25.699,
+  "section": "waris"
+ },
+ {
+  "text": "kerja.",
+  "start": 25.7,
+  "end": 26.039,
+  "section": "waris"
+ },
+ {
+  "text": "Kita",
+  "start": 26.46,
+  "end": 26.669,
+  "section": "waris"
+ },
+ {
+  "text": "tetap",
+  "start": 26.67,
+  "end": 26.92,
+  "section": "waris"
+ },
+ {
+  "text": "dapat",
+  "start": 26.921,
+  "end": 27.172,
+  "section": "waris"
+ },
+ {
+  "text": "income.",
+  "start": 27.173,
+  "end": 27.507,
+  "section": "waris"
+ },
+ {
+  "text": "Macam",
+  "start": 27.697,
+  "end": 27.886,
+  "section": "waris"
+ },
+ {
+  "text": "mana?",
+  "start": 27.887,
+  "end": 28.266,
+  "section": "waris"
+ },
+ {
+  "text": "Kita",
+  "start": 28.307,
+  "end": 28.626,
+  "section": "waris"
+ },
+ {
+  "text": "buat",
+  "start": 28.627,
+  "end": 28.946,
+  "section": "sistem"
+ },
+ {
+  "text": "bisnes",
+  "start": 28.947,
+  "end": 29.306,
+  "section": "sistem"
+ },
+ {
+  "text": "dalam",
+  "start": 29.307,
+  "end": 29.526,
+  "section": "sistem"
+ },
+ {
+  "text": "bentuk",
+  "start": 29.527,
+  "end": 29.866,
+  "section": "sistem"
+ },
+ {
+  "text": "sistem.",
+  "start": 29.867,
+  "end": 30.126,
+  "section": "sistem"
+ },
+ {
+  "text": "Sistem",
+  "start": 30.287,
+  "end": 30.706,
+  "section": "sistem"
+ },
+ {
+  "text": "akan",
+  "start": 30.707,
+  "end": 30.866,
+  "section": "sistem"
+ },
+ {
+  "text": "jaga",
+  "start": 30.867,
+  "end": 31.386,
+  "section": "sistem"
+ },
+ {
+  "text": "bisnes",
+  "start": 31.387,
+  "end": 31.706,
+  "section": "sistem"
+ },
+ {
+  "text": "kita.",
+  "start": 31.707,
+  "end": 31.926,
+  "section": "sistem"
+ },
+ {
+  "text": "Sistem",
+  "start": 32.047,
+  "end": 32.386,
+  "section": "sistem"
+ },
+ {
+  "text": "akan",
+  "start": 32.387,
+  "end": 32.506,
+  "section": "sistem"
+ },
+ {
+  "text": "jaga.",
+  "start": 32.507,
+  "end": 32.756,
+  "section": "sistem"
+ },
+ {
+  "text": "Sebab",
+  "start": 32.757,
+  "end": 33.006,
+  "section": "sistem"
+ },
+ {
+  "text": "itu",
+  "start": 33.007,
+  "end": 33.126,
+  "section": "sistem"
+ },
+ {
+  "text": "kita",
+  "start": 33.127,
+  "end": 33.266,
+  "section": "sistem"
+ },
+ {
+  "text": "business",
+  "start": 33.267,
+  "end": 33.586,
+  "section": "sistem"
+ },
+ {
+  "text": "owner,",
+  "start": 33.587,
+  "end": 33.966,
+  "section": "sistem"
+ },
+ {
+  "text": "kita",
+  "start": 34.107,
+  "end": 34.266,
+  "section": "sistem"
+ },
+ {
+  "text": "panggil",
+  "start": 34.267,
+  "end": 34.586,
+  "section": "sistem"
+ },
+ {
+  "text": "sebagai",
+  "start": 34.587,
+  "end": 34.846,
+  "section": "sistem"
+ },
+ {
+  "text": "business",
+  "start": 34.847,
+  "end": 35.53,
+  "section": "sistem"
+ },
+ {
+  "text": "bersistem.",
+  "start": 35.531,
+  "end": 36.366,
+  "section": "sistem"
+ },
+ {
+  "text": "Sistem",
+  "start": 36.663,
+  "end": 36.812,
+  "section": "sistem"
+ },
+ {
+  "text": "akan",
+  "start": 36.813,
+  "end": 37.012,
+  "section": "sistem"
+ },
+ {
+  "text": "jaga",
+  "start": 37.013,
+  "end": 37.452,
+  "section": "sistem"
+ },
+ {
+  "text": "bisnes",
+  "start": 37.453,
+  "end": 37.752,
+  "section": "sistem"
+ },
+ {
+  "text": "kita.",
+  "start": 37.753,
+  "end": 38.012,
+  "section": "sistem"
+ },
+ {
+  "text": "Kita",
+  "start": 38.553,
+  "end": 38.672,
+  "section": "sistem"
+ },
+ {
+  "text": "meninggal,",
+  "start": 38.673,
+  "end": 39.252,
+  "section": "sistem"
+ },
+ {
+  "text": "bisnes",
+  "start": 39.273,
+  "end": 39.812,
+  "section": "sistem"
+ },
+ {
+  "text": "kita",
+  "start": 39.813,
+  "end": 40.052,
+  "section": "sistem"
+ },
+ {
+  "text": "tetap",
+  "start": 40.053,
+  "end": 40.612,
+  "section": "sistem"
+ },
+ {
+  "text": "jalan",
+  "start": 40.613,
+  "end": 40.972,
+  "section": "sistem"
+ },
+ {
+  "text": "macam",
+  "start": 40.973,
+  "end": 41.252,
+  "section": "sistem"
+ },
+ {
+  "text": "biasa.",
+  "start": 41.253,
+  "end": 41.732,
+  "section": "sistem"
+ },
+ {
+  "text": "Tetap",
+  "start": 41.9,
+  "end": 42.0,
+  "section": "sistem"
+ },
+ {
+  "text": "ada",
+  "start": 42.007,
+  "end": 42.206,
+  "section": "sistem"
+ },
+ {
+  "text": "pendapatan",
+  "start": 42.207,
+  "end": 42.726,
+  "section": "sistem"
+ },
+ {
+  "text": "pasif.",
+  "start": 42.727,
+  "end": 42.986,
+  "section": "sistem"
+ }
 ]
