@@ -1,11 +1,5 @@
 [
 {
-"text": "Okey",
-"start": 0,
-"end": 0.05,
-"section": "hook"
-},
-{
 "text": "dulu",
 "start": 0.04,
 "end": 0.26,
@@ -54,7 +48,7 @@
 "section": "hook"
 },
 {
-"text": "pandikan",
+"text": "bandingkan",
 "start": 2.64,
 "end": 3.14,
 "section": "hook"
@@ -144,7 +138,7 @@
 "section": "buat"
 },
 {
-"text": "memang-memang",
+"text": "memang",
 "start": 7.1,
 "end": 7.6,
 "section": "buat"
@@ -192,12 +186,6 @@
 "section": "buat"
 },
 {
-"text": "Okey",
-"start": 9.36,
-"end": 9.54,
-"section": "buat"
-},
-{
 "text": "sampai",
 "start": 9.54,
 "end": 9.64,
@@ -222,8 +210,14 @@
 "section": "buat"
 },
 {
-"text": "Saya",
+"text": "sebab",
 "start": 12.18,
+"end": 12.245,
+"section": "buat"
+},
+{
+"text": "saya",
+"start": 12.245,
 "end": 12.3,
 "section": "buat"
 },
@@ -300,14 +294,14 @@
 "section": "buat"
 },
 {
-"text": "tak",
+"text": "letak",
 "start": 16.34,
-"end": 16.54,
+"end": 16.49,
 "section": "buat"
 },
 {
-"text": "ada",
-"start": 16.54,
+"text": "dalam",
+"start": 16.49,
 "end": 16.64,
 "section": "buat"
 },
@@ -462,7 +456,7 @@
 "section": "cabar"
 },
 {
-"text": "hampir",
+"text": "habis",
 "start": 26.16,
 "end": 26.4,
 "section": "cabar"
@@ -474,8 +468,14 @@
 "section": "cabar"
 },
 {
-"text": "Terpuluh",
+"text": "Dah",
 "start": 26.84,
+"end": 27.06,
+"section": "hasil"
+},
+{
+"text": "dua",
+"start": 27.06,
 "end": 27.28,
 "section": "hasil"
 },
@@ -504,8 +504,14 @@
 "section": "hasil"
 },
 {
-"text": "RM5,",
+"text": "5",
 "start": 28.36,
+"end": 28.45,
+"section": "hasil"
+},
+{
+"text": "gram,",
+"start": 28.45,
 "end": 28.72,
 "section": "hasil"
 },
