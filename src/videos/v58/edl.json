@@ -1,6 +1,6 @@
 {
  "fps": 30,
- "durationInFrames": 1518,
+ "durationInFrames": 1503,
  "clips": [
   {
    "section": "hook",
@@ -53,7 +53,7 @@
   {
    "section": "banding",
    "srcFrom": 2792,
-   "durationInFrames": 371,
+   "durationInFrames": 356,
    "outFrom": 1147
   }
  ],
@@ -781,7 +781,7 @@
   {
    "text": "%",
    "start": 49.847,
-   "end": 50.6,
+   "end": 50.1,
    "section": "banding"
   }
  ]
