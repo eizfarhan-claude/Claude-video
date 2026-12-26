@@ -30,6 +30,8 @@ export type VideoDef = {
   introBlur?: boolean;
   /** extra zoom of the whole picture during the intro focus, e.g. 0.1 (anchored at the top of the head) */
   introZoom?: number;
+  /** px the picture moves down during the intro zoom when the head touches the title card (keep ≤ introZoom × 518, else the top edge shows) */
+  introShift?: number;
   /** owner's standard since v37: no base zoom / drift (TikTok zooms in itself) — only the punch-ins on key words */
   softZoom?: boolean;
 };
@@ -65,7 +67,7 @@ const ClipVideo: React.FC<{def: VideoDef; clip: Clip; idx: number; hq: boolean; 
   // intro zoom: picture and outlined cut-out together, anchored at the top of the head so it stays under the title
   const introZoom = noZoom ? 1 : 1 + (def.introZoom ?? (blur ? 0 : 0.13)) * focusK;
   return (
-    <AbsoluteFill style={{transform: `scale(${introZoom}) scale(${noZoom ? 1 : Math.min(1.16, base + drift + punch)})`, transformOrigin: introZoom > 1 ? '50% 27%' : '50% 36%', filter: def.bright && def.bright !== 1 ? `brightness(${def.bright})` : undefined}}>
+    <AbsoluteFill style={{transform: `translateY(${noZoom ? 0 : (def.introShift ?? 0) * focusK}px) scale(${introZoom}) scale(${noZoom ? 1 : Math.min(1.16, base + drift + punch)})`, transformOrigin: introZoom > 1 ? '50% 27%' : '50% 36%', filter: def.bright && def.bright !== 1 ? `brightness(${def.bright})` : undefined}}>
       <OffthreadVideo src={staticFile(`${def.id}/source/${hq ? 'video_4k' : 'video'}.mp4`)} startFrom={clip.srcFrom} muted style={{width: '100%', height: '100%'}} />
       {focusK > 0.001 && (
         <>
