@@ -28,6 +28,8 @@ export type VideoDef = {
   outline?: boolean;
   /** false = intro focus WITHOUT the blurred background: the whole picture zooms in smoothly instead (owner's v53 test) */
   introBlur?: boolean;
+  /** extra zoom of the whole picture during the intro focus, e.g. 0.1 (anchored at the top of the head) */
+  introZoom?: number;
   /** owner's standard since v37: no base zoom / drift (TikTok zooms in itself) — only the punch-ins on key words */
   softZoom?: boolean;
 };
@@ -60,8 +62,8 @@ const ClipVideo: React.FC<{def: VideoDef; clip: Clip; idx: number; hq: boolean; 
     ? interpolate(g, [0, 8, focusEnd - 10, focusEnd], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.inOut(Easing.cubic)})
     : 0;
   const blur = def.introBlur !== false;
-  // no-blur intro: zoom the picture and the outlined cut-out together, anchored at the top of the head so it stays under the title
-  const introZoom = blur || noZoom ? 1 : 1 + 0.13 * focusK;
+  // intro zoom: picture and outlined cut-out together, anchored at the top of the head so it stays under the title
+  const introZoom = noZoom ? 1 : 1 + (def.introZoom ?? (blur ? 0 : 0.13)) * focusK;
   return (
     <AbsoluteFill style={{transform: `scale(${introZoom}) scale(${noZoom ? 1 : Math.min(1.16, base + drift + punch)})`, transformOrigin: introZoom > 1 ? '50% 27%' : '50% 36%', filter: def.bright && def.bright !== 1 ? `brightness(${def.bright})` : undefined}}>
       <OffthreadVideo src={staticFile(`${def.id}/source/${hq ? 'video_4k' : 'video'}.mp4`)} startFrom={clip.srcFrom} muted style={{width: '100%', height: '100%'}} />
@@ -72,7 +74,7 @@ const ClipVideo: React.FC<{def: VideoDef; clip: Clip; idx: number; hq: boolean; 
           </AbsoluteFill>}
           {/* min(): the dissolving-out copy runs past the clip end, where no cut-out exists — hold its last one (without focus
               the sharp background flashed for 5 frames at every cut inside the hook, v56 4.4s) */}
-          <Img src={staticFile(`${def.id}/fg/${clip.srcFrom + Math.min(frame, clip.durationInFrames - 1)}.webp`)} style={{position: 'absolute', inset: 0, width: '100%', height: '100%', transform: `scale(${blur ? 1 + 0.07 * focusK : 1})`, transformOrigin: '50% 40%', filter: `${def.outline ? outlineFilter(focusK) : ''}drop-shadow(0 20px 40px rgba(0,0,0,${(blur ? 0.55 : 0.35) * focusK}))`}} />
+          <Img src={staticFile(`${def.id}/fg/${clip.srcFrom + Math.min(frame, clip.durationInFrames - 1)}.webp`)} style={{position: 'absolute', inset: 0, width: '100%', height: '100%', transform: `scale(${blur ? 1 + 0.07 * focusK : 1})`, transformOrigin: def.introZoom ? '50% 27%' : '50% 40%', filter: `${def.outline ? outlineFilter(focusK) : ''}drop-shadow(0 20px 40px rgba(0,0,0,${(blur ? 0.55 : 0.35) * focusK}))`}} />
         </>
       )}
     </AbsoluteFill>

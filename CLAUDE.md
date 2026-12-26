@@ -15,6 +15,8 @@ For every face-to-camera ("tunjuk muka") video follow `.claude/skills/edit-video
 - **Animated hook title intro** from frame 0: `TitleIntro` + `IntroFlash` (`src/engine/kit2.tsx`), soft intro SFX
   (whoosh_impact .26, tech_slide .12, zoom_impact .18, impact_deep .13, sparkle .12), and **intro focus**
   (`focus: {to: E('hook') + 0.15}` in the VideoDef → background blurs, speaker cut-out pushed forward).
+  Owner's chosen look since the seminar batch: glowing **outline around the speaker + blur + zoom in** (`outline: true, introZoom: 0.1`,
+  masks cleaned with `scripts/clean-cutout.py <id>` after `cutout-focus.py`).
   Split the config so `hook` is only the first hook sentence (~4–6 s); run `python3 scripts/cutout-focus.py <id>`
   after the EDL/captions are final (a missing cut-out frame fails the render). See `.claude/skills/title-intro`.
 - **Covers with every final**: Style B (approved template image: `.claude/skills/cover/reference-style-b.png`) in `src/covers.tsx` (`COVERS`, stills `cover-tt-<id>` 1080×1920 and

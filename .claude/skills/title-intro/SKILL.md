@@ -54,3 +54,10 @@ glow pulse and a diagonal shine sweep, gentle float; sits in the top band above 
 Render stills at frames ~2, 8, 14, 22, 60 and the hook end (`npx remotion still <Comp> out.png --frame=N --scale=0.4`):
 title readable, not touching the head, background blurred, edges of hair/glasses clean, focus released before the
 next section's first card.
+
+## Outline + blur + zoom in (owner's chosen style, Dis 2026 seminar batch)
+Owner compared: outline + blur / outline without blur / **outline + blur + zoom in → chosen**. In the VideoDef:
+`outline: true, introZoom: 0.1` (already the default in `quickDef`). White line + gold glow follows the speaker, the whole
+picture zooms 10 % anchored at the top of the head, everything eases back when the hook ends.
+The line exposes dirty masks: after `cutout-focus.py <id>` ALWAYS run `python3 scripts/clean-cutout.py <id>` (keeps only the
+body), then look at 3–4 stills inside the hook.
