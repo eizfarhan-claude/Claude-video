@@ -1,6 +1,6 @@
 {
  "fps": 30,
- "durationInFrames": 1805,
+ "durationInFrames": 1774,
  "clips": [
   {
    "section": "hook",
@@ -119,26 +119,26 @@
   {
    "section": "ibu",
    "srcFrom": 3676,
-   "durationInFrames": 71,
+   "durationInFrames": 48,
    "outFrom": 1493
   },
   {
    "section": "ibu",
    "srcFrom": 3752,
    "durationInFrames": 126,
-   "outFrom": 1564
+   "outFrom": 1541
   },
   {
    "section": "ibu",
    "srcFrom": 3885,
    "durationInFrames": 78,
-   "outFrom": 1690
+   "outFrom": 1667
   },
   {
    "section": "ibu",
-   "srcFrom": 3967,
-   "durationInFrames": 37,
-   "outFrom": 1768
+   "srcFrom": 3975,
+   "durationInFrames": 29,
+   "outFrom": 1745
   }
  ],
  "words": [
@@ -1020,146 +1020,146 @@
   },
   {
    "text": "bisnes",
-   "start": 51.873,
-   "end": 52.133,
+   "start": 51.367,
+   "end": 51.54,
    "section": "ibu"
   },
   {
    "text": "dia",
-   "start": 52.307,
-   "end": 52.527,
+   "start": 51.54,
+   "end": 51.76,
    "section": "ibu"
   },
   {
    "text": "sentiasa",
-   "start": 52.527,
-   "end": 52.727,
+   "start": 51.76,
+   "end": 51.96,
    "section": "ibu"
   },
   {
    "text": "berkembang,",
-   "start": 52.727,
-   "end": 53.167,
+   "start": 51.96,
+   "end": 52.4,
    "section": "ibu"
   },
   {
    "text": "sentiasa",
-   "start": 53.207,
-   "end": 53.587,
+   "start": 52.44,
+   "end": 52.82,
    "section": "ibu"
   },
   {
    "text": "naik",
-   "start": 53.587,
-   "end": 53.987,
+   "start": 52.82,
+   "end": 53.22,
    "section": "ibu"
   },
   {
    "text": "dan",
-   "start": 53.987,
-   "end": 54.687,
+   "start": 53.22,
+   "end": 53.92,
    "section": "ibu"
   },
   {
    "text": "income",
-   "start": 54.687,
-   "end": 54.907,
+   "start": 53.92,
+   "end": 54.14,
    "section": "ibu"
   },
   {
    "text": "dia",
-   "start": 54.907,
-   "end": 55.067,
+   "start": 54.14,
+   "end": 54.3,
    "section": "ibu"
   },
   {
    "text": "sentiasa",
-   "start": 55.067,
-   "end": 55.207,
+   "start": 54.3,
+   "end": 54.44,
    "section": "ibu"
   },
   {
    "text": "besar",
-   "start": 55.207,
-   "end": 55.507,
+   "start": 54.44,
+   "end": 54.74,
    "section": "ibu"
   },
   {
    "text": "dan",
-   "start": 55.507,
-   "end": 55.667,
+   "start": 54.74,
+   "end": 54.9,
    "section": "ibu"
   },
   {
    "text": "income",
-   "start": 55.667,
-   "end": 55.887,
+   "start": 54.9,
+   "end": 55.12,
    "section": "ibu"
   },
   {
    "text": "ini",
-   "start": 55.887,
-   "end": 56.127,
+   "start": 55.12,
+   "end": 55.36,
    "section": "ibu"
   },
   {
    "text": "dapat",
-   "start": 56.127,
-   "end": 56.333,
+   "start": 55.36,
+   "end": 55.567,
    "section": "ibu"
   },
   {
    "text": "kepada",
-   "start": 56.493,
-   "end": 56.853,
+   "start": 55.727,
+   "end": 56.087,
    "section": "ibu"
   },
   {
    "text": "ibunya",
-   "start": 56.853,
-   "end": 57.753,
+   "start": 56.087,
+   "end": 56.987,
    "section": "ibu"
   },
   {
    "text": "setiap",
-   "start": 57.753,
-   "end": 58.373,
+   "start": 56.987,
+   "end": 57.607,
    "section": "ibu"
   },
   {
    "text": "bulan",
-   "start": 58.373,
-   "end": 58.673,
+   "start": 57.607,
+   "end": 57.907,
    "section": "ibu"
   },
   {
    "text": "Sampailah",
-   "start": 59.0,
-   "end": 59.64,
+   "start": 58.167,
+   "end": 58.607,
    "section": "ibu"
   },
   {
    "text": "ke",
-   "start": 59.64,
-   "end": 59.74,
+   "start": 58.607,
+   "end": 58.707,
    "section": "ibu"
   },
   {
    "text": "hari",
-   "start": 59.74,
-   "end": 59.86,
+   "start": 58.707,
+   "end": 58.827,
    "section": "ibu"
   },
   {
    "text": "ni",
-   "start": 59.86,
-   "end": 60.06,
+   "start": 58.827,
+   "end": 59.027,
    "section": "ibu"
   },
   {
    "text": "Dan",
-   "start": 60.06,
-   "end": 60.167,
+   "start": 59.027,
+   "end": 59.133,
    "section": "ibu"
   }
  ]
