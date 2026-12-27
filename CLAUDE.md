@@ -73,3 +73,18 @@ Owner's timestamps ("0.58", "1.01") are m.ss on the delivered video = output sec
 - Owner paused the preview re-render: previews in the Video Editor have NO watermark on purpose. The yellow watermark
   "Seminar Kaya Dengan Emas, Temerloh" is already in the code (`quickDef` default) and **must be visible in every final**.
 - No small disclaimer line in v64–v67. Render finals only when the owner says so (approve in the app or "render").
+
+## Pending review round, 27 Dis 2026 (v39, v40, v43–v49, v52) — BLOCKED on raw files
+All Drive raws of these 10 and the 5 dinar/bar B-roll clips return 404 (not in Trash either); only IMG_9623 is left.
+Owner must re-share IMG_9544, 9546, 9548, 9549, 9552, 9553, 9555, 9560 and the raws of v39 "Dana Kahwin" and v40 "Dana Umrah".
+Owner comments live in the Video Editor jobs (`review`). Draft plan, times = seconds on the current preview (Whisper, confirm by ear):
+- v39: 0.39 tighten the pause around "Yang kedua" (38.2); drop "Kalau setahun … 2 dinar" (46.1–53.6); 1.03 double "dan" (62.8–63.6); 1.10 smooth join before "Ditambah pula" (71.2).
+- v40: LULUS → final + covers + caption, no edit.
+- v43: 0.11 "2027" unclear (clip end, raw 13.92); drop every B-roll showing #PG_Liya.
+- v44: drop B-roll showing #PG_Liya.
+- v45: longer B-roll; 1.00 delay before "Jadi bila dah cukup gram" (59.5–60.5).
+- v46: drop the wrong "5 dinar" B-roll (coins_turn or dinar_cards: look at the clip).
+- v47: 0.18 pause before "hasil daripada" (18.5–19.4); 0.48 repeated line around "Yang kedua, jangan raikan…"; 0.55 double "anda" at join 54.3; 1.03 awkward sound at join 63.1 before "Reinvest".
+- v48: drop "Jadi apa yang kita nak buat?" (8.4–10.1).
+- v49: 0.11 pause before "Sebenarnya"; 0.29 start at "majoriti feedback", drop "Ramai dan"; 1.13 pause before "Dan saya yakin"; 1.20 use the fuller "berbanding simpan dalam bentuk simpanan duit" (raw 112.8–115.2).
+- v52: last line hangs → end on "guide step by step" (raw ~102.9), drop "Mulakan tabungan, terus dapat emas fizikal".

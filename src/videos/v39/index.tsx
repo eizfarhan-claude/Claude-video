@@ -26,7 +26,6 @@ const M = {
   setahun: S('setahun'),
   g12: at('setahun', '12'),
   d2: at('setahun', '2'),
-  d4: at('setahun', '4'),
   lima: S('lima'),
   l10: at('lima', '10'),
   p10: at('lima', '10', 1),
@@ -64,10 +63,7 @@ const ITEMS: GItem[] = [
     <StepCard dur={d} n={2} total={2} title="Konsisten 2 gram sebulan" sub="lelaki 1 gram · perempuan 1 gram" subAt={r(M.lelaki)} />
   )},
   {from: M.setahun + 0.05, to: E('setahun') + 0.15, render: (d, r) => (
-    <Choices dur={d} items={[
-      {top: 'Setahun · seorang', main: '2 DINAR', sub: 'sekitar 12 gram', at: r(M.d2)},
-      {top: 'Setahun · berdua', main: '4 DINAR', at: r(M.d4), good: true},
-    ]} />
+    <TitleCard dur={d} icon={<IconCoin size={80} />} label="Setahun simpan sekitar 12 gram seorang" title="2 DINAR SEORANG" size={60} />
   )},
   {from: M.lima + 0.05, to: M.dana - 0.1, render: (d, r) => (
     <Choices dur={d} items={[
@@ -109,7 +105,6 @@ const SFX: Sfx[] = [
   {t: M.kedua - 0.1, f: 'whoosh_small', v: 0.3},
   {t: M.setahun + 0.05, f: 'whoosh_pop', v: 0.36},
   {t: M.d2, f: 'pop_msg', v: 0.28},
-  {t: M.d4, f: 'pop_msg', v: 0.28},
   {t: M.lima + 0.05, f: 'whoosh_pop', v: 0.36},
   {t: M.l10, f: 'pop_msg', v: 0.28},
   {t: M.p10, f: 'pop_msg', v: 0.28},
@@ -132,11 +127,12 @@ const Overlays: React.FC<{hq: boolean}> = () => (
 
 export const v39: VideoDef = {
   id: 'v39', tl, Overlays, sfx: SFX,
-  punches: [M.dua0, M.pasangan, M.d4, M.l10, M.tanpa, M.pct, M.lebih],
+  punches: [M.dua0, M.pasangan, M.d2, M.l10, M.tanpa, M.pct, M.lebih],
   zoom: {hook: [1.0]},
   music: {file: 'bgm.mp3', startAt: 60, gain: 0.5},
   focus: {to: E('hook') + 0.15},
   smooth: 5,
+  audioTail: false,
   softZoom: true,
 };
 export const DanaKahwinDinar: React.FC<EditProps> = (p) => <Edit def={v39} {...p} />;
