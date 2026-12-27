@@ -61,6 +61,9 @@ Owner compared: outline + blur / outline without blur / **outline + blur + zoom 
 picture zooms 10 % anchored at the top of the head, everything eases back when the hook ends.
 The line exposes dirty masks: after `cutout-focus.py <id>` ALWAYS run `python3 scripts/clean-cutout.py <id>` (keeps only the
 body), then look at 3–4 stills inside the hook.
+Face-to-camera (home studio, v39): `clean-cutout.py --no-table --fresh <id>` — in no-table mode the seminar "pink packet"
+filter is off (it deleted his bright palm) and small body pockets low in the frame are filled (outlined holes by the wrist).
+Head touching the title card → `introShift: 48`.
 
 ## Seminar style (approved for v53–v67)
 - Outline + blur + zoom in, with the **table + laptop cut out together with the body** (no floating torso):
