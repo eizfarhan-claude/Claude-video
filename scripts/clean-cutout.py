@@ -10,6 +10,7 @@ TABLE = np.float32([(270, 1500), (329, 1064), (341, 1036), (374, 1031), (378, 10
 el = lambda n: cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (n, n))
 wall = lambda m: m[1] > 118 and m[1] > m[0] + 3   # BGR mean of a hole: bright and G > B = wall seen through the arm
 args = [a for a in sys.argv[1:] if a[0] != '-']; table = '--no-table' not in sys.argv
+ground = next((int(a.split('=')[1]) for a in sys.argv if a.startswith('--ground=')), 0)   # y just under the shoulders: below it everything under the body/arms/cards is filled to the bottom edge (no pockets, v52)
 ref = cv2.resize(cv2.imread('data/seminar/table_ref.png'), None, fx=Z / 2, fy=Z / 2, interpolation=cv2.INTER_AREA) if table else None
 for v in args:
     d, raw = f'public/{v}/fg', f'raw/fg/{v}'
@@ -66,5 +67,6 @@ for v in args:
                 x, y, w, h, a = st[c]
                 if (a < 40000 and x > 0 and y > 0 and x + w < 1080) or (a < 60000 and y > 1500 and y + h == 1920):
                     s = np.maximum(s, cv2.GaussianBlur(cv2.dilate((lab == c).astype(np.uint8), el(9)).astype(np.float32), (0, 0), 1.2))
+        if ground: s[ground:] = cv2.GaussianBlur(np.maximum.accumulate(s[ground:], axis=0).astype(np.float32), (0, 0), 1.2)
         im = cv2.imdecode(I[i], 1); cv2.imwrite(f'{d}/{n}.webp', np.dstack([im, (s * 255).astype(np.uint8)]), [cv2.IMWRITE_WEBP_QUALITY, 92])
     print(v, len(num), 'cut-outs cleaned')
