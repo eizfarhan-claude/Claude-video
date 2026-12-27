@@ -23,7 +23,7 @@ HARD = set()
 def _edge(v):
     if isinstance(v, str) and v.endswith("!"):
         HARD.add(round(float(v[:-1]), 3)); return float(v[:-1])
-    return v
+    return float(v)
 RANGES = [(r[0], _edge(r[1]), _edge(r[2])) for r in cfg["ranges"]]
 CUTS = [tuple(c) for c in cfg.get("cuts", [])]
 FIX = cfg.get("fix", {})
@@ -36,7 +36,7 @@ DROP = {(round(s, 2), w) for s, w in cfg.get("drop", [])}
 #   - a START never clips an onset: if inside speech, move back to the preceding silence;
 #     if in silence, push it forward to first speech - PAD_IN (no delay before the first word).
 # Internal pauses longer than MAX_GAP are squeezed to PAD_OUT + PAD_IN.
-SIL_DB = -50.0
+SIL_DB = cfg.get("sil_db", -50.0)  # noisy rooms: per-video override (silence floor + ~4 dB)
 FR = 0.02
 PAD_IN, PAD_OUT = cfg.get("pad_in", 0.10), cfg.get("pad_out", 0.14)  # per-video override: longer tail = softer sentence endings
 MAX_GAP = cfg.get("max_gap", 0.40)  # per-video: owner v39/v40 "cutting terlalu rapat" -> keep natural pauses up to this

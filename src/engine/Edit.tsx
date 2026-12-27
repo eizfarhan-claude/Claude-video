@@ -24,14 +24,30 @@ export type VideoDef = {
   audioTail?: boolean;
   /** longer video dissolve (frames) into the first clip of these sections — big pose jumps (v39 1.10 "transition tak smooth") */
   smoothInto?: Record<string, number>;
+  /** brightness lift for dark footage (seminar rooms), applied to picture only, not graphics. 1 = off */
+  bright?: number;
+  /** glowing line around the speaker cut-out during the intro focus (owner asked, v53 sample) */
+  outline?: boolean;
+  /** false = intro focus WITHOUT the blurred background: the whole picture zooms in smoothly instead (owner's v53 test) */
+  introBlur?: boolean;
+  /** extra zoom of the whole picture during the intro focus, e.g. 0.1 (anchored at the top of the head) */
+  introZoom?: number;
+  /** px the picture moves down during the intro zoom when the head touches the title card (keep ≤ introZoom × 518, else the top edge shows) */
+  introShift?: number;
   /** owner's standard since v37: no base zoom / drift (TikTok zooms in itself) — only the punch-ins on key words */
   softZoom?: boolean;
 };
 
 export type EditProps = {preview: boolean; showSafeZones: boolean; hq?: boolean; /** comparison stills: camera without zoom/punch-ins */ noZoom?: boolean};
 
+/** white line (4 chained shadows = an even ~5 px dilation of the cut-out) + soft gold glow; grows in and out with the focus */
+const outlineFilter = (k: number) => {
+  const w = 5 * k;
+  return `drop-shadow(${w}px 0 0 #fff) drop-shadow(${-w}px 0 0 #fff) drop-shadow(0 ${w}px 0 #fff) drop-shadow(0 ${-w}px 0 #fff) drop-shadow(0 0 ${16 * k}px rgba(245,200,76,${0.95 * k})) `;
+};
+
 /* camera: per-cut zoom + punch-ins. Origin on the face, max 1.16 → face never cropped/covered. */
-const ClipVideo: React.FC<{def: VideoDef; clip: Clip; idx: number; hq: boolean; noFocus?: boolean; noZoom?: boolean}> = ({def, clip, idx, hq, noFocus, noZoom}) => {
+const ClipVideo: React.FC<{def: VideoDef; clip: Clip; idx: number; hq: boolean; noZoom?: boolean}> = ({def, clip, idx, hq, noZoom}) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
   const clips = def.tl.edl.clips;
@@ -45,19 +61,24 @@ const ClipVideo: React.FC<{def: VideoDef; clip: Clip; idx: number; hq: boolean; 
     const s = spring({frame: g - p, fps, config: {damping: 9, stiffness: 160, mass: 0.6}});
     return acc + 0.06 * s * interpolate(g - p, [18, 40], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
   }, 0);
-  const focusEnd = def.focus && !noFocus ? sec(def.focus.to) : -1;
+  const focusEnd = def.focus ? sec(def.focus.to) : -1;
   const focusK = g < focusEnd
     ? interpolate(g, [0, 8, focusEnd - 10, focusEnd], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.inOut(Easing.cubic)})
     : 0;
+  const blur = def.introBlur !== false;
+  // intro zoom: picture and outlined cut-out together, anchored at the top of the head so it stays under the title
+  const introZoom = noZoom ? 1 : 1 + (def.introZoom ?? (blur ? 0 : 0.13)) * focusK;
   return (
-    <AbsoluteFill style={{transform: `scale(${noZoom ? 1 : Math.min(1.16, base + drift + punch)})`, transformOrigin: '50% 36%'}}>
+    <AbsoluteFill style={{transform: `translateY(${noZoom ? 0 : (def.introShift ?? 0) * focusK}px) scale(${introZoom}) scale(${noZoom ? 1 : Math.min(1.16, base + drift + punch)})`, transformOrigin: introZoom > 1 ? '50% 27%' : '50% 36%', filter: def.bright && def.bright !== 1 ? `brightness(${def.bright})` : undefined}}>
       <OffthreadVideo src={staticFile(`${def.id}/source/${hq ? 'video_4k' : 'video'}.mp4`)} startFrom={clip.srcFrom} muted style={{width: '100%', height: '100%'}} />
       {focusK > 0.001 && (
         <>
-          <AbsoluteFill style={{opacity: focusK}}>
+          {blur && <AbsoluteFill style={{opacity: focusK}}>
             <OffthreadVideo src={staticFile(`${def.id}/source/video.mp4`)} startFrom={clip.srcFrom} muted style={{width: '100%', height: '100%', filter: 'blur(18px) brightness(0.62) saturate(1.15)', transform: 'scale(1.06)'}} />
-          </AbsoluteFill>
-          <Img src={staticFile(`${def.id}/fg/${clip.srcFrom + frame}.webp`)} style={{position: 'absolute', inset: 0, width: '100%', height: '100%', transform: `scale(${1 + 0.07 * focusK})`, transformOrigin: '50% 40%', filter: `drop-shadow(0 20px 40px rgba(0,0,0,${0.55 * focusK}))`}} />
+          </AbsoluteFill>}
+          {/* min(): the dissolving-out copy runs past the clip end, where no cut-out exists — hold its last one (without focus
+              the sharp background flashed for 5 frames at every cut inside the hook, v56 4.4s) */}
+          <Img src={staticFile(`${def.id}/fg/${clip.srcFrom + Math.min(frame, clip.durationInFrames - 1)}.webp`)} style={{position: 'absolute', inset: 0, width: '100%', height: '100%', transform: `scale(${blur ? 1 + 0.07 * focusK : 1})`, transformOrigin: def.introZoom ? '50% 27%' : '50% 40%', filter: `${def.outline ? outlineFilter(focusK) : ''}drop-shadow(0 20px 40px rgba(0,0,0,${(blur ? 0.55 : 0.35) * focusK}))`}} />
         </>
       )}
     </AbsoluteFill>
@@ -127,7 +148,7 @@ export const Edit: React.FC<EditProps & {def: VideoDef}> = ({def, preview, showS
               <AbsoluteFill style={{opacity: 1}}>
                 <Sequence from={-clips[i - 1].durationInFrames} layout="none">
                   <XfadeLayer frames={xf} offset={clips[i - 1].durationInFrames}>
-                    <ClipVideo def={def} clip={clips[i - 1]} idx={i - 1} hq={hq} noFocus noZoom={noZoom} />
+                    <ClipVideo def={def} clip={clips[i - 1]} idx={i - 1} hq={hq} noZoom={noZoom} />
                   </XfadeLayer>
                 </Sequence>
               </AbsoluteFill>

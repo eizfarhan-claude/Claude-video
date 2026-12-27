@@ -31,6 +31,33 @@ import {Simpanan500, v37} from './videos/v37';
 import {DinarRM2500, v38} from './videos/v38';
 import {DanaKahwinDinar, v39} from './videos/v39';
 import {DanaUmrahDinar, v40} from './videos/v40';
+import {KahwinSimpanDuit, v41} from './videos/v41';
+import {HadiahEbookPercuma, v42} from './videos/v42';
+import {SeribuLimaDinar, v43} from './videos/v43';
+import {SepuluhRibuDuaTahun, v44} from './videos/v44';
+import {PetakBulat, v45} from './videos/v45';
+import {SatuDinarLimaBulan, v46} from './videos/v46';
+import {DividenAsbTertinggi, v47} from './videos/v47';
+import {DapatDividenAsb, v48} from './videos/v48';
+import {SimpanSikitSikit, v49} from './videos/v49';
+import {LimaMatlamat, v50} from './videos/v50';
+import {CaraCepatLimaDinar, v51} from './videos/v51';
+import {DividenSepuluhRibu, v52} from './videos/v52';
+import {KayaVsMewah, v53} from './videos/v53';
+import {GajiHabis, v54} from './videos/v54';
+import {EmasJatuh30, v55} from './videos/v55';
+import {EmpatTipsTenang, v56} from './videos/v56';
+import {DompetEmas, v57} from './videos/v57';
+import {InflasiSejuta, v58} from './videos/v58';
+import {SatuDinarKambing, v59} from './videos/v59';
+import {KahwinDenganEmas, v60} from './videos/v60';
+import {TugasDealer, v61} from './videos/v61';
+import {TelefonHarta, v62} from './videos/v62';
+import {MakinSeniorSibuk, v63} from './videos/v63';
+import {BisnesDiwarisi, v64} from './videos/v64';
+import {FormulaSeribu, v65} from './videos/v65';
+import {TestimoniIncome, v66} from './videos/v66';
+import {KisahTuanMudaRahman, v67} from './videos/v67';
 
 const defaults: EditProps = {preview: false, showSafeZones: false, hq: false};
 const common = {width: 1080, height: 1920, fps: 30, defaultProps: defaults};
@@ -67,5 +94,32 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="DinarRM2500" component={DinarRM2500} durationInFrames={v38.tl.total} {...common} />
     <Composition id="DanaKahwinDinar" component={DanaKahwinDinar} durationInFrames={v39.tl.total} {...common} />
     <Composition id="DanaUmrahDinar" component={DanaUmrahDinar} durationInFrames={v40.tl.total} {...common} />
+    <Composition id="KahwinSimpanDuit" component={KahwinSimpanDuit} durationInFrames={v41.tl.total} {...common} />
+    <Composition id="HadiahEbookPercuma" component={HadiahEbookPercuma} durationInFrames={v42.tl.total} {...common} />
+    <Composition id="SeribuLimaDinar" component={SeribuLimaDinar} durationInFrames={v43.tl.total} {...common} />
+    <Composition id="SepuluhRibuDuaTahun" component={SepuluhRibuDuaTahun} durationInFrames={v44.tl.total} {...common} />
+    <Composition id="PetakBulat" component={PetakBulat} durationInFrames={v45.tl.total} {...common} />
+    <Composition id="SatuDinarLimaBulan" component={SatuDinarLimaBulan} durationInFrames={v46.tl.total} {...common} />
+    <Composition id="DividenAsbTertinggi" component={DividenAsbTertinggi} durationInFrames={v47.tl.total} {...common} />
+    <Composition id="DapatDividenAsb" component={DapatDividenAsb} durationInFrames={v48.tl.total} {...common} />
+    <Composition id="SimpanSikitSikit" component={SimpanSikitSikit} durationInFrames={v49.tl.total} {...common} />
+    <Composition id="LimaMatlamat" component={LimaMatlamat} durationInFrames={v50.tl.total} {...common} />
+    <Composition id="CaraCepatLimaDinar" component={CaraCepatLimaDinar} durationInFrames={v51.tl.total} {...common} />
+    <Composition id="DividenSepuluhRibu" component={DividenSepuluhRibu} durationInFrames={v52.tl.total} {...common} />
+    <Composition id="KayaVsMewah" component={KayaVsMewah} durationInFrames={v53.tl.total} {...common} />
+    <Composition id="GajiHabis" component={GajiHabis} durationInFrames={v54.tl.total} {...common} />
+    <Composition id="EmasJatuh30" component={EmasJatuh30} durationInFrames={v55.tl.total} {...common} />
+    <Composition id="EmpatTipsTenang" component={EmpatTipsTenang} durationInFrames={v56.tl.total} {...common} />
+    <Composition id="DompetEmas" component={DompetEmas} durationInFrames={v57.tl.total} {...common} />
+    <Composition id="InflasiSejuta" component={InflasiSejuta} durationInFrames={v58.tl.total} {...common} />
+    <Composition id="SatuDinarKambing" component={SatuDinarKambing} durationInFrames={v59.tl.total} {...common} />
+    <Composition id="KahwinDenganEmas" component={KahwinDenganEmas} durationInFrames={v60.tl.total} {...common} />
+    <Composition id="TugasDealer" component={TugasDealer} durationInFrames={v61.tl.total} {...common} />
+    <Composition id="TelefonHarta" component={TelefonHarta} durationInFrames={v62.tl.total} {...common} />
+    <Composition id="MakinSeniorSibuk" component={MakinSeniorSibuk} durationInFrames={v63.tl.total} {...common} />
+    <Composition id="BisnesDiwarisi" component={BisnesDiwarisi} durationInFrames={v64.tl.total} {...common} />
+    <Composition id="FormulaSeribu" component={FormulaSeribu} durationInFrames={v65.tl.total} {...common} />
+    <Composition id="TestimoniIncome" component={TestimoniIncome} durationInFrames={v66.tl.total} {...common} />
+    <Composition id="KisahTuanMudaRahman" component={KisahTuanMudaRahman} durationInFrames={v67.tl.total} {...common} />
   </>
 );

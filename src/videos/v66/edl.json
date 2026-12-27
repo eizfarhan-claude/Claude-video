@@ -1,0 +1,878 @@
+{
+ "fps": 30,
+ "durationInFrames": 1327,
+ "clips": [
+  {
+   "section": "hook",
+   "srcFrom": 2277,
+   "durationInFrames": 100,
+   "outFrom": 0
+  },
+  {
+   "section": "saya",
+   "srcFrom": 419,
+   "durationInFrames": 38,
+   "outFrom": 100
+  },
+  {
+   "section": "saya",
+   "srcFrom": 492,
+   "durationInFrames": 77,
+   "outFrom": 138
+  },
+  {
+   "section": "saya",
+   "srcFrom": 773,
+   "durationInFrames": 217,
+   "outFrom": 215
+  },
+  {
+   "section": "suri",
+   "srcFrom": 1129,
+   "durationInFrames": 52,
+   "outFrom": 432
+  },
+  {
+   "section": "suri",
+   "srcFrom": 1204,
+   "durationInFrames": 145,
+   "outFrom": 484
+  },
+  {
+   "section": "cikgu",
+   "srcFrom": 1411,
+   "durationInFrames": 68,
+   "outFrom": 629
+  },
+  {
+   "section": "cikgu",
+   "srcFrom": 1518,
+   "durationInFrames": 79,
+   "outFrom": 697
+  },
+  {
+   "section": "cikgu",
+   "srcFrom": 1854,
+   "durationInFrames": 223,
+   "outFrom": 776
+  },
+  {
+   "section": "cikgu",
+   "srcFrom": 2097,
+   "durationInFrames": 46,
+   "outFrom": 999
+  },
+  {
+   "section": "nurse",
+   "srcFrom": 3443,
+   "durationInFrames": 35,
+   "outFrom": 1045
+  },
+  {
+   "section": "nurse",
+   "srcFrom": 3582,
+   "durationInFrames": 21,
+   "outFrom": 1080
+  },
+  {
+   "section": "nurse",
+   "srcFrom": 3693,
+   "durationInFrames": 31,
+   "outFrom": 1101
+  },
+  {
+   "section": "nurse",
+   "srcFrom": 4145,
+   "durationInFrames": 195,
+   "outFrom": 1132
+  }
+ ],
+ "words": [
+  {
+   "text": "Student",
+   "start": 0.0,
+   "end": 0.16,
+   "section": "hook"
+  },
+  {
+   "text": "kalau",
+   "start": 0.16,
+   "end": 0.42,
+   "section": "hook"
+  },
+  {
+   "text": "dapat",
+   "start": 0.42,
+   "end": 0.62,
+   "section": "hook"
+  },
+  {
+   "text": "income",
+   "start": 0.62,
+   "end": 1.1,
+   "section": "hook"
+  },
+  {
+   "text": "5",
+   "start": 1.1,
+   "end": 1.4,
+   "section": "hook"
+  },
+  {
+   "text": "hingga",
+   "start": 1.4,
+   "end": 1.58,
+   "section": "hook"
+  },
+  {
+   "text": "10,000,",
+   "start": 1.58,
+   "end": 2.06,
+   "section": "hook"
+  },
+  {
+   "text": "agak-agak",
+   "start": 2.06,
+   "end": 2.56,
+   "section": "hook"
+  },
+  {
+   "text": "nak",
+   "start": 2.56,
+   "end": 2.62,
+   "section": "hook"
+  },
+  {
+   "text": "kerja",
+   "start": 2.62,
+   "end": 2.96,
+   "section": "hook"
+  },
+  {
+   "text": "apa?",
+   "start": 2.96,
+   "end": 3.1,
+   "section": "hook"
+  },
+  {
+   "text": "saya",
+   "start": 3.333,
+   "end": 3.387,
+   "section": "saya"
+  },
+  {
+   "text": "ambil",
+   "start": 3.387,
+   "end": 3.627,
+   "section": "saya"
+  },
+  {
+   "text": "pada",
+   "start": 3.627,
+   "end": 3.727,
+   "section": "saya"
+  },
+  {
+   "text": "tahun",
+   "start": 3.727,
+   "end": 3.987,
+   "section": "saya"
+  },
+  {
+   "text": "2022",
+   "start": 3.987,
+   "end": 4.587,
+   "section": "saya"
+  },
+  {
+   "text": "lah,",
+   "start": 4.587,
+   "end": 4.6,
+   "section": "saya"
+  },
+  {
+   "text": "sekitar",
+   "start": 4.6,
+   "end": 5.18,
+   "section": "saya"
+  },
+  {
+   "text": "3",
+   "start": 5.18,
+   "end": 5.42,
+   "section": "saya"
+  },
+  {
+   "text": "harga,",
+   "start": 5.42,
+   "end": 5.88,
+   "section": "saya"
+  },
+  {
+   "text": "RM300.",
+   "start": 5.94,
+   "end": 6.5,
+   "section": "saya"
+  },
+  {
+   "text": "Apa",
+   "start": 7.167,
+   "end": 7.32,
+   "section": "saya"
+  },
+  {
+   "text": "yang",
+   "start": 7.32,
+   "end": 7.52,
+   "section": "saya"
+  },
+  {
+   "text": "kita",
+   "start": 7.52,
+   "end": 7.72,
+   "section": "saya"
+  },
+  {
+   "text": "dah",
+   "start": 7.72,
+   "end": 7.84,
+   "section": "saya"
+  },
+  {
+   "text": "predik",
+   "start": 7.84,
+   "end": 8.22,
+   "section": "saya"
+  },
+  {
+   "text": "all",
+   "start": 8.22,
+   "end": 8.44,
+   "section": "saya"
+  },
+  {
+   "text": "out",
+   "start": 8.44,
+   "end": 8.64,
+   "section": "saya"
+  },
+  {
+   "text": "dalam",
+   "start": 8.64,
+   "end": 8.86,
+   "section": "saya"
+  },
+  {
+   "text": "masa",
+   "start": 8.86,
+   "end": 9.06,
+   "section": "saya"
+  },
+  {
+   "text": "3",
+   "start": 9.06,
+   "end": 9.26,
+   "section": "saya"
+  },
+  {
+   "text": "tahun,",
+   "start": 9.26,
+   "end": 9.6,
+   "section": "saya"
+  },
+  {
+   "text": "kita",
+   "start": 9.68,
+   "end": 10.2,
+   "section": "saya"
+  },
+  {
+   "text": "akan",
+   "start": 10.2,
+   "end": 10.36,
+   "section": "saya"
+  },
+  {
+   "text": "dapat",
+   "start": 10.36,
+   "end": 10.64,
+   "section": "saya"
+  },
+  {
+   "text": "income",
+   "start": 10.64,
+   "end": 11.28,
+   "section": "saya"
+  },
+  {
+   "text": "sekitar",
+   "start": 11.28,
+   "end": 12.04,
+   "section": "saya"
+  },
+  {
+   "text": "RM5,000",
+   "start": 12.04,
+   "end": 12.64,
+   "section": "saya"
+  },
+  {
+   "text": "hingga",
+   "start": 12.64,
+   "end": 12.88,
+   "section": "saya"
+  },
+  {
+   "text": "RM10,000",
+   "start": 12.88,
+   "end": 13.68,
+   "section": "saya"
+  },
+  {
+   "text": "sebulan.",
+   "start": 13.68,
+   "end": 14.28,
+   "section": "saya"
+  },
+  {
+   "text": "So,",
+   "start": 14.4,
+   "end": 14.467,
+   "section": "suri"
+  },
+  {
+   "text": "rumah",
+   "start": 14.467,
+   "end": 14.647,
+   "section": "suri"
+  },
+  {
+   "text": "dapat",
+   "start": 14.647,
+   "end": 15.007,
+   "section": "suri"
+  },
+  {
+   "text": "income",
+   "start": 15.007,
+   "end": 15.307,
+   "section": "suri"
+  },
+  {
+   "text": "5",
+   "start": 15.307,
+   "end": 15.607,
+   "section": "suri"
+  },
+  {
+   "text": "akar.",
+   "start": 15.607,
+   "end": 15.987,
+   "section": "suri"
+  },
+  {
+   "text": "dua",
+   "start": 16.2,
+   "end": 16.34,
+   "section": "suri"
+  },
+  {
+   "text": "kat",
+   "start": 16.34,
+   "end": 16.52,
+   "section": "suri"
+  },
+  {
+   "text": "rumah,",
+   "start": 16.52,
+   "end": 16.7,
+   "section": "suri"
+  },
+  {
+   "text": "jaga",
+   "start": 16.86,
+   "end": 17.16,
+   "section": "suri"
+  },
+  {
+   "text": "anak",
+   "start": 17.16,
+   "end": 17.28,
+   "section": "suri"
+  },
+  {
+   "text": "tak",
+   "start": 17.28,
+   "end": 17.48,
+   "section": "suri"
+  },
+  {
+   "text": "perlu",
+   "start": 17.48,
+   "end": 17.66,
+   "section": "suri"
+  },
+  {
+   "text": "keluar",
+   "start": 17.66,
+   "end": 17.84,
+   "section": "suri"
+  },
+  {
+   "text": "rumah",
+   "start": 17.84,
+   "end": 18.04,
+   "section": "suri"
+  },
+  {
+   "text": "tapi",
+   "start": 18.04,
+   "end": 18.56,
+   "section": "suri"
+  },
+  {
+   "text": "income",
+   "start": 18.56,
+   "end": 18.84,
+   "section": "suri"
+  },
+  {
+   "text": "boleh",
+   "start": 18.84,
+   "end": 19.16,
+   "section": "suri"
+  },
+  {
+   "text": "capai",
+   "start": 19.16,
+   "end": 19.58,
+   "section": "suri"
+  },
+  {
+   "text": "lima",
+   "start": 19.58,
+   "end": 20.2,
+   "section": "suri"
+  },
+  {
+   "text": "angka",
+   "start": 20.2,
+   "end": 20.44,
+   "section": "suri"
+  },
+  {
+   "text": "sebulan,",
+   "start": 20.44,
+   "end": 20.94,
+   "section": "suri"
+  },
+  {
+   "text": "alright",
+   "start": 20.96,
+   "end": 20.967,
+   "section": "suri"
+  },
+  {
+   "text": "Yang",
+   "start": 20.967,
+   "end": 21.033,
+   "section": "cikgu"
+  },
+  {
+   "text": "kedua,",
+   "start": 21.033,
+   "end": 21.373,
+   "section": "cikgu"
+  },
+  {
+   "text": "ada",
+   "start": 21.393,
+   "end": 21.573,
+   "section": "cikgu"
+  },
+  {
+   "text": "persyarah.",
+   "start": 21.573,
+   "end": 22.033,
+   "section": "cikgu"
+  },
+  {
+   "text": "Ada",
+   "start": 22.093,
+   "end": 22.233,
+   "section": "cikgu"
+  },
+  {
+   "text": "persyarah",
+   "start": 22.233,
+   "end": 22.613,
+   "section": "cikgu"
+  },
+  {
+   "text": "juga",
+   "start": 22.613,
+   "end": 22.753,
+   "section": "cikgu"
+  },
+  {
+   "text": "kat",
+   "start": 22.753,
+   "end": 22.873,
+   "section": "cikgu"
+  },
+  {
+   "text": "sini.",
+   "start": 22.873,
+   "end": 23.033,
+   "section": "cikgu"
+  },
+  {
+   "text": "memang",
+   "start": 23.233,
+   "end": 23.333,
+   "section": "cikgu"
+  },
+  {
+   "text": "dah",
+   "start": 23.333,
+   "end": 23.573,
+   "section": "cikgu"
+  },
+  {
+   "text": "dia",
+   "start": 23.573,
+   "end": 23.753,
+   "section": "cikgu"
+  },
+  {
+   "text": "punya",
+   "start": 23.753,
+   "end": 23.933,
+   "section": "cikgu"
+  },
+  {
+   "text": "nature",
+   "start": 23.933,
+   "end": 24.593,
+   "section": "cikgu"
+  },
+  {
+   "text": "dia",
+   "start": 24.593,
+   "end": 24.873,
+   "section": "cikgu"
+  },
+  {
+   "text": "suka",
+   "start": 24.873,
+   "end": 25.113,
+   "section": "cikgu"
+  },
+  {
+   "text": "mengajar.",
+   "start": 25.113,
+   "end": 25.733,
+   "section": "cikgu"
+  },
+  {
+   "text": "Cuba",
+   "start": 25.733,
+   "end": 25.867,
+   "section": "cikgu"
+  },
+  {
+   "text": "iaitu",
+   "start": 25.867,
+   "end": 26.027,
+   "section": "cikgu"
+  },
+  {
+   "text": "kita",
+   "start": 26.027,
+   "end": 26.167,
+   "section": "cikgu"
+  },
+  {
+   "text": "tambah",
+   "start": 26.167,
+   "end": 26.687,
+   "section": "cikgu"
+  },
+  {
+   "text": "ilmu",
+   "start": 26.687,
+   "end": 28.047,
+   "section": "cikgu"
+  },
+  {
+   "text": "tentang",
+   "start": 28.047,
+   "end": 28.147,
+   "section": "cikgu"
+  },
+  {
+   "text": "emas",
+   "start": 28.147,
+   "end": 28.487,
+   "section": "cikgu"
+  },
+  {
+   "text": "dan",
+   "start": 28.487,
+   "end": 28.647,
+   "section": "cikgu"
+  },
+  {
+   "text": "pandai",
+   "start": 28.647,
+   "end": 29.007,
+   "section": "cikgu"
+  },
+  {
+   "text": "dengan",
+   "start": 29.007,
+   "end": 29.027,
+   "section": "cikgu"
+  },
+  {
+   "text": "masyarakat",
+   "start": 29.027,
+   "end": 29.587,
+   "section": "cikgu"
+  },
+  {
+   "text": "sifat",
+   "start": 29.587,
+   "end": 29.887,
+   "section": "cikgu"
+  },
+  {
+   "text": "emas,",
+   "start": 29.887,
+   "end": 30.187,
+   "section": "cikgu"
+  },
+  {
+   "text": "dapat",
+   "start": 30.187,
+   "end": 30.567,
+   "section": "cikgu"
+  },
+  {
+   "text": "income",
+   "start": 30.567,
+   "end": 30.967,
+   "section": "cikgu"
+  },
+  {
+   "text": "sekitar",
+   "start": 30.967,
+   "end": 31.427,
+   "section": "cikgu"
+  },
+  {
+   "text": "RM5,000-RM10,000",
+   "start": 31.427,
+   "end": 32.807,
+   "section": "cikgu"
+  },
+  {
+   "text": "sebulan.",
+   "start": 32.807,
+   "end": 33.247,
+   "section": "cikgu"
+  },
+  {
+   "text": "walaupun",
+   "start": 33.34,
+   "end": 33.62,
+   "section": "cikgu"
+  },
+  {
+   "text": "secara",
+   "start": 33.62,
+   "end": 33.9,
+   "section": "cikgu"
+  },
+  {
+   "text": "part-time",
+   "start": 33.9,
+   "end": 34.32,
+   "section": "cikgu"
+  },
+  {
+   "text": "sahaja.",
+   "start": 34.32,
+   "end": 34.68,
+   "section": "cikgu"
+  },
+  {
+   "text": "Student",
+   "start": 34.76,
+   "end": 34.833,
+   "section": "cikgu"
+  },
+  {
+   "text": "Bekas",
+   "start": 34.833,
+   "end": 35.267,
+   "section": "nurse"
+  },
+  {
+   "text": "jurawat",
+   "start": 35.267,
+   "end": 35.727,
+   "section": "nurse"
+  },
+  {
+   "text": "Sebab",
+   "start": 35.727,
+   "end": 36.0,
+   "section": "nurse"
+  },
+  {
+   "text": "Profesional",
+   "start": 36.0,
+   "end": 36.44,
+   "section": "nurse"
+  },
+  {
+   "text": "kerja",
+   "start": 36.7,
+   "end": 37.08,
+   "section": "nurse"
+  },
+  {
+   "text": "3",
+   "start": 37.08,
+   "end": 37.18,
+   "section": "nurse"
+  },
+  {
+   "text": "shift",
+   "start": 37.18,
+   "end": 37.58,
+   "section": "nurse"
+  },
+  {
+   "text": "kerja",
+   "start": 37.58,
+   "end": 37.733,
+   "section": "nurse"
+  },
+  {
+   "text": "memang",
+   "start": 37.733,
+   "end": 37.847,
+   "section": "nurse"
+  },
+  {
+   "text": "sangat",
+   "start": 37.847,
+   "end": 38.127,
+   "section": "nurse"
+  },
+  {
+   "text": "sibuk",
+   "start": 38.127,
+   "end": 38.547,
+   "section": "nurse"
+  },
+  {
+   "text": "nak",
+   "start": 38.547,
+   "end": 38.647,
+   "section": "nurse"
+  },
+  {
+   "text": "buat",
+   "start": 38.647,
+   "end": 38.807,
+   "section": "nurse"
+  },
+  {
+   "text": "report",
+   "start": 38.807,
+   "end": 39.127,
+   "section": "nurse"
+  },
+  {
+   "text": "dan",
+   "start": 39.127,
+   "end": 39.287,
+   "section": "nurse"
+  },
+  {
+   "text": "sebagainya",
+   "start": 39.287,
+   "end": 39.787,
+   "section": "nurse"
+  },
+  {
+   "text": "tapi",
+   "start": 39.787,
+   "end": 40.287,
+   "section": "nurse"
+  },
+  {
+   "text": "dalam",
+   "start": 40.287,
+   "end": 40.607,
+   "section": "nurse"
+  },
+  {
+   "text": "sibuk",
+   "start": 40.607,
+   "end": 41.127,
+   "section": "nurse"
+  },
+  {
+   "text": "boleh",
+   "start": 41.127,
+   "end": 41.667,
+   "section": "nurse"
+  },
+  {
+   "text": "janaikan",
+   "start": 41.667,
+   "end": 42.067,
+   "section": "nurse"
+  },
+  {
+   "text": "empat",
+   "start": 42.067,
+   "end": 42.627,
+   "section": "nurse"
+  },
+  {
+   "text": "kali",
+   "start": 42.627,
+   "end": 42.767,
+   "section": "nurse"
+  },
+  {
+   "text": "ganda",
+   "start": 42.767,
+   "end": 43.207,
+   "section": "nurse"
+  },
+  {
+   "text": "daripada",
+   "start": 43.207,
+   "end": 43.627,
+   "section": "nurse"
+  },
+  {
+   "text": "kerja",
+   "start": 43.627,
+   "end": 43.927,
+   "section": "nurse"
+  },
+  {
+   "text": "hakiki",
+   "start": 43.927,
+   "end": 44.233,
+   "section": "nurse"
+  }
+ ]
+}

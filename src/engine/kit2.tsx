@@ -50,7 +50,7 @@ export const MythFact: React.FC<{dur: number; myth: string; fact: string; strike
             <Label size={24} color="#FF8A8E">{mythLabel}</Label>
             <div style={{position: 'relative', display: 'inline-block', marginTop: 4}}>
               <div style={{fontWeight: 900, fontSize: fit(myth, 52, 800), lineHeight: 1.1, whiteSpace: 'nowrap', opacity: 1 - 0.4 * strike}}>{myth}</div>
-              <div style={{position: 'absolute', left: -8, top: '52%', height: 9, borderRadius: 5, background: RED, width: `calc(${strike * 100}% + 16px)`, boxShadow: '0 0 14px rgba(229,72,77,0.8)'}} />
+              <div style={{position: 'absolute', left: -8, top: '52%', height: 9, borderRadius: 5, background: RED, width: `calc(${strike * 100}% + 16px)`, boxShadow: '0 0 14px rgba(229,72,77,0.8)', opacity: strike > 0 ? 1 : 0}} />
             </div>
           </>
         ) : (
@@ -143,7 +143,7 @@ export const PillRow: React.FC<{dur: number; label: string; pills: {text: string
 
 /* ---------- title intro: cinematic hook title for the first seconds (top band, never over the face) ---------- */
 /** Flash + gold line sweep, tag drops in, line 1 slams in (blur→sharp), line 2 (gold) slams in, shine, gentle float. */
-export const TitleIntro: React.FC<{dur: number; tag: string; line1: string; line2: string; l2At?: number}> = ({dur, tag, line1, line2, l2At = 14}) => {
+export const TitleIntro: React.FC<{dur: number; tag: string; line1: string; line2: string; l2At?: number; l2Max?: number}> = ({dur, tag, line1, line2, l2At = 14, l2Max = 96}) => {
   const {v, frame} = useEnvelope(dur, 10);
   const ease = (a: number, b: number) => interpolate(frame, [a, b], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
   const line = ease(0, 10);
@@ -164,7 +164,7 @@ export const TitleIntro: React.FC<{dur: number; tag: string; line1: string; line
         <Card style={{padding: "14px 26px 16px", textAlign: 'center', position: 'relative', overflow: 'hidden', boxShadow: `0 18px 50px rgba(0,0,0,0.45), 0 0 ${60 * glow}px rgba(247,215,116,${0.55 * glow})`}}>
           <div style={{display: 'inline-block', background: GOLD_SOLID, color: '#2a1a00', borderRadius: 14, padding: '4px 16px', fontFamily: FONT2, fontWeight: 700, fontSize: 24, letterSpacing: 2, textTransform: 'uppercase', ...popStyle(tagP)}}>{tag}</div>
           <div style={{fontFamily: FONT, fontWeight: 900, fontSize: fit(line1, 80), lineHeight: 1.05, color: 'white', marginTop: 8, whiteSpace: 'nowrap', ...slam(6)}}>{line1}</div>
-          <div style={{marginTop: 2, ...slam(l2At)}}><GoldText size={fit(line2, 96)} style={{whiteSpace: 'nowrap'}}>{line2}</GoldText></div>
+          <div style={{marginTop: 2, ...slam(l2At)}}><GoldText size={fit(line2, l2Max)} style={{whiteSpace: 'nowrap'}}>{line2}</GoldText></div>
           <Shine progress={sh} />
         </Card>
       </div>
@@ -183,16 +183,16 @@ export const IntroFlash: React.FC = () => {
 /* ---------- proof screenshot cutaway (app balance, chat feedback…) ---------- */
 /** Full-frame cutaway: blurred copy of the image as backdrop, framed image fitted inside the safe zone, slow push-in,
  *  optional label above and a pulsing highlight box (normalised x0,y0,x1,y1 of the image) from `hlAt` (output s). */
-export const ShotCut: React.FC<{src: string; from: number; to: number; aspect: number; label?: string; hl?: [number, number, number, number]; hlAt?: number}> = (p) => {
+export const ShotCut: React.FC<{src: string; from: number; to: number; aspect: number; label?: string; hl?: [number, number, number, number]; hlAt?: number; hl2?: [number, number, number, number]; hl2At?: number}> = (p) => {
   const f0 = sec(p.from); const dur = sec(p.to) - f0;
   if (dur <= 0) return null;
   return (
     <Sequence from={f0} durationInFrames={dur} layout="none">
-      <ShotInner {...p} dur={dur} hlF={p.hlAt !== undefined ? sec(p.hlAt) - f0 : 10} />
+      <ShotInner {...p} dur={dur} hlF={p.hlAt !== undefined ? sec(p.hlAt) - f0 : 10} hl2F={p.hl2At !== undefined ? sec(p.hl2At) - f0 : 99999} />
     </Sequence>
   );
 };
-const ShotInner: React.FC<{src: string; aspect: number; label?: string; hl?: [number, number, number, number]; dur: number; hlF: number}> = ({src, aspect, label, hl, dur, hlF}) => {
+const ShotInner: React.FC<{src: string; aspect: number; label?: string; hl?: [number, number, number, number]; dur: number; hlF: number; hl2?: [number, number, number, number]; hl2F: number}> = ({src, aspect, label, hl: hl1, dur, hlF: hl1F, hl2, hl2F}) => {
   const f = useCurrentFrame();
   const o = interpolate(f, [0, 6, dur - 6, dur], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
   const pop = interpolate(f, [0, 12], [0.86, 1], {extrapolateRight: 'clamp', easing: Easing.out(Easing.back(1.5))});
@@ -200,6 +200,10 @@ const ShotInner: React.FC<{src: string; aspect: number; label?: string; hl?: [nu
   // fit inside x 70..1010 (940 wide) and y 330..1430 (1100 high): inside TikTok/IG safe zones
   const W = Math.min(940, 1100 * aspect); const H = W / aspect;
   const top = 330 + (1100 - H) / 2 + (label ? 30 : 0);
+  // second highlight (optional) takes over from the first at hl2F
+  const second = hl2 !== undefined && f >= hl2F;
+  const hl = second ? hl2 : hl1;
+  const hlF = second ? hl2F : hl1F;
   const k = interpolate(f, [hlF, hlF + 8], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
   const pulse = 1 + 0.025 * Math.sin((f - hlF) / 4) * k;
   const lp = interpolate(f, [2, 12], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
@@ -243,6 +247,96 @@ const BrollInner: React.FC<{src: string; dur: number; srcStart: number}> = ({src
         <OffthreadVideo src={staticFile(src)} startFrom={sec(srcStart)} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} />
       </AbsoluteFill>
       <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(0,0,0,0.45) 0%, rgba(0,0,0,0) 30%, rgba(0,0,0,0) 65%, rgba(0,0,0,0.5) 100%)'}} />
+    </AbsoluteFill>
+  );
+};
+
+/** Screen recording (portrait phone video) shown inside a phone frame, centred on x = 540, over a blurred gold backdrop.
+ *  `crop` = [top, bottom] fractions of the recording to hide (status bar / browser chrome). `label` = gold pill above. */
+export const PhoneVideoCut: React.FC<{src: string; from: number; to: number; aspect: number; srcStart?: number; rate?: number; label?: string; crop?: [number, number]}> = (p) => {
+  const f0 = sec(p.from); const dur = sec(p.to) - f0;
+  if (dur <= 0) return null;
+  return (
+    <Sequence from={f0} durationInFrames={dur} layout="none">
+      <PhoneVideoInner {...p} dur={dur} />
+    </Sequence>
+  );
+};
+const PhoneVideoInner: React.FC<{src: string; aspect: number; srcStart?: number; rate?: number; label?: string; crop?: [number, number]; dur: number}> = ({src, aspect, srcStart = 0, rate = 1, label, crop = [0, 0], dur}) => {
+  const f = useCurrentFrame();
+  const o = interpolate(f, [0, 6, dur - 6, dur], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const rise = interpolate(f, [0, 14], [140, 0], {extrapolateRight: 'clamp', easing: Easing.out(Easing.back(1.3))});
+  const push = interpolate(f, [0, dur], [1, 1.04]);
+  const lp = interpolate(f, [2, 12], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
+  const W = 560, B = 18;
+  const fullH = W / aspect;
+  const H = fullH * (1 - crop[0] - crop[1]);
+  const top = 300 + (label ? 70 : 0);
+  return (
+    <AbsoluteFill style={{opacity: o}}>
+      <AbsoluteFill style={{background: 'radial-gradient(circle at 50% 50%, #3a2a08 0%, #0e0a02 72%)'}} />
+      {label && (
+        <div style={{position: 'absolute', left: 0, right: 0, top: top - 76, textAlign: 'center', opacity: lp, transform: `translateY(${(1 - lp) * -20}px)`}}>
+          <span style={{display: 'inline-block', background: GOLD_SOLID, color: '#2a1a00', borderRadius: 16, padding: '8px 24px', fontFamily: FONT2, fontWeight: 700, fontSize: 30, letterSpacing: 2, textTransform: 'uppercase', boxShadow: '0 8px 24px rgba(0,0,0,0.5)'}}>{label}</span>
+        </div>
+      )}
+      <div style={{position: 'absolute', left: 540 - W / 2 - B, top: top + rise, width: W + 2 * B, height: H + 2 * B, borderRadius: 64, background: '#0b0b0d',
+        boxShadow: '0 40px 90px rgba(0,0,0,0.7), inset 0 0 0 3px #3a3a40', padding: B, transform: `scale(${push})`, transformOrigin: '50% 30%'}}>
+        <div style={{position: 'relative', width: W, height: H, borderRadius: 48, overflow: 'hidden', background: 'black'}}>
+          <OffthreadVideo src={staticFile(src)} startFrom={sec(srcStart)} playbackRate={rate} muted
+            style={{position: 'absolute', left: 0, top: -crop[0] * fullH, width: W, height: fullH}} />
+        </div>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+/** Full-screen zoom on a region of a screenshot (e.g. the settled last frame of a screen recording), centred on x = 540,
+ *  with a gold pulse on `target` and a bouncing arrow pointing up at it. Fractions are of the image (iw × ih px). */
+export const ZoomShot: React.FC<{src: string; from: number; to: number; iw: number; ih: number; region: [number, number, number, number];
+  target: [number, number, number, number]; label?: string; W?: number}> = (p) => {
+  const f0 = sec(p.from); const dur = sec(p.to) - f0;
+  if (dur <= 0) return null;
+  return (
+    <Sequence from={f0} durationInFrames={dur} layout="none">
+      <ZoomInner {...p} dur={dur} />
+    </Sequence>
+  );
+};
+const ZoomInner: React.FC<{src: string; iw: number; ih: number; region: [number, number, number, number]; target: [number, number, number, number]; label?: string; W?: number; dur: number}> = ({src, iw, ih, region, target, label, W = 1000, dur}) => {
+  const f = useCurrentFrame();
+  const o = interpolate(f, [0, 5, dur - 6, dur], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const zoom = interpolate(f, [0, 16], [0.62, 1], {extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
+  const push = interpolate(f, [16, dur], [1, 1.03], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const [rx0, ry0, rx1, ry1] = region;
+  const rw = (rx1 - rx0) * iw, rh = (ry1 - ry0) * ih;
+  const k = W / rw; const H = rh * k;
+  const top = (1920 - H) / 2 - 20;
+  const bx = (target[0] - rx0) * iw * k, by = (target[1] - ry0) * ih * k;
+  const bw = (target[2] - target[0]) * iw * k, bh = (target[3] - target[1]) * ih * k;
+  const hl = interpolate(f, [14, 22], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const pulse = 1 + 0.035 * Math.sin((f - 14) / 4) * hl;
+  const bob = Math.sin(f / 5) * 14;
+  const lp = interpolate(f, [4, 14], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
+  return (
+    <AbsoluteFill style={{opacity: o}}>
+      <AbsoluteFill style={{background: '#0b0904'}} />
+      <AbsoluteFill style={{backgroundImage: `url(${staticFile(src)})`, backgroundSize: 'cover', backgroundPosition: 'center', filter: 'blur(40px) brightness(0.4)', transform: 'scale(1.25)'}} />
+      {label && (
+        <div style={{position: 'absolute', left: 0, right: 0, top: top - 84, textAlign: 'center', opacity: lp, transform: `translateY(${(1 - lp) * -20}px)`}}>
+          <span style={{display: 'inline-block', background: GOLD_SOLID, color: '#2a1a00', borderRadius: 16, padding: '8px 24px', fontFamily: FONT2, fontWeight: 700, fontSize: 30, letterSpacing: 2, textTransform: 'uppercase', boxShadow: '0 8px 24px rgba(0,0,0,0.5)'}}>{label}</span>
+        </div>
+      )}
+      <div style={{position: 'absolute', left: 540 - W / 2, top, width: W, height: H, transform: `scale(${zoom * push})`, transformOrigin: `50% ${((by + bh / 2) / H) * 100}%`}}>
+        <div style={{position: 'absolute', inset: 0, borderRadius: 30, overflow: 'hidden', boxShadow: '0 30px 80px rgba(0,0,0,0.65)', border: '4px solid rgba(247,215,116,0.85)'}}>
+          <Img src={staticFile(src)} style={{position: 'absolute', left: -rx0 * iw * k, top: -ry0 * ih * k, width: iw * k, height: ih * k}} />
+        </div>
+        <div style={{position: 'absolute', left: bx - 10, top: by - 10, width: bw + 20, height: bh + 20, borderRadius: 999,
+          border: `7px solid ${GOLD_SOLID}`, boxShadow: '0 0 40px rgba(245,200,76,0.95)', opacity: hl, transform: `scale(${pulse})`}} />
+        <svg width={120} height={150} viewBox="0 0 120 150" style={{position: 'absolute', left: bx + bw / 2 - 60, top: by + bh + 18 + bob, opacity: hl, filter: 'drop-shadow(0 6px 14px rgba(0,0,0,0.6))'}}>
+          <path d="M60 4 L112 64 H78 V146 H42 V64 H8 Z" fill={GOLD_SOLID} stroke="#2a1a00" strokeWidth={5} strokeLinejoin="round" />
+        </svg>
+      </div>
     </AbsoluteFill>
   );
 };

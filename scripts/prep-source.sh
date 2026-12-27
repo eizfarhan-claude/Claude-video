@@ -11,5 +11,9 @@ ffmpeg -y -v error -i "$IN" -an -vf "scale=1080:1920:flags=lanczos,fps=30,$GRADE
 ffmpeg -y -v error -i "$IN" -vn -ac 1 -ar 48000 \
   -af "highpass=f=80,lowpass=f=14000,afftdn=nr=10:nf=-40,equalizer=f=200:t=q:w=1:g=-2,equalizer=f=3500:t=q:w=1.2:g=2.5,acompressor=threshold=-20dB:ratio=3:attack=5:release=80:makeup=2,loudnorm=I=-15:TP=-1.5:LRA=7" \
   "$OUT/voice.wav"
-ffmpeg -i "$OUT/voice.wav" -af silencedetect=n=-38dB:d=0.3 -f null - 2>&1 | grep -oE "silence_(start|end): [0-9.]+" | awk '{print $2}' | paste -d' ' - - > "data/$ID/silences.txt"
+# noisy rooms (Dis 2026 batch: floor ~ -35 dB after compression) find no gaps at -38 dB -> fall back to -30 dB
+for N in -38 -30; do
+  { ffmpeg -i "$OUT/voice.wav" -af silencedetect=n=${N}dB:d=0.3 -f null - 2>&1 | grep -oE "silence_(start|end): [0-9.]+" | awk '{print $2}' | paste -d' ' - - > "data/$ID/silences.txt"; } || true
+  [ -s "data/$ID/silences.txt" ] && break
+done
 echo "$ID source ok"
