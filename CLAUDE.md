@@ -78,6 +78,6 @@ Owner's timestamps ("0.58", "1.01") are m.ss on the delivered video = output sec
   `remap-captions.py` → `scripts/cap-phrase.py fixes.json` (re-insert dropped words) → check anchors → audition joins → verbatim again.
 
 ## Pending for v53–v67 (seminar batch)
-- Owner paused the preview re-render: previews in the Video Editor have NO watermark on purpose. The yellow watermark
-  "Seminar Kaya Dengan Emas, Temerloh" is already in the code (`quickDef` default) and **must be visible in every final**.
+- Previews re-cut and re-uploaded 27 Dis 2026 with the yellow watermark "Seminar Kaya Dengan Emas, Temerloh" (`quickDef` default);
+  it **must be visible in every final**.
 - No small disclaimer line in v64–v67. Render finals only when the owner says so (approve in the app or "render").
