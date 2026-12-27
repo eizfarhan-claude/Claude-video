@@ -54,6 +54,7 @@ export const COVERS: Record<string, CoverBProps> = {
   v42: {id: 'v42', frame: 2385, kicker: 'Hadiah hujung tahun', white: 'TERIMA KASIH FOLLOWER!', gold: 'EBOOK EMAS PERCUMA', sub: 'Download di pg2u.my/izzat'},
   v50: {id: 'v50', frame: 380, kicker: 'Simpanan emas', white: '5 MATLAMAT DENGAN', gold: '5 DINAR EMAS', sub: 'Kahwin, rumah, umrah, haji & persaraan'},
   v51: {id: 'v51', frame: 2460, kicker: 'Simpanan emas', white: 'CARA CEPAT MILIKI', gold: '5 DINAR EMAS', sub: 'RM600 sebulan selama 2 tahun'},
+  v52: {id: 'v52', frame: 450, kicker: 'Penyimpan ASB', white: 'DIVIDEN ASB RM10,000?', gold: 'JADI 5 DINAR EMAS', sub: 'Simpanan yang lebih bertahan lama'},
   v53: {id: 'v53', frame: 1714, kicker: 'Formula kaya', white: 'KAYA LAIN,', gold: 'MEWAH PUN LAIN', sub: 'Ramai keliru dua benda ini'},
   v54: {id: 'v54', frame: 2434, kicker: 'Kesilapan ramai', white: 'GAJI MASUK,', gold: 'TERUS HABIS?', sub: 'Simpan dulu, baru belanja'},
   v55: {id: 'v55', frame: 1162, kicker: 'Disember 2026', white: 'HARGA EMAS JATUH', gold: 'RUGI ATAU PELUANG?', sub: 'Apa patut penyimpan emas buat'},

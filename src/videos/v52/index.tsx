@@ -117,6 +117,10 @@ export const v52: VideoDef = {
   zoom: {hook: [1.0]},
   music: {file: 'bgm.mp3', startAt: 120, gain: 0.5},
   focus: {to: E('hook') + 0.15},
+  outline: true,
+  introZoom: 0.1,
+  introShift: 24,
+  audioTail: false, // next take's first syllable leaked under the last CTA join
   smooth: 5,
   softZoom: true,
 };
