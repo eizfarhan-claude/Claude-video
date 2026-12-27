@@ -153,6 +153,9 @@ bars again on "100 gram 1 keping, 50 gram 2 keping" (v26). Cards stay on top. No
 - A tail sentence that completes the thought ("Dana simpanan untuk capai matlamat umrah masing-masing") is not filler:
   dropping it = "ayat tak habis".
 - He says "convert kepada…", not "cover" (Whisper).
+- Big pose jump at a join ("transition tak smooth", v39 1.10) → `smoothInto: {<section>: 12}` in the VideoDef = longer
+  dissolve into that section's first clip only.
+- max_gap 0.7 can leave a pause that reads as "delay" between list items ("GAP. | Yang kedua", v39 0.39) — split the range there.
 - A quiet "okey" sits before some retakes (v40 68.33) — Whisper finds it only when the clip is auditioned alone.
 
 ## Owner preferences (standing)
