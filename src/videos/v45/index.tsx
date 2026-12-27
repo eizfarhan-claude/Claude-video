@@ -33,6 +33,8 @@ const M = {
   kahwin0: S('kahwin'),
   majoriti: at('kahwin', 'majoriti'),
   terus2: at('kahwin', 'terus'),
+  cukup: at('kahwin', 'cukup'),
+  takPetak: at('petak', 'tak'),
   cta0: S('cta'),
   isi: at('cta', 'isi'),
   lepas: at('cta', 'lepas'),
@@ -78,9 +80,9 @@ const ITEMS: GItem[] = [
 // owner's B-roll: dinar cards on 'terus keluarkan dinar emas', gold bar cards on 'boleh keluarkan gold bar ini',
 // coins turned in fingers on 'terus keluarkan dinar seperti ini' (emas kahwin)
 const BROLL: {src: string; from: number; to: number; srcStart: number}[] = [
-  {src: 'broll_dec/dinar_cards.mp4', from: M.terus - 0.05, to: E('soalan') + 0.05, srcStart: 0.5},
-  {src: 'broll_dec/bar_cards.mp4', from: M.boleh - 0.05, to: E('petak') + 0.05, srcStart: 0.5},
-  {src: 'broll_dec/coins_turn.mp4', from: M.terus2 - 0.05, to: E('kahwin') + 0.05, srcStart: 0.3},
+  {src: 'broll_dec/dinar_cards.mp4', from: M.kalau - 0.05, to: E('soalan') + 0.05, srcStart: 0.5},
+  {src: 'broll_dec/bar_cards.mp4', from: M.takPetak - 0.05, to: E('petak') + 0.05, srcStart: 0.5},
+  {src: 'broll_dec/coins_turn.mp4', from: M.cukup - 0.05, to: E('kahwin') + 0.05, srcStart: 0.3},
 ];
 
 const SFX: Sfx[] = [

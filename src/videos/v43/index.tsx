@@ -80,7 +80,7 @@ const ITEMS: GItem[] = [
 // coins turned in fingers on 'Tukar simpanan … emas'
 const BROLL: {src: string; from: number; to: number; srcStart: number}[] = [
   {src: 'broll_dec/coins_palm.mp4', from: M.lima - 0.05, to: E('target') + 0.05, srcStart: 1.0},
-  {src: 'broll_dec/dinar_beach.mp4', from: M.convert - 0.05, to: M.berat - 0.1, srcStart: 5.0},
+  {src: 'broll_dec/coins_palm.mp4', from: M.convert - 0.05, to: M.berat - 0.1, srcStart: 8.0},
   {src: 'broll_dec/coins_turn.mp4', from: M.tukar - 0.05, to: E('lebih') + 0.1, srcStart: 0.5},
 ];
 

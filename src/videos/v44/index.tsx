@@ -60,9 +60,9 @@ const ITEMS: GItem[] = [
   )},
 ];
 
-// owner's B-roll: 5 dinar + certificate on 'simpan sendiri, pegang sendiri, rasa aura…'; 2 × 5 dinar on the umrah line
+// owner's B-roll: 5 dinar turned in fingers on 'simpan sendiri, pegang sendiri, rasa aura…'; 2 × 5 dinar on the umrah line
 const BROLL: {src: string; from: number; to: number; srcStart: number}[] = [
-  {src: 'broll_dec/dinar_beach.mp4', from: M.simpan - 0.3, to: M.sebagai - 0.1, srcStart: 3.0},
+  {src: 'broll_dec/coins_turn.mp4', from: M.simpan - 0.3, to: M.sebagai - 0.1, srcStart: 0.3},
   {src: 'broll_dec/coins_palm.mp4', from: M.umrah0 + 0.05, to: E('umrah') + 0.05, srcStart: 4.0},
 ];
 

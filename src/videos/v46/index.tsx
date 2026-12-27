@@ -70,10 +70,9 @@ const ITEMS: GItem[] = [
   )},
 ];
 
-// owner's B-roll: 1-dinar cards on 'keluarkan dinar emas dari akaun masing-masing'; coins turned on 'keluarkan 1 dinar emas seperti ini'
+// owner's B-roll: small dinar cards only (3.3-4.9 s of the clip, no 5-dinar card in frame) on 'dari akaun masing-masing'; 5-dinar coin B-roll removed (owner: salah)
 const BROLL: {src: string; from: number; to: number; srcStart: number}[] = [
-  {src: 'broll_dec/dinar_cards.mp4', from: M.keluarkan0 - 0.05, to: E('ramai') + 0.05, srcStart: 0.5},
-  {src: 'broll_dec/coins_turn.mp4', from: M.keluarkan - 0.05, to: E('lima') + 0.05, srcStart: 0.3},
+  {src: 'broll_dec/dinar_cards.mp4', from: E('ramai') - 1.55, to: E('ramai') + 0.05, srcStart: 3.3},
 ];
 
 const SFX: Sfx[] = [
@@ -82,7 +81,7 @@ const SFX: Sfx[] = [
   {t: 0.2, f: 'zoom_impact', v: 0.18},
   {t: 0.47, f: 'impact_deep', v: 0.13},
   {t: 0.7, f: 'sparkle', v: 0.12},
-  {t: M.keluarkan0 - 0.05, f: 'whoosh_small', v: 0.28},
+  {t: E('ramai') - 1.55, f: 'whoosh_small', v: 0.28},
   {t: M.share0 + 0.05, f: 'whoosh_pop', v: 0.36},
   {t: M.satu - 0.1, f: 'whoosh_small', v: 0.3},
   {t: M.step1 - 0.2, f: 'whoosh_small', v: 0.3},

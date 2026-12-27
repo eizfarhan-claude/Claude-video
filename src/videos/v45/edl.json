@@ -1,6 +1,6 @@
 {
  "fps": 30,
- "durationInFrames": 2213,
+ "durationInFrames": 2200,
  "clips": [
   {
    "section": "hook",
@@ -76,21 +76,21 @@
   },
   {
    "section": "kahwin",
-   "srcFrom": 2758,
-   "durationInFrames": 152,
+   "srcFrom": 2771,
+   "durationInFrames": 139,
    "outFrom": 1801
   },
   {
    "section": "cta",
    "srcFrom": 3206,
    "durationInFrames": 97,
-   "outFrom": 1953
+   "outFrom": 1940
   },
   {
    "section": "cta",
    "srcFrom": 3455,
    "durationInFrames": 163,
-   "outFrom": 2050
+   "outFrom": 2037
   }
  ],
  "words": [
@@ -1133,249 +1133,243 @@
    "section": "kahwin"
   },
   {
-   "text": "Dan",
-   "start": 60.033,
-   "end": 60.08,
-   "section": "kahwin"
-  },
-  {
    "text": "jadi",
-   "start": 60.08,
-   "end": 60.56,
+   "start": 60.033,
+   "end": 60.127,
    "section": "kahwin"
   },
   {
    "text": "bila",
-   "start": 60.56,
-   "end": 60.82,
+   "start": 60.127,
+   "end": 60.387,
    "section": "kahwin"
   },
   {
    "text": "dah",
-   "start": 60.82,
-   "end": 60.96,
+   "start": 60.387,
+   "end": 60.527,
    "section": "kahwin"
   },
   {
    "text": "cukup",
-   "start": 60.96,
-   "end": 61.28,
+   "start": 60.527,
+   "end": 60.847,
    "section": "kahwin"
   },
   {
    "text": "gram",
-   "start": 61.28,
-   "end": 61.44,
+   "start": 60.847,
+   "end": 61.007,
    "section": "kahwin"
   },
   {
    "text": "dah",
-   "start": 61.44,
-   "end": 61.7,
+   "start": 61.007,
+   "end": 61.267,
    "section": "kahwin"
   },
   {
    "text": "plan",
-   "start": 61.7,
-   "end": 62.0,
+   "start": 61.267,
+   "end": 61.567,
    "section": "kahwin"
   },
   {
    "text": "untuk",
-   "start": 62.0,
-   "end": 62.2,
+   "start": 61.567,
+   "end": 61.767,
    "section": "kahwin"
   },
   {
    "text": "jadikan",
-   "start": 62.2,
-   "end": 62.68,
+   "start": 61.767,
+   "end": 62.247,
    "section": "kahwin"
   },
   {
    "text": "mas",
-   "start": 62.68,
-   "end": 62.84,
+   "start": 62.247,
+   "end": 62.407,
    "section": "kahwin"
   },
   {
    "text": "kahwin",
-   "start": 62.84,
-   "end": 63.28,
+   "start": 62.407,
+   "end": 62.847,
    "section": "kahwin"
   },
   {
    "text": "terus",
-   "start": 63.28,
-   "end": 63.64,
+   "start": 62.847,
+   "end": 63.207,
    "section": "kahwin"
   },
   {
    "text": "keluarkan",
-   "start": 63.64,
-   "end": 64.16,
+   "start": 63.207,
+   "end": 63.727,
    "section": "kahwin"
   },
   {
    "text": "dinar",
-   "start": 64.16,
-   "end": 64.56,
+   "start": 63.727,
+   "end": 64.127,
    "section": "kahwin"
   },
   {
    "text": "seperti",
-   "start": 64.56,
-   "end": 64.7,
+   "start": 64.127,
+   "end": 64.267,
    "section": "kahwin"
   },
   {
    "text": "ini",
-   "start": 64.7,
-   "end": 65.08,
+   "start": 64.267,
+   "end": 64.647,
    "section": "kahwin"
   },
   {
    "text": "kalau",
-   "start": 65.08,
-   "end": 65.1,
+   "start": 64.647,
+   "end": 64.667,
    "section": "kahwin"
   },
   {
    "text": "bagi",
-   "start": 65.1,
-   "end": 65.553,
+   "start": 64.667,
+   "end": 65.12,
    "section": "cta"
   },
   {
    "text": "anda",
-   "start": 65.553,
-   "end": 65.673,
+   "start": 65.12,
+   "end": 65.24,
    "section": "cta"
   },
   {
    "text": "yang",
-   "start": 65.673,
-   "end": 65.933,
+   "start": 65.24,
+   "end": 65.5,
    "section": "cta"
   },
   {
    "text": "mana",
-   "start": 65.933,
-   "end": 66.113,
+   "start": 65.5,
+   "end": 65.68,
    "section": "cta"
   },
   {
    "text": "masih",
-   "start": 66.113,
-   "end": 66.373,
+   "start": 65.68,
+   "end": 65.94,
    "section": "cta"
   },
   {
    "text": "lagi",
-   "start": 66.373,
-   "end": 66.533,
+   "start": 65.94,
+   "end": 66.1,
    "section": "cta"
   },
   {
    "text": "kosong",
-   "start": 66.533,
-   "end": 66.933,
+   "start": 66.1,
+   "end": 66.5,
    "section": "cta"
   },
   {
    "text": "grand",
-   "start": 66.933,
-   "end": 67.113,
+   "start": 66.5,
+   "end": 66.68,
    "section": "cta"
   },
   {
    "text": "dalam",
-   "start": 67.113,
-   "end": 67.373,
+   "start": 66.68,
+   "end": 66.94,
    "section": "cta"
   },
   {
    "text": "account",
-   "start": 67.373,
-   "end": 67.733,
+   "start": 66.94,
+   "end": 67.3,
    "section": "cta"
   },
   {
    "text": "GERD",
-   "start": 67.733,
-   "end": 68.213,
+   "start": 67.3,
+   "end": 67.78,
    "section": "cta"
   },
   {
    "text": "lepas",
-   "start": 68.333,
-   "end": 70.287,
+   "start": 67.9,
+   "end": 69.853,
    "section": "cta"
   },
   {
    "text": "tu",
-   "start": 70.287,
-   "end": 70.427,
+   "start": 69.853,
+   "end": 69.993,
    "section": "cta"
   },
   {
    "text": "baru",
-   "start": 70.427,
-   "end": 70.647,
+   "start": 69.993,
+   "end": 70.213,
    "section": "cta"
   },
   {
    "text": "decide",
-   "start": 70.647,
-   "end": 70.987,
+   "start": 70.213,
+   "end": 70.553,
    "section": "cta"
   },
   {
    "text": "nak",
-   "start": 70.987,
-   "end": 71.227,
+   "start": 70.553,
+   "end": 70.793,
    "section": "cta"
   },
   {
    "text": "keluarkan",
-   "start": 71.227,
-   "end": 71.667,
+   "start": 70.793,
+   "end": 71.233,
    "section": "cta"
   },
   {
    "text": "gold",
-   "start": 71.667,
-   "end": 71.887,
+   "start": 71.233,
+   "end": 71.453,
    "section": "cta"
   },
   {
    "text": "bar",
-   "start": 71.887,
-   "end": 72.107,
+   "start": 71.453,
+   "end": 71.673,
    "section": "cta"
   },
   {
    "text": "ataupun",
-   "start": 72.107,
-   "end": 72.867,
+   "start": 71.673,
+   "end": 72.433,
    "section": "cta"
   },
   {
    "text": "dina",
-   "start": 72.867,
-   "end": 73.287,
+   "start": 72.433,
+   "end": 72.853,
    "section": "cta"
   },
   {
    "text": "emas.",
-   "start": 73.287,
-   "end": 73.727,
+   "start": 72.853,
+   "end": 73.293,
    "section": "cta"
   },
   {
    "text": "Dapat",
-   "start": 73.747,
-   "end": 73.767,
+   "start": 73.313,
+   "end": 73.333,
    "section": "cta"
   }
  ]

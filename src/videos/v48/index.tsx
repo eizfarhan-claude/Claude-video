@@ -14,7 +14,7 @@ const {at, sectionStart: S, sectionEnd: E} = tl;
 const M = {
   div0: S('dividen'),
   enam: at('dividen', '6%'),
-  jadiApa: at('dividen', 'jadi'),
+  jadiApa: E('dividen') + 0.05,
   tips0: S('tips'),
   pastikan: at('tips', 'pastikan'),
   emas: at('tips', 'emas'),
