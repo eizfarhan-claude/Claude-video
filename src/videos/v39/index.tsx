@@ -126,6 +126,9 @@ export const v39: VideoDef = {
   smooth: 5,
   audioTail: false,
   smoothInto: {naik: 12},
+  outline: true,
+  introZoom: 0.1,
+  introShift: 48,
   softZoom: true,
 };
 export const DanaKahwinDinar: React.FC<EditProps> = (p) => <Edit def={v39} {...p} />;
