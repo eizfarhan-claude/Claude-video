@@ -108,6 +108,9 @@ export const v40: VideoDef = {
   focus: {to: E('hook') + 0.15},
   smooth: 5,
   audioTail: false,
+  outline: true,
+  introZoom: 0.1,
+  introShift: 48,
   softZoom: true,
 };
 export const DanaUmrahDinar: React.FC<EditProps> = (p) => <Edit def={v40} {...p} />;
