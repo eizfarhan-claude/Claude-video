@@ -74,9 +74,10 @@ Owner's timestamps ("0.58", "1.01") are m.ss on the delivered video = output sec
   "Seminar Kaya Dengan Emas, Temerloh" is already in the code (`quickDef` default) and **must be visible in every final**.
 - No small disclaimer line in v64–v67. Render finals only when the owner says so (approve in the app or "render").
 
-## Pending review round, 27 Dis 2026 (v39, v40, v43–v49, v52) — BLOCKED on raw files
-All Drive raws of these 10 and the 5 dinar/bar B-roll clips return 404 (not in Trash either); only IMG_9623 is left.
-Owner must re-share IMG_9544, 9546, 9548, 9549, 9552, 9553, 9555, 9560 and the raws of v39 "Dana Kahwin" and v40 "Dana Umrah".
+## Pending review round, 27 Dis 2026 (v39, v40, v43–v49, v52)
+Drive raws are gone (404). The only known copies are in the containers of the sessions that edited them; do not archive those sessions:
+v39/v40 = "Ada 2 Job baru video editor"; v43–v52 + dinar/bar B-roll = "Video editing dan B-roll"; v50–v52 + B-roll = "Video preview terdelete".
+The fixes are being made in those sessions (v43–v49 in the second, v52 in the third).
 Owner comments live in the Video Editor jobs (`review`). Draft plan, times = seconds on the current preview (Whisper, confirm by ear):
 - v39: 0.39 tighten the pause around "Yang kedua" (38.2); drop "Kalau setahun … 2 dinar" (46.1–53.6); 1.03 double "dan" (62.8–63.6); 1.10 smooth join before "Ditambah pula" (71.2).
 - v40: LULUS → final + covers + caption, no edit.
