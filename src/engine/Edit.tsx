@@ -22,6 +22,8 @@ export type VideoDef = {
   /** false = no audio tail under the cut (the previous clip's source must not bleed into the next take — v39/v40
    *  "audio mix / bunyi pelik"); the video still dissolves, voice gets 2-frame edge fades instead. Default true. */
   audioTail?: boolean;
+  /** longer video dissolve (frames) into the first clip of these sections — big pose jumps (v39 1.10 "transition tak smooth") */
+  smoothInto?: Record<string, number>;
   /** owner's standard since v37: no base zoom / drift (TikTok zooms in itself) — only the punch-ins on key words */
   softZoom?: boolean;
 };
@@ -111,11 +113,12 @@ export const Edit: React.FC<EditProps & {def: VideoDef}> = ({def, preview, showS
   const clips = def.tl.edl.clips;
   const total = def.tl.total;
   const {Overlays} = def;
-  const xf = def.smooth ?? 0;
-  const jump = (i: number) => i > 0 && !joined(clips[i - 1], clips[i]) && clips[i - 1].durationInFrames > xf && clips[i].durationInFrames > xf;
+  const xf0 = def.smooth ?? 0;
+  const xfAt = (i: number) => (i > 0 && clips[i].section !== clips[i - 1].section && def.smoothInto?.[clips[i].section]) || xf0;
+  const jump = (i: number) => i > 0 && !joined(clips[i - 1], clips[i]) && clips[i - 1].durationInFrames > xfAt(i) && clips[i].durationInFrames > xfAt(i);
   return (
     <AbsoluteFill style={{backgroundColor: 'black'}}>
-      {clips.map((c, i) => (
+      {clips.map((c, i) => { const xf = xfAt(i); return (
         <Sequence key={i} from={c.outFrom} durationInFrames={i === clips.length - 1 ? total - c.outFrom : c.durationInFrames}>
           <ClipVideo def={def} clip={c} idx={i} hq={hq} noZoom={noZoom} />
           {xf > 0 && jump(i) && (
@@ -139,7 +142,7 @@ export const Edit: React.FC<EditProps & {def: VideoDef}> = ({def, preview, showS
               ? interpolate(f, [0, jump(i) ? Math.min(xf, 4) : 0.001], [jump(i) ? 0 : 1, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})
               : edgeFade(f, c.durationInFrames, !joined(clips[i - 1], c), !joined(c, clips[i + 1]))} />
         </Sequence>
-      ))}
+      ); })}
 
       {/* subtle vignette keeps graphics readable without touching the face */}
       <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(0,0,0,0.35) 0%, rgba(0,0,0,0) 28%, rgba(0,0,0,0) 58%, rgba(0,0,0,0.35) 100%)'}} />
