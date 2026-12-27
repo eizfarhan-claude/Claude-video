@@ -18,7 +18,7 @@ const {def, Comp} = quickDef({
       cards: [
         {from: S('sebab') + 0.1, to: belanja - 0.1, render: (d) => <TitleCard dur={d} icon={<IconWallet size={80} />} label="Bila dapat gaji" title="FOKUS BELANJA DULU" size={54} gold={false} />, sfx: 'whoosh_pop', v: 0.34},
         {from: belanja - 0.1, to: salah - 0.1, render: (d, r) => <CycleCard dur={d} label="Kitaran setiap bulan" nodes={[{text: 'Gaji RM3,000', at: 2}, {text: 'Belanja…', at: r(at('sebab', 'belanja', 1))}, {text: 'Simpan?', at: r(lebih)}]} loopAt={r(at('sebab', 'belanja', 1))} />},
-        {from: salah - 0.1, to: E('sebab') + 0.1, render: (d) => <TitleCard dur={d} icon={<IconX size={80} />} label="Ini adalah" title="FORMULA YANG SALAH" gold={false} size={54} />, sfx: 'buzzer', v: 0.16},
+        {from: salah - 0.1, to: E('sebab') + 1.0, render: (d) => <TitleCard dur={d} icon={<IconX size={80} />} label="Ini adalah" title="FORMULA YANG SALAH" gold={false} size={54} />, sfx: 'buzzer', v: 0.16},
         {from: at('salah', 'jadi'), to: E('salah') + 0.1, render: (d, r) => <Choices dur={d} items={[{top: 'Duit banyak', main: 'BELANJA LEBIH', at: 3, bad: true}, {top: 'Duit sikit', main: 'BELANJA SIKIT', at: r(at('salah', 'sikit'))}]} />},
         {from: S('betul') + 0.05, to: E('betul') + 0.15, render: (d, r) => <TitleCard dur={d} icon={<IconTarget size={80} />} label="Formula yang betul" title="TOLAK DULU TABUNGAN" size={54} sub="sebaik sahaja dapat gaji" subAt={r(at('betul', 'tolak')) + 8} shine />, sfx: 'whoosh_pop', v: 0.36},
         {from: at('sepuluh', 'lebih') - 0.1, to: rm3 - 0.1, render: (d) => <BigStat dur={d} label="Simpan lebih kurang" value={10} suffix="%" sub="daripada gaji kita" subAt={16} />, sfx: 'coin_notif', v: 0.24},
