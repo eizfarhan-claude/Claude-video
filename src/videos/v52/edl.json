@@ -1,6 +1,6 @@
 {
  "fps": 30,
- "durationInFrames": 2215,
+ "durationInFrames": 2357,
  "clips": [
   {
    "section": "hook",
@@ -59,8 +59,14 @@
   {
    "section": "cta",
    "srcFrom": 2879,
-   "durationInFrames": 297,
+   "durationInFrames": 217,
    "outFrom": 1918
+  },
+  {
+   "section": "cta",
+   "srcFrom": 4413,
+   "durationInFrames": 222,
+   "outFrom": 2135
   }
  ],
  "words": [
@@ -1093,37 +1099,109 @@
   {
    "text": "Mulakan",
    "start": 70.967,
-   "end": 71.487,
+   "end": 71.167,
    "section": "cta"
   },
   {
-   "text": "tabungan,",
-   "start": 71.487,
-   "end": 72.107,
+   "text": "macam",
+   "start": 71.167,
+   "end": 71.267,
    "section": "cta"
   },
   {
-   "text": "terus",
-   "start": 72.107,
-   "end": 72.367,
+   "text": "mana",
+   "start": 71.267,
+   "end": 71.687,
    "section": "cta"
   },
   {
-   "text": "dapat",
-   "start": 72.367,
-   "end": 72.547,
+   "text": "nak",
+   "start": 71.687,
+   "end": 72.187,
    "section": "cta"
   },
   {
-   "text": "emas",
-   "start": 72.547,
-   "end": 72.907,
+   "text": "alihkan",
+   "start": 72.187,
+   "end": 72.647,
    "section": "cta"
   },
   {
-   "text": "fizikal.",
-   "start": 72.907,
-   "end": 73.327,
+   "text": "keuntungan",
+   "start": 72.647,
+   "end": 73.267,
+   "section": "cta"
+  },
+  {
+   "text": "dividen",
+   "start": 73.267,
+   "end": 73.747,
+   "section": "cta"
+  },
+  {
+   "text": "ASB",
+   "start": 73.747,
+   "end": 74.067,
+   "section": "cta"
+  },
+  {
+   "text": "kepada",
+   "start": 74.067,
+   "end": 74.667,
+   "section": "cta"
+  },
+  {
+   "text": "keuntungan",
+   "start": 74.667,
+   "end": 75.547,
+   "section": "cta"
+  },
+  {
+   "text": "jangka",
+   "start": 75.547,
+   "end": 75.787,
+   "section": "cta"
+  },
+  {
+   "text": "masa",
+   "start": 75.787,
+   "end": 76.087,
+   "section": "cta"
+  },
+  {
+   "text": "yang",
+   "start": 76.087,
+   "end": 76.247,
+   "section": "cta"
+  },
+  {
+   "text": "panjang",
+   "start": 76.247,
+   "end": 76.647,
+   "section": "cta"
+  },
+  {
+   "text": "melalui",
+   "start": 76.647,
+   "end": 77.127,
+   "section": "cta"
+  },
+  {
+   "text": "simpanan",
+   "start": 77.127,
+   "end": 77.847,
+   "section": "cta"
+  },
+  {
+   "text": "emas.",
+   "start": 77.847,
+   "end": 78.227,
+   "section": "cta"
+  },
+  {
+   "text": "Terima",
+   "start": 78.347,
+   "end": 78.567,
    "section": "cta"
   }
  ]
