@@ -28,7 +28,6 @@ const M = {
   hajiK: at('haji', 'keping'),
   pencen0: S('pencen'),
   pencenK: at('pencen', 'keping'),
-  supaya: at('pencen', 'supaya'),
   ringkas0: S('ringkas'),
   mula0: S('mula'),
   sebagai: at('mula', 'sebagai'),
@@ -76,10 +75,9 @@ const ITEMS: GItem[] = [
   )},
 ];
 
-// owner's B-roll: 2 × 5 dinar on palm for 'syiling emas 999.9'; 5 dinar at the beach for 'bersara dengan tenang'
+// owner's B-roll: 2 × 5 dinar on palm for 'syiling emas 999.9' (beach clip with #PG_Liya tag removed — owner)
 const BROLL: {src: string; from: number; to: number; srcStart: number}[] = [
   {src: 'broll_dec/coins_palm.mp4', from: M.syiling - 0.1, to: E('berat') + 0.05, srcStart: 1.0},
-  {src: 'broll_dec/dinar_beach.mp4', from: M.supaya - 0.1, to: E('pencen') + 0.05, srcStart: 1.0},
 ];
 
 const SFX: Sfx[] = [
