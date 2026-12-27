@@ -143,7 +143,40 @@ bars again on "100 gram 1 keping, 50 gram 2 keping" (v26). Cards stay on top. No
 - B-roll: owner wants it long — run it across the whole phrase it illustrates, not 1–2 s.
 - Don't run Whisper QA and a final render at the same time (OOM killed the render).
 
+## Lessons v39–v40 (Dis 2026)
+- "cutting terlalu rapat / audio mix / bunyi pelik" = the `smooth` audio tail played the previous clip's source for
+  5 frames past its end, so the next word of the old take (e.g. "Kon-") bled under the new clip, and the new clip's
+  first syllable was faded. Fix: `audioTail: false` in the VideoDef (video still dissolves), pad every jump edge into
+  real silence (end +≤0.20 s, start −≤0.12 s, only where < -50 dB), and `"max_gap": 0.7` in config.json so natural
+  pauses inside a sentence are not squeezed ("dan … boleh jadikan" was jump-cut = "cutting tak okay").
+- Two adjacent "Maksudnya…" sentences read as a repeat — keep one.
+- A tail sentence that completes the thought ("Dana simpanan untuk capai matlamat umrah masing-masing") is not filler:
+  dropping it = "ayat tak habis".
+- He says "convert kepada…", not "cover" (Whisper).
+- A quiet "okey" sits before some retakes (v40 68.33) — Whisper finds it only when the clip is auditioned alone.
+
 ## Owner preferences (standing)
 Title intro + blurred background every video · soft intro SFX · music quiet (gain 0.5) · natural/cool skin tone ·
 stutters, repeats, "okey/ya", breaths removed aggressively; drop a broken sentence rather than patch it ·
 captions must match his words exactly · cover face: eyes open, engaged · CTA "Tengok PIN VIDEO" / "Isi BEG BIRU".
+
+## 8. Long seminar recording → many short parts (reference batch v53–v60)
+Source: one 44-min portrait stage recording (speaker small in frame, screen behind). Steps:
+1. Transcribe the whole audio once, list candidate topics, keep only parts that stand alone in 30–90 s.
+   Skip dealer/income claims and lines that need the slide or the audience to make sense.
+2. `scripts/prep-seminar.py <id> <raw video> <whole voice.wav> <window>` (e.g. `358-392+596-672`; zoom 2.15 as 5th arg) → speaker-following crop , grade, voice.
+   `AUDIO=1` = audio only (audition cuts before the slow video pass).
+3. Cuts: `scripts/islands.py <id>` prints exact speech-burst edges; config → `build-edl.py` (`max_gap` optional);
+   audition with `join-test.py`. Live talk is full of "okey / so / dan" between sentences — cut them all.
+4. Captions: save Whisper output as `data/<id>/captions_raw.json`, put fixes by index in `caption_edit.json`,
+   apply with `scripts/cap-edit.py <id>` (repeatable). Then read the full text.
+5. Composition: `quickDef({...})` in `src/engine/quick.tsx` — title intro, SFX, focus, captions, end CTA card built in;
+   each video only lists its cards and punch-ins. `bright: 1.14` because the screen behind makes the face dark.
+6. Cover: `scripts/cover-crop.sh <id> <frame> <faceX> <faceY>` (crops to the face, enlarges, brightens).
+   Long white title too close to the edge → `whiteMax: 96` in the `COVERS` entry.
+7. Previews: bundle once (`npx remotion bundle`), render all from the bundle, one at a time (≈2–4 min each).
+8. After cuts: `scripts/qa-stutter.py` (repeats) **and** `scripts/qa-starts.py` (each clip start alone — shows which "okey" is
+   real; qa-stutter's prompt sometimes invents them). Whisper + a render at the same time runs out of memory: one after the other.
+9. Look at a contact sheet of every preview: audience members walk past the camera → `scripts/patch-walker.py` swaps the
+   picture for clean footage (voice untouched); re-run it after any `prep-seminar.py`.
+   Replay for v59: `python3 scripts/patch-walker.py v59 58.36 59.74 57.95`.

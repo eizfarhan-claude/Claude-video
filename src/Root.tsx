@@ -43,6 +43,21 @@ import {SimpanSikitSikit, v49} from './videos/v49';
 import {LimaMatlamat, v50} from './videos/v50';
 import {CaraCepatLimaDinar, v51} from './videos/v51';
 import {DividenSepuluhRibu, v52} from './videos/v52';
+import {KayaVsMewah, v53} from './videos/v53';
+import {GajiHabis, v54} from './videos/v54';
+import {EmasJatuh30, v55} from './videos/v55';
+import {EmpatTipsTenang, v56} from './videos/v56';
+import {DompetEmas, v57} from './videos/v57';
+import {InflasiSejuta, v58} from './videos/v58';
+import {SatuDinarKambing, v59} from './videos/v59';
+import {KahwinDenganEmas, v60} from './videos/v60';
+import {TugasDealer, v61} from './videos/v61';
+import {TelefonHarta, v62} from './videos/v62';
+import {MakinSeniorSibuk, v63} from './videos/v63';
+import {BisnesDiwarisi, v64} from './videos/v64';
+import {FormulaSeribu, v65} from './videos/v65';
+import {TestimoniIncome, v66} from './videos/v66';
+import {KisahTuanMudaRahman, v67} from './videos/v67';
 
 const defaults: EditProps = {preview: false, showSafeZones: false, hq: false};
 const common = {width: 1080, height: 1920, fps: 30, defaultProps: defaults};
@@ -91,5 +106,20 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="LimaMatlamat" component={LimaMatlamat} durationInFrames={v50.tl.total} {...common} />
     <Composition id="CaraCepatLimaDinar" component={CaraCepatLimaDinar} durationInFrames={v51.tl.total} {...common} />
     <Composition id="DividenSepuluhRibu" component={DividenSepuluhRibu} durationInFrames={v52.tl.total} {...common} />
+    <Composition id="KayaVsMewah" component={KayaVsMewah} durationInFrames={v53.tl.total} {...common} />
+    <Composition id="GajiHabis" component={GajiHabis} durationInFrames={v54.tl.total} {...common} />
+    <Composition id="EmasJatuh30" component={EmasJatuh30} durationInFrames={v55.tl.total} {...common} />
+    <Composition id="EmpatTipsTenang" component={EmpatTipsTenang} durationInFrames={v56.tl.total} {...common} />
+    <Composition id="DompetEmas" component={DompetEmas} durationInFrames={v57.tl.total} {...common} />
+    <Composition id="InflasiSejuta" component={InflasiSejuta} durationInFrames={v58.tl.total} {...common} />
+    <Composition id="SatuDinarKambing" component={SatuDinarKambing} durationInFrames={v59.tl.total} {...common} />
+    <Composition id="KahwinDenganEmas" component={KahwinDenganEmas} durationInFrames={v60.tl.total} {...common} />
+    <Composition id="TugasDealer" component={TugasDealer} durationInFrames={v61.tl.total} {...common} />
+    <Composition id="TelefonHarta" component={TelefonHarta} durationInFrames={v62.tl.total} {...common} />
+    <Composition id="MakinSeniorSibuk" component={MakinSeniorSibuk} durationInFrames={v63.tl.total} {...common} />
+    <Composition id="BisnesDiwarisi" component={BisnesDiwarisi} durationInFrames={v64.tl.total} {...common} />
+    <Composition id="FormulaSeribu" component={FormulaSeribu} durationInFrames={v65.tl.total} {...common} />
+    <Composition id="TestimoniIncome" component={TestimoniIncome} durationInFrames={v66.tl.total} {...common} />
+    <Composition id="KisahTuanMudaRahman" component={KisahTuanMudaRahman} durationInFrames={v67.tl.total} {...common} />
   </>
 );

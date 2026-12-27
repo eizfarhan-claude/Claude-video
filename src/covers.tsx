@@ -5,9 +5,9 @@ import React from 'react';
 import {AbsoluteFill, Img, staticFile, Still} from 'remotion';
 import {FONT, FONT2, GOLD} from './engine/theme';
 
-export type CoverBProps = {id: string; frame: number; kicker: string; white: string; gold: string; sub: string; zoom?: number; shiftY?: number; ig?: boolean};
+export type CoverBProps = {id: string; frame: number; kicker: string; white: string; gold: string; sub: string; zoom?: number; shiftY?: number; ig?: boolean; whiteMax?: number};
 
-export const CoverB: React.FC<CoverBProps> = ({id, kicker, white, gold, sub, zoom = 1.18, shiftY = 40, ig = false}) => {
+export const CoverB: React.FC<CoverBProps> = ({id, kicker, white, gold, sub, zoom = 1.18, shiftY = 40, ig = false, whiteMax = 118}) => {
   const fit = (txt: string, max: number, k: number) => Math.min(max, Math.floor(980 / (k * txt.length)));
   // IG: the 1920 design viewed through a 1350-tall window, title block raised so it fits the 4:5 frame
   const offset = ig ? -300 : 0;
@@ -20,7 +20,7 @@ export const CoverB: React.FC<CoverBProps> = ({id, kicker, white, gold, sub, zoo
       <AbsoluteFill style={{background: `linear-gradient(180deg, rgba(5,6,10,0) 0%, rgba(5,6,10,0) ${ig ? 50 : 55}%, rgba(5,6,10,0.78) ${ig ? 63 : 66}%, rgba(5,6,10,0.93) ${ig ? 78 : 80}%, rgba(5,6,10,0.97) 100%)`}} />
       <div style={{position: 'absolute', left: 30, right: 30, top: top + offset, display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
         <div style={{fontFamily: FONT, fontWeight: 800, fontSize: 40, letterSpacing: 3, color: '#1d1300', background: '#F5C84C', borderRadius: 16, padding: '10px 28px', textTransform: 'uppercase'}}>{kicker}</div>
-        <div style={{marginTop: 26, fontFamily: FONT, fontWeight: 900, fontSize: fit(white, 118, 0.67), lineHeight: 1.0, letterSpacing: -1, whiteSpace: 'nowrap', color: 'white', textAlign: 'center', textShadow: '0 6px 18px rgba(0,0,0,0.6)'}}>{white}</div>
+        <div style={{marginTop: 26, fontFamily: FONT, fontWeight: 900, fontSize: fit(white, whiteMax, 0.67), lineHeight: 1.0, letterSpacing: -1, whiteSpace: 'nowrap', color: 'white', textAlign: 'center', textShadow: '0 6px 18px rgba(0,0,0,0.6)'}}>{white}</div>
         <div style={{marginTop: 8, fontFamily: FONT, fontWeight: 900, fontSize: fit(gold, 140, 0.7), lineHeight: 1.0, letterSpacing: -1, whiteSpace: 'nowrap', textAlign: 'center',
           backgroundImage: GOLD, WebkitBackgroundClip: 'text', backgroundClip: 'text', color: 'transparent',
           filter: 'drop-shadow(0 5px 0 rgba(90,55,0,0.9)) drop-shadow(0 12px 22px rgba(0,0,0,0.6))'}}>{gold}</div>
@@ -54,6 +54,21 @@ export const COVERS: Record<string, CoverBProps> = {
   v42: {id: 'v42', frame: 2385, kicker: 'Hadiah hujung tahun', white: 'TERIMA KASIH FOLLOWER!', gold: 'EBOOK EMAS PERCUMA', sub: 'Download di pg2u.my/izzat'},
   v50: {id: 'v50', frame: 380, kicker: 'Simpanan emas', white: '5 MATLAMAT DENGAN', gold: '5 DINAR EMAS', sub: 'Kahwin, rumah, umrah, haji & persaraan'},
   v51: {id: 'v51', frame: 2460, kicker: 'Simpanan emas', white: 'CARA CEPAT MILIKI', gold: '5 DINAR EMAS', sub: 'RM600 sebulan selama 2 tahun'},
+  v53: {id: 'v53', frame: 1714, kicker: 'Formula kaya', white: 'KAYA LAIN,', gold: 'MEWAH PUN LAIN', sub: 'Ramai keliru dua benda ini'},
+  v54: {id: 'v54', frame: 2434, kicker: 'Kesilapan ramai', white: 'GAJI MASUK,', gold: 'TERUS HABIS?', sub: 'Simpan dulu, baru belanja'},
+  v55: {id: 'v55', frame: 1162, kicker: 'Disember 2026', white: 'HARGA EMAS JATUH', gold: 'RUGI ATAU PELUANG?', sub: 'Apa patut penyimpan emas buat'},
+  v56: {id: 'v56', frame: 874, kicker: 'Harga naik atau turun', white: '4 TIPS SIMPAN EMAS', gold: 'DENGAN TENANG', sub: 'Tak perlu risau tengok harga'},
+  v57: {id: 'v57', frame: 706, kicker: 'Cuba letak dalam dompet', white: 'EMAS ATAU DUIT', gold: 'MANA HABIS DULU?', sub: 'Cara mudah jaga simpanan'},
+  v58: {id: 'v58', frame: 2002, kicker: 'Inflasi Malaysia', white: 'SIMPAN DUIT 10 TAHUN', gold: 'NILAINYA HILANG?', sub: 'Jumlah sama, kuasa beli lain'},
+  v59: {id: 'v59', frame: 3394, kicker: 'Ramai salah faham', white: 'EMAS BERTAMBAH', gold: 'NILAI? TAK!', sub: '1 dinar = seekor kambing', whiteMax: 96},
+  v60: {id: 'v60', frame: 34, kicker: '6 tahun simpan emas', white: 'KAHWIN + SETTLE KERETA', gold: 'DENGAN EMAS', sub: 'Kisah saya sendiri'},
+  v61: {id: 'v61', frame: 4848, kicker: 'Ramai salah faham', white: 'TUGAS DEALER', gold: 'SEBENARNYA APA?', sub: 'Tak perlu jual stok & postage'},
+  v62: {id: 'v62', frame: 1930, kicker: 'Ramai salah jawab', white: 'HARTA PALING MAHAL', gold: 'TELEFON ANDA?', sub: 'Harta tambah duit dalam poket'},
+  v63: {id: 'v63', frame: 2160, kicker: 'Tengok senior anda', white: 'MAKIN SENIOR,', gold: 'MAKIN SIBUK?', sub: 'Bina kebebasan masa untuk keluarga'},
+  v64: {id: 'v64', frame: 1776, kicker: 'Buat sekali seumur hidup', white: 'BISNES YANG BOLEH', gold: 'DIWARISI', sub: 'Waris sambung, sistem jaga'},
+  v65: {id: 'v65', frame: 960, kicker: 'Formula 1,000 penyimpan', white: 'INCOME RM5,000', gold: 'MACAM MANA KIRA?', sub: 'Contoh kiraan, bukan jaminan'},
+  v66: {id: 'v66', frame: 4320, kicker: 'Dari pelbagai latar', white: 'STUDENT, SURI RUMAH,', gold: 'JURURAWAT PUN BOLEH?', sub: 'Bergantung pada usaha masing-masing'},
+  v67: {id: 'v67', frame: 360, kicker: 'Arwah Tuan Muda Rahman', white: 'BELIAU DAH TIADA,', gold: 'BISNESNYA MASIH ADA', sub: 'Dikongsi dengan izin keluarga'},
 };
 
 export const CoverStills: React.FC = () => (

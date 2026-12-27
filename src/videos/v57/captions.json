@@ -1,0 +1,614 @@
+[
+{
+"text": "Dulu",
+"start": 0.0,
+"end": 0.119,
+"section": "hook"
+},
+{
+"text": "saya",
+"start": 0.06,
+"end": 0.358,
+"section": "hook"
+},
+{
+"text": "masuk",
+"start": 0.36,
+"end": 0.618,
+"section": "hook"
+},
+{
+"text": "seminar",
+"start": 0.62,
+"end": 1.138,
+"section": "hook"
+},
+{
+"text": "dia",
+"start": 1.14,
+"end": 1.578,
+"section": "hook"
+},
+{
+"text": "ajar",
+"start": 1.58,
+"end": 1.818,
+"section": "hook"
+},
+{
+"text": "satu",
+"start": 1.82,
+"end": 1.918,
+"section": "hook"
+},
+{
+"text": "cara,",
+"start": 1.92,
+"end": 2.198,
+"section": "hook"
+},
+{
+"text": "bandingkan",
+"start": 2.44,
+"end": 2.938,
+"section": "hook"
+},
+{
+"text": "duit",
+"start": 2.94,
+"end": 3.538,
+"section": "hook"
+},
+{
+"text": "dengan",
+"start": 3.54,
+"end": 3.718,
+"section": "hook"
+},
+{
+"text": "emas.",
+"start": 3.72,
+"end": 4.018,
+"section": "hook"
+},
+{
+"text": "Macam",
+"start": 4.04,
+"end": 4.278,
+"section": "hook"
+},
+{
+"text": "mana",
+"start": 4.28,
+"end": 4.378,
+"section": "hook"
+},
+{
+"text": "nak",
+"start": 4.38,
+"end": 4.538,
+"section": "hook"
+},
+{
+"text": "banding?",
+"start": 4.54,
+"end": 4.938,
+"section": "hook"
+},
+{
+"text": "Letak",
+"start": 5.04,
+"end": 5.498,
+"section": "hook"
+},
+{
+"text": "duit",
+"start": 5.5,
+"end": 5.718,
+"section": "hook"
+},
+{
+"text": "dalam",
+"start": 5.72,
+"end": 5.878,
+"section": "hook"
+},
+{
+"text": "dompet.",
+"start": 5.88,
+"end": 6.238,
+"section": "hook"
+},
+{
+"text": "Saya",
+"start": 6.34,
+"end": 6.478,
+"section": "hook"
+},
+{
+"text": "pernah",
+"start": 6.48,
+"end": 6.678,
+"section": "buat"
+},
+{
+"text": "buat",
+"start": 6.68,
+"end": 6.898,
+"section": "buat"
+},
+{
+"text": "memang",
+"start": 6.9,
+"end": 7.398,
+"section": "buat"
+},
+{
+"text": "saya",
+"start": 7.4,
+"end": 7.458,
+"section": "buat"
+},
+{
+"text": "buat",
+"start": 7.46,
+"end": 7.698,
+"section": "buat"
+},
+{
+"text": "letak",
+"start": 7.7,
+"end": 8.098,
+"section": "buat"
+},
+{
+"text": "5",
+"start": 8.1,
+"end": 8.258,
+"section": "buat"
+},
+{
+"text": "gram",
+"start": 8.26,
+"end": 8.538,
+"section": "buat"
+},
+{
+"text": "dalam",
+"start": 8.54,
+"end": 8.718,
+"section": "buat"
+},
+{
+"text": "dompet.",
+"start": 8.72,
+"end": 9.138,
+"section": "buat"
+},
+{
+"text": "Sampai",
+"start": 9.28,
+"end": 9.5,
+"section": "buat"
+},
+{
+"text": "hancur",
+"start": 9.5,
+"end": 9.78,
+"section": "buat"
+},
+{
+"text": "5",
+"start": 9.78,
+"end": 9.898,
+"section": "buat"
+},
+{
+"text": "gram.",
+"start": 9.9,
+"end": 10.138,
+"section": "buat"
+},
+{
+"text": "Sebab",
+"start": 10.72,
+"end": 11.0,
+"section": "buat"
+},
+{
+"text": "saya",
+"start": 11.0,
+"end": 11.25,
+"section": "buat"
+},
+{
+"text": "masa",
+"start": 11.25,
+"end": 11.5,
+"section": "buat"
+},
+{
+"text": "tu",
+"start": 11.667,
+"end": 11.885,
+"section": "buat"
+},
+{
+"text": "naik",
+"start": 11.887,
+"end": 12.385,
+"section": "buat"
+},
+{
+"text": "motor,",
+"start": 12.387,
+"end": 12.545,
+"section": "buat"
+},
+{
+"text": "jadi",
+"start": 12.767,
+"end": 13.125,
+"section": "buat"
+},
+{
+"text": "kadang-kadang",
+"start": 13.127,
+"end": 13.545,
+"section": "buat"
+},
+{
+"text": "kena",
+"start": 13.547,
+"end": 13.685,
+"section": "buat"
+},
+{
+"text": "hujan,",
+"start": 13.687,
+"end": 14.085,
+"section": "buat"
+},
+{
+"text": "sampai",
+"start": 14.167,
+"end": 14.545,
+"section": "buat"
+},
+{
+"text": "rosak",
+"start": 14.547,
+"end": 15.185,
+"section": "buat"
+},
+{
+"text": "emas",
+"start": 15.187,
+"end": 15.385,
+"section": "buat"
+},
+{
+"text": "tu",
+"start": 15.387,
+"end": 15.505,
+"section": "buat"
+},
+{
+"text": "letak",
+"start": 15.507,
+"end": 15.655,
+"section": "buat"
+},
+{
+"text": "dalam",
+"start": 15.657,
+"end": 15.805,
+"section": "buat"
+},
+{
+"text": "dompet.",
+"start": 15.807,
+"end": 16.105,
+"section": "buat"
+},
+{
+"text": "Ambil",
+"start": 16.207,
+"end": 16.605,
+"section": "cabar"
+},
+{
+"text": "saranan",
+"start": 16.607,
+"end": 16.965,
+"section": "cabar"
+},
+{
+"text": "daripada",
+"start": 16.967,
+"end": 17.465,
+"section": "cabar"
+},
+{
+"text": "pakar",
+"start": 17.467,
+"end": 18.165,
+"section": "cabar"
+},
+{
+"text": "dia",
+"start": 18.167,
+"end": 18.245,
+"section": "cabar"
+},
+{
+"text": "kata",
+"start": 18.247,
+"end": 18.465,
+"section": "cabar"
+},
+{
+"text": "apa,",
+"start": 18.467,
+"end": 18.585,
+"section": "cabar"
+},
+{
+"text": "nak",
+"start": 18.707,
+"end": 18.945,
+"section": "cabar"
+},
+{
+"text": "compare",
+"start": 18.947,
+"end": 19.365,
+"section": "cabar"
+},
+{
+"text": "emas",
+"start": 19.367,
+"end": 19.845,
+"section": "cabar"
+},
+{
+"text": "dengan",
+"start": 19.847,
+"end": 19.945,
+"section": "cabar"
+},
+{
+"text": "duit,",
+"start": 19.947,
+"end": 20.265,
+"section": "cabar"
+},
+{
+"text": "cuba",
+"start": 20.267,
+"end": 20.565,
+"section": "cabar"
+},
+{
+"text": "letak",
+"start": 20.567,
+"end": 20.925,
+"section": "cabar"
+},
+{
+"text": "5",
+"start": 20.927,
+"end": 21.065,
+"section": "cabar"
+},
+{
+"text": "gram",
+"start": 21.067,
+"end": 21.365,
+"section": "cabar"
+},
+{
+"text": "dalam",
+"start": 21.367,
+"end": 21.645,
+"section": "cabar"
+},
+{
+"text": "dompet.",
+"start": 21.647,
+"end": 22.465,
+"section": "cabar"
+},
+{
+"text": "Cuba",
+"start": 22.987,
+"end": 23.145,
+"section": "cabar"
+},
+{
+"text": "letak",
+"start": 23.147,
+"end": 24.125,
+"section": "cabar"
+},
+{
+"text": "duit,",
+"start": 24.127,
+"end": 24.345,
+"section": "cabar"
+},
+{
+"text": "tengok",
+"start": 24.367,
+"end": 25.005,
+"section": "cabar"
+},
+{
+"text": "yang",
+"start": 25.007,
+"end": 25.105,
+"section": "cabar"
+},
+{
+"text": "mana",
+"start": 25.107,
+"end": 25.325,
+"section": "cabar"
+},
+{
+"text": "habis",
+"start": 25.327,
+"end": 25.565,
+"section": "cabar"
+},
+{
+"text": "dulu.",
+"start": 25.567,
+"end": 25.765,
+"section": "cabar"
+},
+{
+"text": "Dah",
+"start": 26.007,
+"end": 26.225,
+"section": "hasil"
+},
+{
+"text": "dua",
+"start": 26.227,
+"end": 26.445,
+"section": "hasil"
+},
+{
+"text": "tahun,",
+"start": 26.447,
+"end": 26.685,
+"section": "hasil"
+},
+{
+"text": "emas",
+"start": 26.807,
+"end": 27.205,
+"section": "hasil"
+},
+{
+"text": "masih",
+"start": 27.207,
+"end": 27.345,
+"section": "hasil"
+},
+{
+"text": "lagi",
+"start": 27.347,
+"end": 27.525,
+"section": "hasil"
+},
+{
+"text": "5",
+"start": 27.527,
+"end": 27.615,
+"section": "hasil"
+},
+{
+"text": "gram,",
+"start": 27.617,
+"end": 27.885,
+"section": "hasil"
+},
+{
+"text": "tapi",
+"start": 27.947,
+"end": 28.605,
+"section": "hasil"
+},
+{
+"text": "duit",
+"start": 28.607,
+"end": 29.005,
+"section": "hasil"
+},
+{
+"text": "lepas",
+"start": 29.007,
+"end": 29.505,
+"section": "hasil"
+},
+{
+"text": "masuk",
+"start": 29.507,
+"end": 29.805,
+"section": "hasil"
+},
+{
+"text": "ambil,",
+"start": 29.807,
+"end": 30.165,
+"section": "hasil"
+},
+{
+"text": "masuk",
+"start": 30.187,
+"end": 30.405,
+"section": "hasil"
+},
+{
+"text": "ambil,",
+"start": 30.407,
+"end": 30.825,
+"section": "hasil"
+},
+{
+"text": "masuk",
+"start": 30.827,
+"end": 31.045,
+"section": "hasil"
+},
+{
+"text": "ambil,",
+"start": 31.047,
+"end": 31.365,
+"section": "hasil"
+},
+{
+"text": "lagi",
+"start": 31.387,
+"end": 31.485,
+"section": "hasil"
+},
+{
+"text": "tak",
+"start": 31.487,
+"end": 31.685,
+"section": "hasil"
+},
+{
+"text": "ada.",
+"start": 31.687,
+"end": 31.805,
+"section": "hasil"
+},
+{
+"text": "Jadi,",
+"start": 32.0,
+"end": 32.4,
+"section": "cuba"
+},
+{
+"text": "boleh",
+"start": 32.433,
+"end": 32.59,
+"section": "cuba"
+},
+{
+"text": "cuba",
+"start": 32.593,
+"end": 32.851,
+"section": "cuba"
+},
+{
+"text": "buat.",
+"start": 32.853,
+"end": 32.991,
+"section": "cuba"
+}
+]
