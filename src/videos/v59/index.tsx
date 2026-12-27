@@ -15,7 +15,7 @@ const {def, Comp} = quickDef({
     const dua2 = at('hariini', 'dua'), kekal = at('nilai', 'mengekalkan');
     return {
       cards: [
-        {from: S('sifat') + 0.1, to: at('sifat', 'mengekalkan', 1) - 0.1, render: (d, r) => <TitleCard dur={d} icon={<IconShield size={80} />} label="Sifat emas" title="MENGEKALKAN NILAI" size={58} shine />, sfx: 'whoosh_pop', v: 0.34},
+        {from: S('sifat') + 0.1, to: at('sifat', 'harga') - 0.15, render: (d, r) => <TitleCard dur={d} icon={<IconShield size={80} />} label="Sifat emas" title="MENGEKALKAN NILAI" size={58} shine />, sfx: 'whoosh_pop', v: 0.34},
         {from: at('sifat', 'harga') - 0.1, to: E('sifat') + 0.1, render: (d, r) => <BigStat dur={d} label="Harga 1 dinar emas" value={1400} suffix=" tahun" sub="dahulu" subAt={r(tahun) + 10} countTo={40} icon={<IconCoin size={80} />} />},
         {from: S('kisah') + 0.3, to: bagi - 0.1, render: (d) => <TitleCard dur={d} icon={<IconStore size={80} />} label="Satu kisah sahabat" title="URWAH" size={70} />, sfx: 'pop_hard'},
         {from: bagi - 0.05, to: at('kisah', 'tapi') - 0.05, render: (d, r) => <Choices dur={d} items={[{top: 'Diberi', main: '1 DINAR', at: 4}, {top: 'Untuk beli', main: '1 EKOR KAMBING', at: r(at('kisah', 'beli'))}]} />, sfx: 'coins', v: 0.26},

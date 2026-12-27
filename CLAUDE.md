@@ -69,6 +69,14 @@ Owner's timestamps ("0.58", "1.01") are m.ss on the delivered video = output sec
 - Clip ends must not cut the last word ("100 gram tak jelas", v34) — check decay with `scripts/energy20.py <id> a:b`.
 - Finals go back into the Video Editor job: web copy (~30 MB) + cover TT/IG + caption.
 
+## Lessons from owner review (v53–v67: "banyak gagap dan ayat berulang belum ter-cut")
+- **Judge stutters from the audio, never from the captions**: captions had been hand-cleaned, so the text looked fine while the
+  voice still said "belanja, belanja…", "bila dah, bila dah", "8-5, 8-5". Run `scripts/verbatim.py` (stutter-prompt Whisper) and
+  `scripts/ctc_verbatim.py` (literal) on every edit, read them side by side with the captions, and cut every difference.
+- Also cut repeated *ideas*: a sentence restated later (v58 whole last section, v56 "alang-alang dah konsisten…", v64 "Sistem akan jaga").
+- Tools: `scripts/recut.py <id> <old_edl> a-b …` removes source intervals (edges snap to the quietest frame) →
+  `remap-captions.py` → `scripts/cap-phrase.py fixes.json` (re-insert dropped words) → check anchors → audition joins → verbatim again.
+
 ## Pending for v53–v67 (seminar batch)
 - Owner paused the preview re-render: previews in the Video Editor have NO watermark on purpose. The yellow watermark
   "Seminar Kaya Dengan Emas, Temerloh" is already in the code (`quickDef` default) and **must be visible in every final**.

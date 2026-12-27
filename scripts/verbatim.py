@@ -1,34 +1,16 @@
-"""Verbatim look at the EDITED voice around reported times (owner's preview timestamps), keeping stutters/repeats.
-Every word is printed with its output time and the source time it comes from, plus each cut position.
-usage: python3 scripts/verbatim.py v15 18-22 28-32 ...   (output seconds; mm.ss like 1.01 is NOT accepted — use 61-64)"""
-import sys, json, wave, numpy as np
+"""Verbatim (stutter-keeping) Whisper transcript of the EDITED voice, 7 s windows every 5.5 s — judge gagap/repeats from THIS, never from captions.
+usage: OMP_NUM_THREADS=2 python3 scripts/verbatim.py v53 v54 … (run two processes in parallel)"""
+import sys,json,wave,numpy as np
 from faster_whisper import WhisperModel
-vid = sys.argv[1]
-edl = json.load(open(f'src/videos/{vid}/edl.json')); fps = edl['fps']
-w = wave.open(f'public/{vid}/source/voice.wav'); sr = w.getframerate()
-a = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32) / 32768
-parts, spans, t = [], [], 0.0
-for c in edl['clips']:
-    s0 = c['srcFrom'] / fps; s1 = (c['srcFrom'] + c['durationInFrames']) / fps
-    seg = a[int(s0 * sr):int(s1 * sr)]
-    parts.append(seg); spans.append((t, t + len(seg) / sr, s0, c['section'])); t += len(seg) / sr
-x = np.concatenate(parts)[::3]; R = 16000
-def src(o):
-    for t0, t1, s0, sec in spans:
-        if t0 <= o < t1: return s0 + o - t0, sec
-    return None, None
-m = WhisperModel('large-v3', device='cpu', compute_type='int8', cpu_threads=4)
-# a disfluent prompt nudges Whisper to keep repeats/false starts instead of cleaning them up
-PROMPT = 'Saya, saya... eh, yang, yang pertama. Kita, kita boleh, boleh simpan. Ermm, jadi, jadi bagi anda.'
-for spec in sys.argv[2:]:
-    o0, o1 = map(float, spec.split('-'))
-    pad = np.zeros(int(0.4 * R), np.float32)
-    segs, _ = m.transcribe(np.concatenate([pad, x[int(o0 * R):int(o1 * R)], pad]), language='ms', word_timestamps=True, beam_size=5,
-                           condition_on_previous_text=False, initial_prompt=PROMPT, temperature=[0.0, 0.2], no_speech_threshold=0.9, log_prob_threshold=-3)
-    print(f'== {vid} out {o0}-{o1}')
-    cuts = [round(s[0], 2) for s in spans if o0 < s[0] < o1]
-    print('   cuts at out:', cuts)
-    for s in segs:
-        for wd in s.words:
-            o = o0 + wd.start - 0.4; sv, sec = src(o)
-            print(f'   {wd.word.strip():<16} out {o:6.2f}  src {sv if sv is None else round(sv, 2)}  [{sec}]')
+m=WhisperModel('large-v3',device='cpu',compute_type='int8',cpu_threads=2)
+P='Saya, saya... eh, yang, yang pertama. Ki- kita, kita boleh, bo- boleh simpan. Ermm, okey, jadi, jadi bagi anda. Dia tak, dia tak ada.'
+for v in sys.argv[1:]:
+    e=json.load(open(f'src/videos/{v}/edl.json'));w=wave.open(f'public/{v}/source/voice.wav');sr=w.getframerate()
+    a=np.frombuffer(w.readframes(w.getnframes()),np.int16).astype(np.float32)/32768
+    x=np.concatenate([a[int(c['srcFrom']/30*sr):int((c['srcFrom']+c['durationInFrames'])/30*sr)] for c in e['clips']])
+    x=x[:len(x)//3*3].reshape(-1,3).mean(1);R=16000;pad=np.zeros(R//3,np.float32)
+    print('#####',v,flush=True)
+    t=0
+    while t*R<len(x)-R:
+        s,_=m.transcribe(np.concatenate([pad,x[int(t*R):int((t+7)*R)],pad]),language='ms',beam_size=5,condition_on_previous_text=False,initial_prompt=P,temperature=0.0,word_timestamps=True,no_speech_threshold=.95,log_prob_threshold=-5,compression_ratio_threshold=10)
+        print(f'{t:5.1f}',' '.join(f'{q.word.strip()}' for z in s for q in z.words),flush=True); t+=5.5

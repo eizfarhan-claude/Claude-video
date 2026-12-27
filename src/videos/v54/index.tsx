@@ -11,13 +11,13 @@ const {def, Comp} = quickDef({
   id: 'v54', edl, captions, musicAt: 20,
   tag: 'Kesilapan ramai', line1: 'GAJI MASUK,', line2: 'TERUS HABIS?', introShift: 48, cta: 'Nak mula simpan emas?',
   build: ({at, sectionStart: S, sectionEnd: E}) => {
-    const belanja = at('sebab', 'belanja', 1), lebih = at('sebab', 'lebih'), salah = at('sebab', 'formula');
+    const belanja = at('sebab', 'dapat', 1), lebih = at('sebab', 'lebih'), salah = at('sebab', 'formula');
     const rm3 = at('sepuluh', 'gaji', 1), rm5 = at('sepuluh', 'gaji', 2), baki = at('sepuluh', 'baki');
     const bawah = at('beza', 'bawah'), tukar = at('tukar', 'tukar'), baru = at('tukar', 'barulah');
     return {
       cards: [
         {from: S('sebab') + 0.1, to: belanja - 0.1, render: (d) => <TitleCard dur={d} icon={<IconWallet size={80} />} label="Bila dapat gaji" title="FOKUS BELANJA DULU" size={54} gold={false} />, sfx: 'whoosh_pop', v: 0.34},
-        {from: belanja - 0.1, to: salah - 0.1, render: (d, r) => <CycleCard dur={d} label="Kitaran setiap bulan" nodes={[{text: 'Gaji RM3,000', at: 2}, {text: 'Belanja…', at: r(belanja + 2.0)}, {text: 'Simpan?', at: r(lebih + 0.6)}]} loopAt={r(belanja + 2.0)} />},
+        {from: belanja - 0.1, to: salah - 0.1, render: (d, r) => <CycleCard dur={d} label="Kitaran setiap bulan" nodes={[{text: 'Gaji RM3,000', at: 2}, {text: 'Belanja…', at: r(at('sebab', 'belanja', 1))}, {text: 'Simpan?', at: r(lebih)}]} loopAt={r(at('sebab', 'belanja', 1))} />},
         {from: salah - 0.1, to: E('sebab') + 0.1, render: (d) => <TitleCard dur={d} icon={<IconX size={80} />} label="Ini adalah" title="FORMULA YANG SALAH" gold={false} size={54} />, sfx: 'buzzer', v: 0.16},
         {from: at('salah', 'jadi'), to: E('salah') + 0.1, render: (d, r) => <Choices dur={d} items={[{top: 'Duit banyak', main: 'BELANJA LEBIH', at: 3, bad: true}, {top: 'Duit sikit', main: 'BELANJA SIKIT', at: r(at('salah', 'sikit'))}]} />},
         {from: S('betul') + 0.05, to: E('betul') + 0.15, render: (d, r) => <TitleCard dur={d} icon={<IconTarget size={80} />} label="Formula yang betul" title="TOLAK DULU TABUNGAN" size={54} sub="sebaik sahaja dapat gaji" subAt={r(at('betul', 'tolak')) + 8} shine />, sfx: 'whoosh_pop', v: 0.36},
