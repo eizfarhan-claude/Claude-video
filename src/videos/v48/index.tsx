@@ -114,5 +114,7 @@ export const v48: VideoDef = {
   focus: {to: E('hook') + 0.15},
   smooth: 5,
   softZoom: true,
+  outline: true,
+  introZoom: 0.1,
 };
 export const DapatDividenAsb: React.FC<EditProps> = (p) => <Edit def={v48} {...p} />;

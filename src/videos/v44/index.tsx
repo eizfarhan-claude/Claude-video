@@ -102,5 +102,7 @@ export const v44: VideoDef = {
   focus: {to: E('hook') + 0.15},
   smooth: 5,
   softZoom: true,
+  outline: true,
+  introZoom: 0.1,
 };
 export const SepuluhRibuDuaTahun: React.FC<EditProps> = (p) => <Edit def={v44} {...p} />;

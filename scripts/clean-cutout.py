@@ -59,5 +59,19 @@ for v in args:
             for c in range(1, k):       # holes closed in by body + laptop + table: fill trousers / lilac shirt / hands, leave the beige wall
                 if st[c, 4] < 40000 and st[c, 0] > 0 and st[c, 0] + st[c, 2] < 1080 and not wall(im[lab == c].mean(0)):
                     s = np.maximum(s, cv2.GaussianBlur(cv2.dilate((lab == c).astype(np.uint8), el(9)).astype(np.float32), (0, 0), 1.2))
+        if not table:   # home studio (v43-v49): hands/cards held low in front of the body left holes open to the bottom edge
+            # below the chin the silhouette may only widen downwards (fills the gap under a hand at the frame edge)
+            b = s > .5; y1 = 900; L = np.full(1920, 1080); R = np.full(1920, -1)
+            rows = np.where(b[y1:].any(1))[0] + y1
+            if len(rows):
+                L[rows] = b[rows].argmax(1); R[rows] = 1079 - b[rows, ::-1].argmax(1)
+                L[y1:] = np.minimum.accumulate(L[y1:]); R[y1:] = np.maximum.accumulate(R[y1:])
+                xs = np.arange(1080)[None, :]; f = ((xs >= L[:, None]) & (xs <= R[:, None])).astype(np.float32); f[:y1] = 0
+                s = np.maximum(s, cv2.GaussianBlur(f, (0, 0), 1.5))
+            k, lab, st, _ = cv2.connectedComponentsWithStats((s < .5).astype(np.uint8), connectivity=4)
+            for c in range(1, k):       # fill background blobs not connected to the top (hands at the frame edge or held low in front of the body)
+                x0, y0, w0, h0, ar = st[c]
+                if ar < 200000 and y0 > 0:
+                    s = np.maximum(s, cv2.GaussianBlur(cv2.dilate((lab == c).astype(np.uint8), el(9)).astype(np.float32), (0, 0), 1.2))
         im = cv2.imdecode(I[i], 1); cv2.imwrite(f'{d}/{n}.webp', np.dstack([im, (s * 255).astype(np.uint8)]), [cv2.IMWRITE_WEBP_QUALITY, 92])
     print(v, len(num), 'cut-outs cleaned')

@@ -125,5 +125,7 @@ export const v45: VideoDef = {
   focus: {to: E('hook') + 0.15},
   smooth: 5,
   softZoom: true,
+  outline: true,
+  introZoom: 0.1,
 };
 export const PetakBulat: React.FC<EditProps> = (p) => <Edit def={v45} {...p} />;

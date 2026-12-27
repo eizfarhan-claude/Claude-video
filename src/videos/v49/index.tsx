@@ -146,5 +146,7 @@ export const v49: VideoDef = {
   focus: {to: E('hook') + 0.15},
   smooth: 5,
   softZoom: true,
+  outline: true,
+  introZoom: 0.1,
 };
 export const SimpanSikitSikit: React.FC<EditProps> = (p) => <Edit def={v49} {...p} />;
