@@ -23,7 +23,7 @@ for v in args:
         q = cv2.resize(cv2.imread(f'{raw}/{n}.webp', cv2.IMREAD_UNCHANGED), (540, 960), interpolation=cv2.INTER_AREA); a = q[:, :, 3].copy()
         B, G, Rr = (q[:, :, k].astype(int) for k in range(3))   # bright pink packet on the seminar table is not the speaker
         pink = cv2.dilate(((Rr > 190) & (Rr - G > 40) & (B > 120)).astype(np.uint8), el(17)); pink[:620] = 0
-        if table: a[pink > 0] = 0   # elsewhere this would punch holes in bright hands (v52)
+        if table: a[pink > 0] = 0   # seminar packet only — a bright palm matches the same colour (v39)
         b = cv2.morphologyEx((a > 150).astype(np.uint8), cv2.MORPH_OPEN, el(13))
         k, lab, st, _ = cv2.connectedComponentsWithStats(b)
         b = (lab == 1 + np.argmax(st[1:, 4])).astype(np.uint8) if k > 1 else b
@@ -60,10 +60,11 @@ for v in args:
             for c in range(1, k):       # holes closed in by body + laptop + table: fill trousers / lilac shirt / hands, leave the beige wall
                 if st[c, 4] < 40000 and st[c, 0] > 0 and st[c, 0] + st[c, 2] < 1080 and not wall(im[lab == c].mean(0)):
                     s = np.maximum(s, cv2.GaussianBlur(cv2.dilate((lab == c).astype(np.uint8), el(9)).astype(np.float32), (0, 0), 1.2))
-        else:                       # small gaps between card, fingers and body would get their own outline: fill them
+        if not table:   # face-to-camera: pocket between arm and body open only at the bottom edge = outlined hole (v39) → fill
             k, lab, st, _ = cv2.connectedComponentsWithStats((s < .5).astype(np.uint8), connectivity=4)
             for c in range(1, k):
-                if st[c, 4] < 9000:
+                x, y, w, h, a = st[c]
+                if (a < 40000 and x > 0 and y > 0 and x + w < 1080) or (a < 60000 and y > 1500 and y + h == 1920):
                     s = np.maximum(s, cv2.GaussianBlur(cv2.dilate((lab == c).astype(np.uint8), el(9)).astype(np.float32), (0, 0), 1.2))
         im = cv2.imdecode(I[i], 1); cv2.imwrite(f'{d}/{n}.webp', np.dstack([im, (s * 255).astype(np.uint8)]), [cv2.IMWRITE_WEBP_QUALITY, 92])
     print(v, len(num), 'cut-outs cleaned')
