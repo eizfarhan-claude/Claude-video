@@ -77,6 +77,9 @@ Owner's timestamps ("0.58", "1.01") are m.ss on the delivered video = output sec
 - Tools: `scripts/recut.py <id> <old_edl> a-b …` removes source intervals (edges snap to the quietest frame) →
   `remap-captions.py` → `scripts/cap-phrase.py fixes.json` (re-insert dropped words) → check anchors → audition joins → verbatim again.
 
+- **Not too tight for live talks** (owner: "cutting jangan rapat sangat, supaya nampak lebih nature"): after the stutter cuts run
+  `python3 scripts/loosen.py <old_edl_dir> <id>` — gives real pauses back (silence only, up to 0.8 s) and removes needless jump cuts.
+
 ## Pending for v53–v67 (seminar batch)
 - Previews re-cut and re-uploaded 27 Dis 2026 with the yellow watermark "Seminar Kaya Dengan Emas, Temerloh" (`quickDef` default);
   it **must be visible in every final**.

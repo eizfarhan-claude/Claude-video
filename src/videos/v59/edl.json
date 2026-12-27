@@ -1,937 +1,919 @@
 {
  "fps": 30,
- "durationInFrames": 1517,
+ "durationInFrames": 1653,
  "clips": [
   {
    "section": "hook",
    "srcFrom": 144,
-   "durationInFrames": 242,
+   "durationInFrames": 252,
    "outFrom": 0
   },
   {
    "section": "sifat",
-   "srcFrom": 899,
-   "durationInFrames": 75,
-   "outFrom": 242
+   "srcFrom": 891,
+   "durationInFrames": 99,
+   "outFrom": 252
   },
   {
    "section": "sifat",
-   "srcFrom": 1008,
-   "durationInFrames": 106,
-   "outFrom": 317
+   "srcFrom": 1000,
+   "durationInFrames": 121,
+   "outFrom": 351
   },
   {
    "section": "kisah",
    "srcFrom": 1141,
    "durationInFrames": 93,
-   "outFrom": 423
+   "outFrom": 472
   },
   {
    "section": "kisah",
-   "srcFrom": 1499,
-   "durationInFrames": 106,
-   "outFrom": 516
-  },
-  {
-   "section": "kisah",
-   "srcFrom": 1618,
-   "durationInFrames": 9,
-   "outFrom": 622
+   "srcFrom": 1495,
+   "durationInFrames": 132,
+   "outFrom": 565
   },
   {
    "section": "kisah",
    "srcFrom": 1631,
-   "durationInFrames": 104,
-   "outFrom": 631
+   "durationInFrames": 112,
+   "outFrom": 697
   },
   {
    "section": "kisah",
    "srcFrom": 1751,
-   "durationInFrames": 87,
-   "outFrom": 735
+   "durationInFrames": 328,
+   "outFrom": 809
   },
   {
    "section": "kisah",
-   "srcFrom": 1851,
-   "durationInFrames": 187,
-   "outFrom": 822
-  },
-  {
-   "section": "kisah",
-   "srcFrom": 2045,
-   "durationInFrames": 24,
-   "outFrom": 1009
-  },
-  {
-   "section": "kisah",
-   "srcFrom": 2227,
-   "durationInFrames": 118,
-   "outFrom": 1033
+   "srcFrom": 2219,
+   "durationInFrames": 136,
+   "outFrom": 1137
   },
   {
    "section": "hariini",
-   "srcFrom": 2661,
-   "durationInFrames": 211,
-   "outFrom": 1151
+   "srcFrom": 2653,
+   "durationInFrames": 219,
+   "outFrom": 1273
   },
   {
    "section": "nilai",
-   "srcFrom": 3425,
-   "durationInFrames": 155,
-   "outFrom": 1362
+   "srcFrom": 3419,
+   "durationInFrames": 161,
+   "outFrom": 1492
   }
  ],
  "words": [
   {
    "text": "Emas",
    "start": 0.0,
-   "end": 0.257,
+   "end": 0.256,
    "section": "hook"
   },
   {
    "text": "tak",
    "start": 0.26,
-   "end": 0.397,
+   "end": 0.396,
    "section": "hook"
   },
   {
    "text": "bertambah",
    "start": 0.4,
-   "end": 0.897,
+   "end": 0.896,
    "section": "hook"
   },
   {
    "text": "nilai",
    "start": 0.9,
-   "end": 1.197,
+   "end": 1.196,
    "section": "hook"
   },
   {
    "text": "ya,",
    "start": 1.2,
-   "end": 1.317,
+   "end": 1.316,
    "section": "hook"
   },
   {
    "text": "ramai",
    "start": 1.34,
-   "end": 2.057,
+   "end": 2.056,
    "section": "hook"
   },
   {
    "text": "salah",
    "start": 2.06,
-   "end": 2.177,
+   "end": 2.176,
    "section": "hook"
   },
   {
    "text": "faham",
    "start": 2.18,
-   "end": 2.477,
+   "end": 2.476,
    "section": "hook"
   },
   {
    "text": "emas",
    "start": 2.48,
-   "end": 2.797,
+   "end": 2.796,
    "section": "hook"
   },
   {
    "text": "ni",
    "start": 2.8,
-   "end": 2.877,
+   "end": 2.876,
    "section": "hook"
   },
   {
    "text": "bertambah",
    "start": 2.88,
-   "end": 3.217,
+   "end": 3.216,
    "section": "hook"
   },
   {
    "text": "nilai,",
    "start": 3.22,
-   "end": 3.457,
+   "end": 3.456,
    "section": "hook"
   },
   {
    "text": "emas",
    "start": 3.48,
-   "end": 3.777,
+   "end": 3.776,
    "section": "hook"
   },
   {
    "text": "beranak,",
    "start": 3.78,
-   "end": 4.257,
+   "end": 4.256,
    "section": "hook"
   },
   {
    "text": "simpan",
    "start": 4.26,
-   "end": 5.077,
+   "end": 5.076,
    "section": "hook"
   },
   {
    "text": "jadi",
    "start": 5.08,
-   "end": 5.237,
+   "end": 5.236,
    "section": "hook"
   },
   {
    "text": "untung.",
    "start": 5.24,
-   "end": 5.637,
+   "end": 5.636,
    "section": "hook"
   },
   {
    "text": "Tak,",
    "start": 5.64,
-   "end": 5.797,
+   "end": 5.796,
    "section": "hook"
   },
   {
    "text": "emas",
    "start": 5.86,
-   "end": 6.257,
+   "end": 6.256,
    "section": "hook"
   },
   {
    "text": "hanyalah",
    "start": 6.26,
-   "end": 6.657,
+   "end": 6.656,
    "section": "hook"
   },
   {
    "text": "mengekalkan",
    "start": 6.66,
-   "end": 7.257,
+   "end": 7.256,
    "section": "hook"
   },
   {
    "text": "nilai",
    "start": 7.26,
-   "end": 7.657,
+   "end": 7.656,
    "section": "hook"
   },
   {
    "text": "sahaja.",
    "start": 7.66,
-   "end": 8.017,
+   "end": 8.016,
    "section": "hook"
   },
   {
    "text": "Mengekalkan",
-   "start": 8.133,
-   "end": 8.45,
+   "start": 8.733,
+   "end": 9.049,
    "section": "sifat"
   },
   {
    "text": "nilai",
-   "start": 8.453,
-   "end": 8.77,
+   "start": 9.053,
+   "end": 9.369,
    "section": "sifat"
   },
   {
    "text": "macam",
-   "start": 8.773,
-   "end": 8.93,
+   "start": 9.373,
+   "end": 9.529,
    "section": "sifat"
   },
   {
    "text": "mana?",
-   "start": 8.933,
-   "end": 9.17,
+   "start": 9.533,
+   "end": 9.769,
    "section": "sifat"
   },
   {
    "text": "Kalau",
-   "start": 9.273,
-   "end": 9.59,
+   "start": 9.873,
+   "end": 10.189,
    "section": "sifat"
   },
   {
    "text": "tengok",
-   "start": 9.593,
-   "end": 9.95,
+   "start": 10.193,
+   "end": 10.549,
    "section": "sifat"
   },
   {
    "text": "pada",
-   "start": 9.953,
-   "end": 10.11,
+   "start": 10.553,
+   "end": 10.709,
    "section": "sifat"
   },
   {
    "text": "harga",
-   "start": 10.113,
-   "end": 10.95,
+   "start": 10.713,
+   "end": 12.349,
    "section": "sifat"
   },
   {
    "text": "satu",
-   "start": 10.953,
-   "end": 11.15,
+   "start": 12.353,
+   "end": 12.549,
    "section": "sifat"
   },
   {
    "text": "dinar",
-   "start": 11.153,
-   "end": 11.41,
+   "start": 12.553,
+   "end": 12.809,
    "section": "sifat"
   },
   {
    "text": "emas,",
-   "start": 11.413,
-   "end": 11.77,
+   "start": 12.813,
+   "end": 13.169,
    "section": "sifat"
   },
   {
    "text": "1,400",
-   "start": 11.793,
-   "end": 12.69,
+   "start": 13.193,
+   "end": 14.089,
    "section": "sifat"
   },
   {
    "text": "tahun",
-   "start": 12.693,
-   "end": 13.55,
+   "start": 14.093,
+   "end": 14.949,
    "section": "sifat"
   },
   {
    "text": "dahulu.",
-   "start": 13.553,
-   "end": 13.87,
+   "start": 14.953,
+   "end": 15.269,
    "section": "sifat"
   },
   {
    "text": "Dia",
-   "start": 14.113,
-   "end": 14.231,
+   "start": 15.746,
+   "end": 15.863,
    "section": "kisah"
   },
   {
    "text": "ada",
-   "start": 14.233,
-   "end": 14.371,
+   "start": 15.866,
+   "end": 16.003,
    "section": "kisah"
   },
   {
    "text": "satu",
-   "start": 14.38,
-   "end": 14.557,
+   "start": 16.013,
+   "end": 16.189,
    "section": "kisah"
   },
   {
    "text": "kisah",
-   "start": 14.56,
-   "end": 14.937,
+   "start": 16.193,
+   "end": 16.569,
    "section": "kisah"
   },
   {
    "text": "yang",
-   "start": 14.94,
-   "end": 15.257,
+   "start": 16.573,
+   "end": 16.889,
    "section": "kisah"
   },
   {
    "text": "mana",
-   "start": 15.26,
-   "end": 15.457,
+   "start": 16.893,
+   "end": 17.089,
    "section": "kisah"
   },
   {
    "text": "sahabat",
-   "start": 15.46,
-   "end": 16.097,
+   "start": 17.093,
+   "end": 17.729,
    "section": "kisah"
   },
   {
    "text": "yang",
-   "start": 16.1,
-   "end": 16.197,
+   "start": 17.733,
+   "end": 17.829,
    "section": "kisah"
   },
   {
    "text": "nama",
-   "start": 16.2,
-   "end": 16.517,
+   "start": 17.833,
+   "end": 18.149,
    "section": "kisah"
   },
   {
    "text": "Urwah,",
-   "start": 16.52,
-   "end": 16.937,
+   "start": 18.153,
+   "end": 18.569,
    "section": "kisah"
   },
   {
    "text": "Rasulullah",
-   "start": 16.98,
-   "end": 17.777,
+   "start": 18.613,
+   "end": 19.543,
    "section": "kisah"
   },
   {
    "text": "bagi",
-   "start": 17.78,
-   "end": 18.197,
+   "start": 19.547,
+   "end": 19.963,
    "section": "kisah"
   },
   {
    "text": "satu",
-   "start": 18.2,
-   "end": 18.657,
+   "start": 19.967,
+   "end": 20.423,
    "section": "kisah"
   },
   {
    "text": "dinar",
-   "start": 18.66,
-   "end": 19.057,
+   "start": 20.427,
+   "end": 20.823,
    "section": "kisah"
   },
   {
    "text": "dekat",
-   "start": 19.06,
-   "end": 19.237,
+   "start": 20.827,
+   "end": 21.003,
    "section": "kisah"
   },
   {
    "text": "dia",
-   "start": 19.24,
-   "end": 19.377,
+   "start": 21.007,
+   "end": 21.143,
    "section": "kisah"
   },
   {
    "text": "untuk",
-   "start": 19.38,
-   "end": 19.497,
+   "start": 21.147,
+   "end": 21.263,
    "section": "kisah"
   },
   {
    "text": "beli",
-   "start": 19.5,
-   "end": 19.797,
+   "start": 21.267,
+   "end": 21.563,
    "section": "kisah"
   },
   {
    "text": "satu",
-   "start": 19.8,
-   "end": 19.957,
+   "start": 21.567,
+   "end": 21.723,
    "section": "kisah"
   },
   {
    "text": "ekor",
-   "start": 19.96,
-   "end": 20.143,
+   "start": 21.727,
+   "end": 21.909,
    "section": "kisah"
   },
   {
    "text": "kambing.",
-   "start": 20.146,
-   "end": 20.477,
+   "start": 21.913,
+   "end": 22.243,
    "section": "kisah"
   },
   {
    "text": "Tapi",
-   "start": 20.74,
-   "end": 21.027,
+   "start": 22.94,
+   "end": 23.226,
    "section": "kisah"
   },
   {
    "text": "sebab",
-   "start": 21.027,
-   "end": 21.372,
+   "start": 23.227,
+   "end": 23.571,
    "section": "kisah"
   },
   {
    "text": "kepandaian",
-   "start": 21.372,
-   "end": 22.004,
+   "start": 23.572,
+   "end": 24.203,
    "section": "kisah"
   },
   {
    "text": "dia",
-   "start": 22.007,
-   "end": 22.224,
+   "start": 24.207,
+   "end": 24.423,
    "section": "kisah"
   },
   {
    "text": "meniaga",
-   "start": 22.227,
-   "end": 22.924,
+   "start": 24.427,
+   "end": 25.123,
    "section": "kisah"
   },
   {
    "text": "bercakap,",
-   "start": 22.927,
-   "end": 23.564,
+   "start": 25.127,
+   "end": 25.763,
    "section": "kisah"
   },
   {
    "text": "dia",
-   "start": 23.567,
-   "end": 23.944,
+   "start": 25.767,
+   "end": 26.143,
    "section": "kisah"
   },
   {
    "text": "boleh",
-   "start": 23.947,
-   "end": 24.284,
+   "start": 26.147,
+   "end": 26.483,
    "section": "kisah"
   },
   {
    "text": "miliki",
-   "start": 24.48,
-   "end": 25.099,
+   "start": 26.68,
+   "end": 27.565,
    "section": "kisah"
   },
   {
    "text": "dua",
-   "start": 25.174,
-   "end": 25.491,
+   "start": 27.641,
+   "end": 27.957,
    "section": "kisah"
   },
   {
    "text": "ekor",
-   "start": 25.494,
-   "end": 25.871,
+   "start": 27.961,
+   "end": 28.337,
    "section": "kisah"
   },
   {
    "text": "kambing",
-   "start": 25.874,
-   "end": 26.251,
+   "start": 28.341,
+   "end": 28.717,
    "section": "kisah"
   },
   {
    "text": "dengan",
-   "start": 26.254,
-   "end": 26.451,
+   "start": 28.721,
+   "end": 28.917,
    "section": "kisah"
   },
   {
    "text": "satu",
-   "start": 26.454,
-   "end": 26.811,
+   "start": 28.921,
+   "end": 29.277,
    "section": "kisah"
   },
   {
    "text": "dinar.",
-   "start": 26.814,
-   "end": 27.151,
+   "start": 29.281,
+   "end": 29.617,
    "section": "kisah"
   },
   {
    "text": "Tapi",
-   "start": 27.394,
-   "end": 27.531,
+   "start": 29.861,
+   "end": 30.43,
    "section": "kisah"
   },
   {
    "text": "on",
-   "start": 27.534,
-   "end": 27.671,
+   "start": 30.434,
+   "end": 30.57,
    "section": "kisah"
   },
   {
    "text": "the",
-   "start": 27.674,
-   "end": 27.811,
+   "start": 30.574,
+   "end": 30.71,
    "section": "kisah"
   },
   {
    "text": "way",
-   "start": 27.814,
-   "end": 27.931,
+   "start": 30.714,
+   "end": 30.83,
    "section": "kisah"
   },
   {
    "text": "balik",
-   "start": 27.934,
-   "end": 28.231,
+   "start": 30.834,
+   "end": 31.13,
    "section": "kisah"
   },
   {
    "text": "nak",
-   "start": 28.234,
-   "end": 28.367,
+   "start": 31.134,
+   "end": 31.266,
    "section": "kisah"
   },
   {
    "text": "jumpa",
-   "start": 28.37,
-   "end": 28.571,
+   "start": 31.27,
+   "end": 31.47,
    "section": "kisah"
   },
   {
    "text": "Rasulullah",
-   "start": 28.574,
-   "end": 28.951,
+   "start": 31.474,
+   "end": 31.85,
    "section": "kisah"
   },
   {
    "text": "tu,",
-   "start": 28.954,
-   "end": 29.111,
+   "start": 31.854,
+   "end": 32.01,
    "section": "kisah"
   },
   {
    "text": "dengan",
-   "start": 29.154,
-   "end": 29.671,
+   "start": 32.054,
+   "end": 32.57,
    "section": "kisah"
   },
   {
    "text": "kemahiran",
-   "start": 29.674,
-   "end": 30.131,
+   "start": 32.574,
+   "end": 33.03,
    "section": "kisah"
   },
   {
    "text": "bercakap",
-   "start": 30.134,
-   "end": 30.651,
+   "start": 33.034,
+   "end": 33.55,
    "section": "kisah"
   },
   {
    "text": "lagi,",
-   "start": 30.654,
-   "end": 30.791,
+   "start": 33.554,
+   "end": 33.69,
    "section": "kisah"
   },
   {
    "text": "dia",
-   "start": 30.914,
-   "end": 31.031,
+   "start": 33.814,
+   "end": 33.93,
    "section": "kisah"
   },
   {
    "text": "jual",
-   "start": 31.034,
-   "end": 31.371,
+   "start": 33.934,
+   "end": 34.27,
    "section": "kisah"
   },
   {
    "text": "pula",
-   "start": 31.374,
-   "end": 31.611,
+   "start": 34.274,
+   "end": 34.51,
    "section": "kisah"
   },
   {
    "text": "satu",
-   "start": 31.614,
-   "end": 31.851,
+   "start": 34.514,
+   "end": 34.75,
    "section": "kisah"
   },
   {
    "text": "dinar",
-   "start": 31.854,
-   "end": 32.291,
+   "start": 34.754,
+   "end": 35.19,
    "section": "kisah"
   },
   {
    "text": "untuk",
-   "start": 32.294,
-   "end": 32.911,
+   "start": 35.194,
+   "end": 35.81,
    "section": "kisah"
   },
   {
    "text": "seekor",
-   "start": 32.914,
-   "end": 34.031,
+   "start": 35.814,
+   "end": 37.163,
    "section": "kisah"
   },
   {
    "text": "kambing.",
-   "start": 34.034,
-   "end": 34.311,
+   "start": 37.167,
+   "end": 37.443,
    "section": "kisah"
   },
   {
    "text": "So",
-   "start": 34.474,
-   "end": 34.524,
+   "start": 38.207,
+   "end": 38.257,
    "section": "kisah"
   },
   {
    "text": "dia",
-   "start": 34.514,
-   "end": 34.671,
+   "start": 38.247,
+   "end": 38.403,
    "section": "kisah"
   },
   {
    "text": "balik",
-   "start": 34.674,
-   "end": 35.111,
+   "start": 38.407,
+   "end": 38.843,
    "section": "kisah"
   },
   {
    "text": "jumpa",
-   "start": 35.114,
-   "end": 35.391,
+   "start": 38.847,
+   "end": 39.123,
    "section": "kisah"
   },
   {
    "text": "Rasulullah",
-   "start": 35.394,
-   "end": 35.751,
+   "start": 39.127,
+   "end": 39.483,
    "section": "kisah"
   },
   {
    "text": "dia",
-   "start": 35.754,
-   "end": 35.851,
+   "start": 39.487,
+   "end": 39.583,
    "section": "kisah"
   },
   {
    "text": "bagi,",
-   "start": 35.854,
-   "end": 36.191,
+   "start": 39.587,
+   "end": 39.923,
    "section": "kisah"
   },
   {
    "text": "ini",
-   "start": 36.194,
-   "end": 36.331,
+   "start": 39.927,
+   "end": 40.063,
    "section": "kisah"
   },
   {
    "text": "satu",
-   "start": 36.334,
-   "end": 36.611,
+   "start": 40.067,
+   "end": 40.343,
    "section": "kisah"
   },
   {
    "text": "ekor",
-   "start": 36.614,
-   "end": 36.891,
+   "start": 40.347,
+   "end": 40.623,
    "section": "kisah"
   },
   {
    "text": "kambing,",
-   "start": 36.894,
-   "end": 37.271,
+   "start": 40.627,
+   "end": 41.003,
    "section": "kisah"
   },
   {
    "text": "ini",
-   "start": 37.274,
-   "end": 37.571,
+   "start": 41.007,
+   "end": 41.303,
    "section": "kisah"
   },
   {
    "text": "satu",
-   "start": 37.574,
-   "end": 37.811,
+   "start": 41.307,
+   "end": 41.543,
    "section": "kisah"
   },
   {
    "text": "dinar.",
-   "start": 37.814,
-   "end": 38.091,
+   "start": 41.547,
+   "end": 41.823,
    "section": "kisah"
   },
   {
    "text": "Jadi",
-   "start": 38.214,
-   "end": 38.511,
+   "start": 41.947,
+   "end": 42.843,
    "section": "kisah"
   },
   {
    "text": "tengok,",
-   "start": 38.514,
-   "end": 38.911,
+   "start": 42.847,
+   "end": 43.243,
    "section": "hariini"
   },
   {
    "text": "hari",
-   "start": 38.934,
-   "end": 39.551,
+   "start": 43.267,
+   "end": 43.883,
    "section": "hariini"
   },
   {
    "text": "ni",
-   "start": 39.554,
-   "end": 39.871,
+   "start": 43.887,
+   "end": 44.203,
    "section": "hariini"
   },
   {
    "text": "satu",
-   "start": 39.874,
-   "end": 40.371,
+   "start": 44.207,
+   "end": 44.703,
    "section": "hariini"
   },
   {
    "text": "dinar",
-   "start": 40.374,
-   "end": 40.831,
+   "start": 44.707,
+   "end": 45.163,
    "section": "hariini"
   },
   {
    "text": "boleh",
-   "start": 40.834,
-   "end": 41.111,
+   "start": 45.167,
+   "end": 45.443,
    "section": "hariini"
   },
   {
    "text": "beli",
-   "start": 41.114,
-   "end": 41.351,
+   "start": 45.447,
+   "end": 45.683,
    "section": "hariini"
   },
   {
    "text": "satu",
-   "start": 41.354,
-   "end": 41.451,
+   "start": 45.687,
+   "end": 45.783,
    "section": "hariini"
   },
   {
    "text": "ekor",
-   "start": 41.454,
-   "end": 41.671,
+   "start": 45.787,
+   "end": 46.003,
    "section": "hariini"
   },
   {
    "text": "kambing?",
-   "start": 41.674,
-   "end": 42.051,
+   "start": 46.007,
+   "end": 46.383,
    "section": "hariini"
   },
   {
    "text": "Yes,",
-   "start": 42.134,
-   "end": 42.651,
+   "start": 46.467,
+   "end": 46.983,
    "section": "hariini"
   },
   {
    "text": "masih",
-   "start": 42.694,
-   "end": 42.951,
+   "start": 47.027,
+   "end": 47.283,
    "section": "hariini"
   },
   {
    "text": "boleh",
-   "start": 42.954,
-   "end": 43.191,
+   "start": 47.287,
+   "end": 47.523,
    "section": "hariini"
   },
   {
    "text": "beli.",
-   "start": 43.194,
-   "end": 43.411,
+   "start": 47.527,
+   "end": 47.743,
    "section": "hariini"
   },
   {
    "text": "Dua",
-   "start": 43.434,
-   "end": 43.591,
+   "start": 47.767,
+   "end": 47.923,
    "section": "hariini"
   },
   {
    "text": "ekor",
-   "start": 43.594,
-   "end": 43.771,
+   "start": 47.927,
+   "end": 48.103,
    "section": "hariini"
   },
   {
    "text": "kambing?",
-   "start": 43.774,
-   "end": 44.111,
+   "start": 48.107,
+   "end": 48.443,
    "section": "hariini"
   },
   {
    "text": "Yes,",
-   "start": 44.134,
-   "end": 44.531,
+   "start": 48.467,
+   "end": 48.863,
    "section": "hariini"
   },
   {
    "text": "masih",
-   "start": 44.574,
-   "end": 44.831,
+   "start": 48.907,
+   "end": 49.163,
    "section": "hariini"
   },
   {
    "text": "boleh",
-   "start": 44.834,
-   "end": 45.051,
+   "start": 49.167,
+   "end": 49.383,
    "section": "hariini"
   },
   {
    "text": "beli.",
-   "start": 45.054,
-   "end": 45.251,
+   "start": 49.387,
+   "end": 49.583,
    "section": "hariini"
   },
   {
    "text": "Maksudnya",
-   "start": 45.434,
-   "end": 45.751,
+   "start": 49.967,
+   "end": 50.283,
    "section": "nilai"
   },
   {
    "text": "apa?",
-   "start": 45.754,
-   "end": 45.911,
+   "start": 50.287,
+   "end": 50.443,
    "section": "nilai"
   },
   {
    "text": "Satu",
-   "start": 46.054,
-   "end": 46.771,
+   "start": 50.587,
+   "end": 51.303,
    "section": "nilai"
   },
   {
    "text": "dinar",
-   "start": 46.774,
-   "end": 47.091,
+   "start": 51.307,
+   "end": 51.623,
    "section": "nilai"
   },
   {
    "text": "ataupun",
-   "start": 47.094,
-   "end": 47.451,
+   "start": 51.627,
+   "end": 51.983,
    "section": "nilai"
   },
   {
    "text": "emas",
-   "start": 47.454,
-   "end": 47.851,
+   "start": 51.987,
+   "end": 52.383,
    "section": "nilai"
   },
   {
    "text": "ini",
-   "start": 47.854,
-   "end": 47.971,
+   "start": 52.387,
+   "end": 52.503,
    "section": "nilai"
   },
   {
    "text": "mengekalkan",
-   "start": 47.974,
-   "end": 48.971,
+   "start": 52.507,
+   "end": 53.503,
    "section": "nilai"
   },
   {
    "text": "nilai",
-   "start": 48.974,
-   "end": 49.331,
+   "start": 53.507,
+   "end": 53.863,
    "section": "nilai"
   },
   {
    "text": "itu",
-   "start": 49.334,
-   "end": 49.431,
+   "start": 53.867,
+   "end": 53.963,
    "section": "nilai"
   },
   {
    "text": "sampai",
-   "start": 49.434,
-   "end": 49.811,
+   "start": 53.967,
+   "end": 54.343,
    "section": "nilai"
   },
   {
    "text": "bila-bila.",
-   "start": 49.814,
-   "end": 50.351,
+   "start": 54.347,
+   "end": 54.883,
    "section": "nilai"
   }
  ]
