@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<title>Studio Poster</title>
+<meta name="claude:search" content="Studio Poster is a poster maker in Malay. A person keeps coloured folders, each holding its own poster templates, taps a template to make a poster, changes words, photos, colours and shapes by dragging or by form, then saves it as PNG, JPG or PDF. Red band, big folder shapes with posters peeking out. Also called: poster app, template folders, flyer maker, Canva-like editor.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700;800;900&family=Baloo+2:wght@400;500;600;700;800&family=Montserrat:wght@400;500;600;700;800;900&family=Oswald:wght@400;500;600;700&family=Pacifico&family=Playfair+Display:wght@400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800;900&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1c1214);--ink:light-dark(#24110f,#fbeeea);--dim:light-dark(#6f5450,#c9aba5);--line:light-dark(#ecd9d4,#49302f);--soft:light-dark(#fdeee9,#2b1c1e);--red:#d9341c;--desk:light-dark(#f3ddd6,#120b0c);--link:light-dark(#b52510,#ff9d8a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(32px,6vw,50px);line-height:1.05;font-weight:900}h2{font-size:24px;line-height:1.15;font-weight:800}
+button,input,select,textarea{font:inherit;color:inherit}
+button{min-height:44px;padding:8px 16px;border:0;border-radius:10px;background:var(--soft);font-weight:700;cursor:pointer}
+button:hover{filter:brightness(.96)}button:disabled{opacity:.4;cursor:default}
+.main{background:var(--red);color:#fff}.ghost{background:none}.bad{color:var(--link)}
+:focus-visible{outline:3px solid #1f7ae0;outline-offset:2px}
+input:not([type=color],[type=range],[type=checkbox]),select,textarea{width:100%;min-height:44px;padding:9px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);font-size:16px}
+textarea{resize:vertical;min-height:52px;display:block;line-height:1.35}
+input[type=color]{width:52px;height:44px;padding:3px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);cursor:pointer}
+input[type=range]{width:100%;height:44px;accent-color:var(--red)}input[type=checkbox]{width:22px;height:22px;accent-color:var(--red)}
+.wrap{max-width:1240px;margin:auto;padding-inline:max(16px,4vw)}
+.top{background:var(--red);color:#fff;padding-block:clamp(22px,4vw,44px)}
+.top .wrap{display:flex;flex-wrap:wrap;gap:14px 20px;align-items:end;justify-content:space-between}
+.top p{margin-top:6px;max-width:52ch}.top button{background:#fff;color:#a82410}.top .ghost{background:#0002;color:#fff}
+.acts{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+#note{background:#ffd23f;color:#3a2200;padding:10px max(16px,4vw);font-weight:600}
+.search{margin-block:22px;max-width:440px}
+.folders{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:34px 26px;padding-block:6px 60px}
+.folder{display:block;position:relative;height:268px;padding:0;border-radius:14px;background:none;text-align:left;width:100%}
+.folder .back{position:absolute;inset:34px 0 0;background:color-mix(in srgb,var(--c) 72%,#000);border-radius:0 14px 14px}
+.folder .back::before{content:"";position:absolute;left:0;top:-20px;width:44%;height:21px;background:inherit;border-radius:12px 12px 0 0}
+.folder canvas{position:absolute;top:8px;height:176px;width:auto;border-radius:4px;box-shadow:0 3px 10px #0005;transition:transform .2s}
+.folder canvas:nth-of-type(1){left:7%;transform:rotate(-5deg)}.folder canvas:nth-of-type(2){left:34%;top:0;transform:rotate(1deg)}.folder canvas:nth-of-type(3){right:6%;transform:rotate(6deg)}
+.folder:hover canvas{transform:translateY(-10px) rotate(0)}
+.folder .front{position:absolute;inset:146px 0 0;background:var(--c);color:var(--t);border-radius:14px;padding:18px 20px;display:flex;flex-direction:column;justify-content:end;box-shadow:0 -3px 10px #0003}
+.folder b{font-size:25px;line-height:1.1;font-weight:900;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.folder span{font-weight:600;font-size:15px}
+.head{background:var(--c);color:var(--t);padding-block:18px 26px}.head button{background:#0002;color:inherit}.head h1{margin-block:12px 14px;overflow-wrap:anywhere}
+.sec{padding-block:26px 10px}.sec>p{color:var(--dim);margin-top:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(46%,190px),1fr));gap:22px 18px;margin-top:16px;align-items:end}
+.card>button{display:block;width:100%;padding:0;background:none;border-radius:6px}.card canvas{display:block;width:100%;border-radius:6px;box-shadow:0 2px 12px #0003}
+.card .new{aspect-ratio:4/5;border:2.5px dashed var(--link);border-radius:8px;color:var(--link);background:var(--soft);font-size:17px;padding:12px}
+.card div{display:flex;align-items:center;gap:4px;margin-top:6px}.card div b{flex:1;font-size:15px;line-height:1.25;overflow-wrap:anywhere}.card div button{padding:0;width:44px;flex:none;background:none;font-size:22px}
+.empty{background:var(--soft);border-radius:14px;padding:30px 22px;text-align:center;margin-top:16px}.empty button{margin-top:14px}
+#ed{height:100%;display:grid;grid-template:auto auto minmax(0,1fr)/minmax(0,1fr) 370px}
+.bar{grid-column:1/-1;background:var(--red);color:#fff;display:flex;gap:8px;padding:8px 12px;align-items:center}
+.bar button{background:#0002;color:#fff;padding-inline:13px}.bar .main{background:#fff;color:#a82410}.bar input{flex:1;max-width:360px;background:#fff!important;color:#24110f;border-color:#fff!important;font-weight:700}
+#stat{font-size:14px;font-weight:600;margin-left:auto;white-space:nowrap}
+.tools{grid-column:1;display:flex;gap:6px;padding:8px 12px;overflow-x:auto;border-bottom:1px solid var(--line)}.tools button{flex:none;font-size:15px;padding-inline:12px}
+#stage{grid-column:1;background:var(--desk);position:relative;overflow:hidden;display:grid;place-items:center}
+#sheet{position:relative;touch-action:none;box-shadow:0 6px 30px #0004;cursor:default}#sheet canvas{display:block;width:100%;height:100%}
+#sel{position:absolute;border:2px solid #1f7ae0;pointer-events:none;box-shadow:0 0 0 1px #fff}#sel i{position:absolute;width:24px;height:24px;border-radius:50%;background:#fff;border:3px solid #1f7ae0;pointer-events:auto;touch-action:none}
+#sel i[data-h=se]{right:-13px;bottom:-13px;cursor:nwse-resize}#sel i[data-h=nw]{left:-13px;top:-13px;cursor:nwse-resize}
+#gx{position:absolute;left:50%;top:0;bottom:0;border-left:2px dashed #1f7ae0;pointer-events:none}
+#panel{grid-column:2;grid-row:2/4;overflow-y:auto;border-left:1px solid var(--line);padding:16px}
+#panel h3{font-size:18px;margin:18px 0 8px}#panel h3:first-child{margin-top:0}
+.f{display:block;margin-bottom:12px}.f>span{display:block;font-size:14px;font-weight:600;color:var(--dim);margin-bottom:4px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:0 10px}.chk{display:flex;gap:9px;align-items:center;min-height:44px;font-weight:600}
+.pics{display:grid;grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:8px;margin-block:10px}.pics button{padding:0;height:84px;overflow:hidden;font-size:13px}.pics img,.pics canvas{width:100%;height:100%;object-fit:contain;display:block}.pics .on{outline:3px solid var(--red)}
+.sw{display:flex;flex-wrap:wrap;gap:8px}.sw button{width:44px;padding:0;border-radius:50%;background:var(--s)}.sw .on{outline:3px solid var(--ink);outline-offset:2px}
+dialog{border:0;border-radius:16px;background:var(--bg);color:var(--ink);padding:22px;width:min(560px,calc(100vw - 32px));max-height:86vh;overflow:auto}dialog::backdrop{background:#1a0a08aa}dialog h2{margin-bottom:14px}dialog .acts{margin-top:18px;justify-content:end}dialog.menu button{display:block;width:100%;text-align:left;margin-top:6px}
+#dlg .grid{grid-template-columns:repeat(auto-fill,minmax(120px,1fr))}
+#toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:#24110f;color:#fff;border-radius:12px;padding:8px 10px 8px 18px;display:flex;gap:12px;align-items:center;font-weight:600;z-index:9;width:max-content;max-width:calc(100vw - 32px);min-height:52px}#toast button{background:#fff2;color:#ffd23f}
+@media(max-width:820px){#ed{grid-template:auto auto minmax(0,1fr) minmax(0,42%)/minmax(0,1fr)}#panel{grid-column:1;grid-row:4;border-left:0;border-top:1px solid var(--line)}.bar{flex-wrap:wrap;gap:6px}.bar input{order:9;flex:1 0 60%;max-width:none}#stat{order:10}.bar .main{margin-left:auto}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div id="note" role="status" hidden></div>
+<main id="view"><div class="top"><div class="wrap"><div><h1>Studio Poster</h1><p>Memuatkan folder anda…</p></div></div></div></main>
+<div id="ed" hidden></div>
+<dialog id="dlg"></dialog>
+<div id="toast" role="status" hidden></div>
+<input type="file" id="file" accept="image/*" hidden>
+<script src="render.js"></script>
+<script src="layouts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
