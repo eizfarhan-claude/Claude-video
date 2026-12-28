@@ -24,6 +24,8 @@ export type VideoDef = {
   audioTail?: boolean;
   /** brightness lift for dark footage (seminar rooms), applied to picture only, not graphics. 1 = off */
   bright?: number;
+  /** frames of the zoom-out/unblur at the end of the intro focus (default 10; owner v64 "smooth transition" → 20) */
+  focusOut?: number;
   /** glowing line around the speaker cut-out during the intro focus (owner asked, v53 sample) */
   outline?: boolean;
   /** false = intro focus WITHOUT the blurred background: the whole picture zooms in smoothly instead (owner's v53 test) */
@@ -61,7 +63,7 @@ const ClipVideo: React.FC<{def: VideoDef; clip: Clip; idx: number; hq: boolean; 
   }, 0);
   const focusEnd = def.focus ? sec(def.focus.to) : -1;
   const focusK = g < focusEnd
-    ? interpolate(g, [0, 8, focusEnd - 10, focusEnd], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.inOut(Easing.cubic)})
+    ? interpolate(g, [0, 8, focusEnd - (def.focusOut ?? 10), focusEnd], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.inOut(Easing.cubic)})
     : 0;
   const blur = def.introBlur !== false;
   // intro zoom: picture and outlined cut-out together, anchored at the top of the head so it stays under the title
