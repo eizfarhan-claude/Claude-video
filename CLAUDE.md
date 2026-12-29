@@ -80,7 +80,9 @@ Owner's timestamps ("0.58", "1.01") are m.ss on the delivered video = output sec
 - **Not too tight for live talks** (owner: "cutting jangan rapat sangat, supaya nampak lebih nature"): after the stutter cuts run
   `python3 scripts/loosen.py <old_edl_dir> <id>` — gives real pauses back (silence only, up to 0.8 s) and removes needless jump cuts.
 
-## Pending for v53–v67 (seminar batch)
-- Previews re-cut and re-uploaded 27 Dis 2026 with the yellow watermark "Seminar Kaya Dengan Emas, Temerloh" (`quickDef` default);
-  it **must be visible in every final**.
-- No small disclaimer line in v64–v67. Render finals only when the owner says so (approve in the app or "render").
+## v53–v67 (seminar batch) — DELIVERED 28–29 Dis 2026
+- Finals (yellow watermark "Seminar Kaya Dengan Emas, Temerloh", `quickDef` default), covers and captions are in the Video Editor jobs.
+  Captions also in `data/captions_seminar_v53-v67.json`. No small disclaimer line in the videos (owner), only in the captions.
+- Owner's last notes: v60 "cutting terlalu rapat" → restore whole sentences, not only pauses; v64 "bagi smooth transition" →
+  fewer cuts + `smooth: 9, focusOut: 20` in `quickDef`.
+- App storage is 1 GB: web copies ~13 MB each (crf 25, maxrate 1.9M); ask the owner before deleting old previews.
