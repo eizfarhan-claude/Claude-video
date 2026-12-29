@@ -53,7 +53,7 @@ export const COVERS: Record<string, CoverBProps> = {
   v41: {id: 'v41', frame: 1260, kicker: 'Dana kahwin', white: 'NAK KAHWIN TAHUN DEPAN?', gold: 'SIMPAN DUIT, BUKAN EMAS', sub: 'Emas untuk dana kahwin 3–5 tahun'},
   v42: {id: 'v42', frame: 2385, kicker: 'Hadiah hujung tahun', white: 'TERIMA KASIH FOLLOWER!', gold: 'EBOOK EMAS PERCUMA', sub: 'Download di pg2u.my/izzat'},
   v43: {id: 'v43', frame: 960, kicker: 'Target 2027', white: 'MENABUNG RM1,000 SEBULAN?', gold: 'TARGET 5 DINAR EMAS', sub: '1 tahun = sekitar 24 gram emas'},
-  v44: {id: 'v44', frame: 1554, kicker: 'Strategi 4 step', white: 'SIMPANAN RM10,000', gold: 'DALAM MASA 2 TAHUN', sub: 'Cukup untuk dana umrah'},
+  v44: {id: 'v44', frame: 463, kicker: 'Strategi 4 step', white: 'SIMPANAN RM10,000', gold: 'DALAM MASA 2 TAHUN', sub: 'Cukup untuk dana umrah'},
   v45: {id: 'v45', frame: 1640, kicker: 'Gold bar vs dinar', white: 'SUKA PETAK ATAU BULAT?', gold: 'GOLD BAR VS DINAR EMAS', sub: 'Beza hanya pada bentuk'},
   v46: {id: 'v46', frame: 1212, kicker: 'Hot item Public Gold', white: 'MILIKI 1 DINAR EMAS', gold: 'DALAM 5 BULAN SAHAJA', sub: '3 langkah mudah'},
   v47: {id: 'v47', frame: 1728, kicker: 'Dividen ASB 2026', white: 'BERITA BAIK!', gold: 'DIVIDEN ASB TERTINGGI', sub: 'Jangan tarah dividen anda'},
