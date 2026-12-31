@@ -69,5 +69,7 @@ Owner's timestamps ("0.58", "1.01") are m.ss on the delivered video = output sec
 - Preview scale must give whole pixels: `--scale=0.6666666666666666`. Fast stills: `scripts/stills.mjs`; long-video ASR: `scripts/edited-asr.py`.
 - **Studio background + lighting** (owner: "Tukar background canva yang lebih menarik dan tambah lighting"): `scripts/studio-bg.py` (needs `raw/rvm.onnx`
   = RobustVideoMatting mobilenetv3 fp32, and `raw/selfie_multiclass.tflite`). Plate from Canva generate-image → export at 1920×1080 → `data/<id>/studio.png`.
-  Rename the graded clip to `source/video_room.mp4`, run 3 shards, concat to `source/video.mp4`, rebuild `video_blur.mp4`. The desk (y 932) hides the laptop.
+  Rename the graded clip to `source/video_room.mp4`, run 3 shards, concat to `source/video.mp4`, rebuild `video_blur.mp4`. Plates are `studio_A…E.png` (per-plate
+  look in `LOOK`); desk = photo wood in `data/desk` (Poly Haven, CC0); the real laptop is kept in front (tracked polygon on `laptop_ref.png`).
+  Background and cut-out must be SHARP (owner: "sharpkan"). Offer background choices as labelled still images first.
   Test stills on hands-up / chair-visible frames first; `SKIN` lines in the log = face or hand was cut.
