@@ -62,7 +62,8 @@ Owner's timestamps ("0.58", "1.01") are m.ss on the delivered video = output sec
 
 # Landscape YouTube videos (v68, Disember 2026 — owner: "Edit macam video" youtu.be/1c-Al3JMZZ8)
 - Engine `src/engine/wide.tsx` (1920×1080), example `src/videos/v68/index.tsx`; graphics anchored in SOURCE seconds via `o()`.
-- Look: no burnt-in subtitles (deliver `.srt` from `scripts/make-srt.py`), speaker left + gold/white text on the darkened right, cream calculation
+- Look: burnt-in subtitles ONLY where no animation is on screen (owner; `subs: true` in the WideDef, whole phrases) + `.srt` from `scripts/make-srt.py`;
+  name tag `name: {…'Izzat Farhan', 'Dealer Public Gold'}`; `floor` keeps desk + laptop in frame; speaker left + gold/white text on the darkened right, cream calculation
   pages with portrait PiP, framed video + cards, hand-drawn graph. The x = 540 / TikTok band rules do not apply here.
 - Selfie-camera clips can be mirrored: check the shirt logo, then `FLIP=1 scripts/prep-wide.sh <id> raw.mov`.
 - Do not start a cream page > 0.5 s before its first number. Never use `backdrop-filter` (ghost head) — use `video_blur.mp4`.

@@ -5,9 +5,10 @@ import type {EditProps, Sfx} from '../../engine/Edit';
 import {makeTimeline, type Edl} from '../../engine/timeline';
 import {BottomCards, C, Calc, HandGraph, Line, Mode, Row, Scene, SideText, WideDef, WideEdit} from '../../engine/wide';
 import edlJson from './edl.json';
+import captionsJson from './captions.json';
 
 const edl = edlJson as Edl;
-const tl = makeTimeline(edl, 45);
+const tl = makeTimeline({...edl, words: captionsJson as Edl['words']}, 45);
 /** source second -> output second (inside a cut: snaps to the next kept frame) */
 const o = (src: number) => {
   const f = src * 30;
@@ -92,5 +93,6 @@ export const v68: WideDef = {
   id: 'v68', tl, scenes, sfx, face: {x: 865, y: 470},
   music: {file: 'bgm.mp3', startAt: 0, gain: 0.5},
   focus: {to: o(4.40)},
+  floor: 1068, subs: true, name: {from: o(9.5) + 0.8, to: o(16.4), name: 'Izzat Farhan', role: 'Dealer Public Gold'},
 };
 export const EmpatJalan: React.FC<EditProps> = (p) => <WideEdit {...p} def={v68} />;

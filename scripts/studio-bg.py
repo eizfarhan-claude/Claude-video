@@ -3,18 +3,18 @@ RobustVideoMatting (raw/rvm.onnx) on a crop around the speaker; only frames used
 stay identical to source/video.mp4, so the edit/graphics need no change. Writes shard files; join with ffmpeg concat.
 usage: studio-bg.py <id> <plate.png> <shard> <nshards> <outdir> | studio-bg.py <id> <plate> still <outdir> <frame>...
 Frames outside the EDL are written as the bare plate."""
-import sys,json,subprocess,numpy as np,cv2,onnxruntime as ort
+import os,sys,json,subprocess,numpy as np,cv2,onnxruntime as ort
 vid,plate,mode=sys.argv[1:4]
 W,H=1920,1080; X0,X1,Y0,Y1=352,1408,216,1080                    # crop fed to the matting net
 DESK=966                                                 # source y of the far edge of the photographic desk; the real laptop stays in front
 FACE=(865,470)
 # look per plate (last letter of the file name): crop (x0,y0,x1,y1 of the image, hides the floor), rim light BGR, glow, desk BGR
 LOOK={'A':dict(wood=('wood_table_worn',0,1.25),rim=(52,110,165),glow=.30,desk=(52,84,122)),
-      'B':dict(wood=('wood_table_001',1,.95),rim=(70,140,200),glow=.42,desk=(30,40,56)),
+      'B':dict(wood=('wood_table_worn',0,1.15),rim=(70,140,200),glow=.40,gamma=.68,gain=1.16,sat=1.12,key=1.04),   # owner: B, "cerahkan warna"
       'C':dict(wood=('wood_table_worn',0,.95),crop=(.17,0,.99,.82),rim=(150,110,80),glow=.12,desk=(38,56,84)),
       'D':dict(wood=('oak_veneer_01',1,1.12),rim=(70,78,84),glow=.0,gain=.90,desk=(110,150,188),sh=.34),
       'E':dict(wood=('wood_table_001',1,.85),crop=(.03,0,.97,.94),rim=(50,120,200),glow=.38,desk=(30,36,46))}
-LK=dict(crop=None,gain=1.0,sh=.20); LK.update(LOOK.get(plate.rsplit('.',1)[0][-1],LOOK['A']))
+LK=dict(crop=None,gain=1.0,sh=.20,gamma=1.0,sat=1.0,key=1.0); LK.update(LOOK.get(plate.rsplit('.',1)[0][-1],LOOK['A'])); LK.update(json.loads(os.environ.get('LOOK','{}')))
 def desk_plate():
     f,rot,g=LK['wood']; t=cv2.imread(f'data/desk/{f}.jpg'); t=cv2.rotate(t,cv2.ROTATE_90_CLOCKWISE) if rot else t
     t=np.hstack([t,t[:,::-1],t]); th,tw=t.shape[:2]; M=cv2.getPerspectiveTransform(np.float32([[0,0],[tw,0],[tw,th*.55],[0,th*.55]]),np.float32([[0,0],[W,0],[W+1500,H-DESK],[-1500,H-DESK]]))
@@ -28,10 +28,11 @@ def plate_img():
     if LK['crop']: x0,y0,x1,y1=LK['crop']; h,w=p.shape[:2]; p=cv2.resize(p[int(y0*h):int(y1*h),int(x0*w):int(x1*w)],(W,H),interpolation=cv2.INTER_LANCZOS4)
     p=cv2.resize(p,(W,int(p.shape[0]*W/p.shape[1])),interpolation=cv2.INTER_AREA); o=(p.shape[0]-H)//2; p=p[o:o+H] if o>=0 else cv2.resize(p,(W,H))
     q=p.astype(np.float32); p=np.clip(q+.55*(q-cv2.GaussianBlur(q,(0,0),1.6)),0,255)   # owner wants the background SHARP: no depth-of-field blur
+    p=255*(p/255)**LK['gamma']; l=p.mean(2,keepdims=True); p=np.clip(l+(p-l)*LK['sat'],0,255)      # brighter / richer plate
     yy,xx=np.mgrid[0:H,0:W].astype(np.float32)
     glow=np.exp(-(((xx-800)/620)**2+((yy-430)/430)**2))[...,None]            # background light behind the speaker
     p=p*LK['gain']*(1.02+LK['glow']*glow)+np.array([10,20,30],np.float32)*glow*(LK['glow']>0)
-    p[DESK:]=desk_plate(); return p
+    p[DESK:]=desk_plate(); return p+np.random.default_rng(1).normal(0,1.3,(H,W,1)).astype(np.float32)      # fine grain: no banding on the smooth wall
 BG=plate_img(); BGc=BG[Y0:Y1,X0:X1]
 yy,xx=np.mgrid[Y0:Y1,X0:X1].astype(np.float32)
 KEY=np.exp(-(((xx-FACE[0]+40)/230)**2+((yy-FACE[1]-20)/260)**2))[...,None]    # soft key light on the face
@@ -81,6 +82,7 @@ def clean(c,a):
     # shirt: saturated red below the shoulders is always the shirt (nothing else red there) -> never let the matte eat a sleeve
     b,g,r=cv2.split(c); d=cv2.subtract(r,cv2.max(g,b)).astype(np.float32); d=np.clip((cv2.GaussianBlur(d,(3,3),0)-85)/45,0,1)
     a=np.maximum(a,d*np.clip((np.arange(h)[:,None]+Y0-585)/15.,0,1).astype(np.float32))
+    a[-28:]=np.maximum(a[-28:],a[-32:-31])                                   # the net fades out at the frame edge: arms run on to the bottom
     clean.lost=float(((skin>.8)&(cv2.resize(a,(w//4,h//4),interpolation=cv2.INTER_AREA)<.4))[:(930-Y0)//4].sum())   # skin cut away (QA)
     return a
 LUT=(255*((np.arange(256)/255.)**.86)).astype(np.float32)                     # lift shadows / mid-tones
@@ -88,7 +90,7 @@ def frame(f,rec):
     c=f[Y0:Y1,X0:X1]; x=(c[...,::-1].astype(np.float32)/255).transpose(2,0,1)[None]
     fg,a,*rec=net.run(None,{'src':x,'r1i':rec[0],'r2i':rec[1],'r3i':rec[2],'r4i':rec[3],'downsample_ratio':R})
     a0=a[0,0]; a=clean(c,np.clip((a0-.06)/.88,0,1)); g=(fg[0].transpose(1,2,0)[...,::-1]*255).clip(0,255); rd=(cv2.subtract(c[...,2],cv2.max(c[...,0],c[...,1]))>85)[...,None]; rd|=((a-a0)>.25)[...,None]; g=np.where(rd,c,g)
-    g=LUT[g.astype(np.uint8)]*(1.0+.13*KEY+.05*BODY)*np.array([.97,1.0,1.03],np.float32)
+    g=LUT[g.astype(np.uint8)]*(1.0+.13*KEY+.05*BODY)*np.array([.97,1.0,1.03],np.float32)*LK['key']
     s=cv2.GaussianBlur(cv2.resize(a,None,fx=.25,fy=.25),(0,0),2.2); s=cv2.resize(s,(a.shape[1],a.shape[0]))
     dx,dy=lap_track(f); L=lap_mask(dx,dy)[...,None]; k0=950-Y0   # forearm on the desk: smooth the ragged edge left by cables
     lo=np.where(L[k0:,:,0]>0,np.maximum(a[k0:],1.0),a[k0:]); a[k0:]=np.clip((cv2.GaussianBlur(cv2.medianBlur((lo*255).astype(np.uint8),21),(0,0),2.2)/255.-.35)/.3,0,1)

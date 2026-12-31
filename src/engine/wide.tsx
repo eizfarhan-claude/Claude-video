@@ -24,13 +24,16 @@ export type WideDef = {
   id: string; tl: Timeline; scenes: Scene[]; sfx: Sfx[];
   music: {file: string; startAt: number; gain: number};
   face: {x: number; y: number};      // eye centre in the 1920×1080 source
+  floor?: number;                    // source y pinned to the bottom of full/side shots (keeps desk + laptop in frame)
+  subs?: boolean;                    // burnt-in subtitles, only while no scene/animation is on screen
+  name?: {from: number; to: number; name: string; role: string};
   focus?: {to: number};              // intro: blurred room + sharp cut-out (public/<id>/fg)
 };
 
 type Cam = {bx: number; by: number; bw: number; bh: number; r: number; s: number; ax: number; ay: number};
 const CAMS: Record<Mode, Cam> = {
   full: {bx: 0, by: 0, bw: 1920, bh: 1080, r: 0, s: 1.16, ax: 0.47, ay: 0.385},
-  side: {bx: 0, by: 0, bw: 1920, bh: 1080, r: 0, s: 1.3, ax: 0.3, ay: 0.385},
+  side: {bx: 0, by: 0, bw: 1920, bh: 1080, r: 0, s: 1.24, ax: 0.3, ay: 0.385},
   cards: {bx: 32, by: 30, bw: 1856, bh: 780, r: 26, s: 1.14, ax: 0.47, ay: 0.4},
   pip: {bx: 1430, by: 245, bw: 410, bh: 590, r: 26, s: 0.88, ax: 0.5, ay: 0.36},
 };
@@ -78,7 +81,9 @@ const Speaker: React.FC<{def: WideDef; clip: Clip; idx: number}> = ({def, clip, 
   const {cam, dark} = useCam(def, g, zoomIn + drift);
   const {bx, by, bw, bh, r, s, ax, ay} = cam;
   const left = Math.max(bw - 1920 * s, Math.min(0, ax * bw - def.face.x * s));
-  const top = Math.max(bh - 1080 * s, Math.min(0, ay * bh - def.face.y * s));
+  const eye = Math.max(bh - 1080 * s, Math.min(0, ay * bh - def.face.y * s));
+  const pin = def.floor ? interpolate(bh, [780, 1080], [0, 1], clamp) : 0;
+  const top = eye + (bh - (def.floor ?? 1080) * s - eye) * pin;
   const fe = def.focus ? sec(def.focus.to) : -1;
   const fk = g < fe ? interpolate(g, [0, 6, fe - 12, fe], [0.6, 1, 1, 0], {...clamp, easing: ease}) : 0;
   const pos: React.CSSProperties = {position: 'absolute', left, top, width: 1920 * s, height: 1080 * s, maxWidth: 'none'};
@@ -230,6 +235,66 @@ const SceneBox: React.FC<{s: Scene}> = ({s}) => {
   return <Offset.Provider value={sec(s.from)}><AbsoluteFill style={{opacity: o}}><R /></AbsoluteFill></Offset.Provider>;
 };
 
+/** subtitles for the stretches without a scene: sentence -> balanced phrases of at most ~42 characters (no orphan words) */
+export const subCues = (words: {text: string; start: number; end: number}[], scenes: {from: number; to: number}[], end: number) => {
+  type W = (typeof words)[number];
+  const runs: W[][] = [];
+  let prev: W | null = null;
+  for (const w of words) {
+    if (!prev || w.start - prev.end > 0.6 || /[.?!]$/.test(prev.text)) runs.push([]);
+    runs[runs.length - 1].push(w); prev = w;
+  }
+  const len = (r: W[]) => r.map((x) => x.text).join(' ').length;
+  const split = (r: W[]): W[][] => {
+    if (len(r) <= 42 || r.length < 2) return [r];
+    let best = 1, score = 1e9;                       // break near the middle, preferably after a comma / before a connector
+    for (let k = 1; k < r.length; k++) {
+      const v = Math.abs(len(r.slice(0, k)) - len(r) / 2) - (/,$/.test(r[k - 1].text) ? 14 : 0) - (/^(dan|yang|untuk|tapi|supaya|kalau|sebab|dengan|dalam|atau)$/i.test(r[k].text) ? 6 : 0);
+      if (v < score) { score = v; best = k; }
+    }
+    return [...split(r.slice(0, best)), ...split(r.slice(best))];
+  };
+  // whole phrases only: a phrase is shown when at least half of it is spoken outside the scenes, clipped to the free time
+  const all = runs.flatMap(split).map((r) => ({a: r[0].start, b: r[r.length - 1].end, w: r.map((x) => x.text)}));
+  return all.map((c, i) => {
+    const e = Math.min(c.b + 0.3, all[i + 1]?.a ?? end);
+    let free: [number, number][] = [[c.a, Math.max(e, Math.min(c.a + 0.6, all[i + 1]?.a ?? end))]];
+    for (const s of scenes) free = free.flatMap(([x, y]) => ([[x, Math.min(y, s.from - 0.05)], [Math.max(x, s.to + 0.25), y]] as [number, number][]).filter(([p, q]) => q > p));
+    const [a, b] = free.sort((p, q) => q[1] - q[0] - (p[1] - p[0]))[0] ?? [0, 0];
+    return {a, b, w: c.w, ok: b - a >= 0.45 * (c.b - c.a) && b - a > 0.45};
+  }).filter((c) => c.ok);
+};
+const Subs: React.FC<{def: WideDef}> = ({def}) => {
+  const g = useCurrentFrame();
+  const cues = useMemo(() => subCues(def.tl.words, def.scenes, def.tl.total / 30), [def]);
+  const c = cues.find((q) => g >= sec(q.a) && g < sec(q.b));
+  if (!c) return null;
+  const k = interpolate(g, [sec(c.a), sec(c.a) + 4], [0, 1], clamp);
+  return (
+    <div style={{position: 'absolute', left: 0, right: 0, bottom: 44, display: 'flex', justifyContent: 'center', opacity: k, transform: `translateY(${(1 - k) * 8}px)`}}>
+      <div style={{background: 'rgba(12,14,22,0.78)', borderRadius: 18, padding: '10px 34px 14px', fontFamily: WFONT, fontWeight: 800, fontSize: 58, lineHeight: 1.2, color: C.white, whiteSpace: 'nowrap'}}>
+        {c.w.map((w, i) => <span key={i} style={{color: /\d/.test(w) ? C.gold : C.white}}>{w}{i < c.w.length - 1 ? ' ' : ''}</span>)}
+      </div>
+    </div>
+  );
+};
+
+/** name lower third, left of the speaker */
+const NameTag: React.FC<{n: NonNullable<WideDef['name']>}> = ({n}) => {
+  const g = useCurrentFrame(), a = sec(n.from), b = sec(n.to);
+  if (g < a || g > b) return null;
+  const k = Math.min(interpolate(g, [a, a + 14], [0, 1], {...clamp, easing: Easing.out(Easing.cubic)}), interpolate(g, [b - 10, b], [1, 0], clamp));
+  return (
+    <div style={{position: 'absolute', left: 36, top: 680, opacity: k, transform: `translateX(${(1 - k) * -40}px)`, display: 'flex', fontFamily: WFONT, background: 'rgba(12,14,22,0.82)', borderRadius: 16, overflow: 'hidden'}}>
+      <div style={{width: 10, background: C.gold}} />
+      <div style={{padding: '14px 24px 17px 20px', whiteSpace: 'nowrap'}}>
+        <div style={{fontSize: 52, fontWeight: 900, color: C.white, lineHeight: 1.15}}>{n.name}</div>
+        <div style={{fontSize: 34, fontWeight: 800, color: C.gold, lineHeight: 1.25}}>{n.role}</div>
+      </div>
+    </div>
+  );
+};
+
 const edgeFade = (f: number, d: number, i: boolean, o: boolean) => interpolate(f, [0, 2, d - 2, d], [i ? 0 : 1, 1, 1, o ? 0 : 1], clamp);
 const joined = (a?: Clip, b?: Clip) => !!a && !!b && Math.abs(a.srcFrom + a.durationInFrames - b.srcFrom) <= 1;
 
@@ -257,6 +322,8 @@ export const WideEdit: React.FC<EditProps & {def: WideDef}> = ({def, preview}) =
       {def.scenes.map((s, i) => (
         <Sequence key={i} from={sec(s.from)} durationInFrames={sec(s.to) - sec(s.from)}><SceneBox s={s} /></Sequence>
       ))}
+      {def.subs && <Subs def={def} />}
+      {def.name && <NameTag n={def.name} />}
       {Array.from({length: Math.ceil(total / LOOP)}, (_, i) => (
         <Sequence key={`m${i}`} from={i * LOOP} durationInFrames={Math.min(LOOP + 60, total - i * LOOP)} layout="none">
           <Audio src={staticFile(`music/${def.music.file}`)} startFrom={sec(def.music.startAt)}
