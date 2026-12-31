@@ -43,6 +43,8 @@ export const COVERS: Record<string, CoverBProps> = {
   v26: {id: 'v26', frame: 270, kicker: 'Menjelang 2027', white: 'APA ITU', gold: 'AKAUN EMAS GAP?', sub: 'Menabung emas serendah RM100'},
   v27: {id: 'v27', frame: 1920, kicker: 'Hujung tahun', white: 'PENYIMPAN EMAS', gold: 'SEMAK ZAKAT!', sub: 'Nisab 85 gram + cukup haul'},
   v28: {id: 'v28', frame: 45, kicker: 'Dividen ASB 2026', white: 'ALIH DIVIDEN ASB', gold: 'KE EMAS?', sub: 'Jawapannya senang sahaja'},
+  // landscape source: v68p.png = portrait crop (608 px wide, x 612) of frame 12075
+  v68: {id: 'v68p', frame: 12075, shiftY: -30, kicker: '4 jalan', white: 'PENDAPATAN PASIF', gold: 'RM5,000 SEBULAN', sub: 'No. 4 ramai tak tahu'},
 };
 
 /** YouTube thumbnail 1920×1080: blurred room, cut-out speaker (public/covers/<id>_fg.webp) left, 3 text lines right */

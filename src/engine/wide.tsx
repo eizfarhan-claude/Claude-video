@@ -295,6 +295,31 @@ const NameTag: React.FC<{n: NonNullable<WideDef['name']>}> = ({n}) => {
   );
 };
 
+/** small name box, top left, in every stretch (> 1 s) without a scene after the big name tag */
+const NameBox: React.FC<{def: WideDef; n: NonNullable<WideDef['name']>}> = ({def, n}) => {
+  const g = useCurrentFrame();
+  const free = useMemo(() => {
+    const sc = [...def.scenes].sort((p, q) => p.from - q.from);
+    const out: [number, number][] = [];
+    let t = n.to;
+    for (const s of sc) { if (s.from - t > 1) out.push([t, s.from]); t = Math.max(t, s.to + 0.35); }
+    if (def.tl.total / 30 - t > 1) out.push([t, def.tl.total / 30 + 1]);
+    return out;
+  }, [def, n]);
+  const f = free.find(([a, b]) => g >= sec(a) && g < sec(b));
+  if (!f) return null;
+  const k = Math.min(interpolate(g, [sec(f[0]), sec(f[0]) + 8], [0, 1], clamp), interpolate(g, [sec(f[1]) - 7, sec(f[1]) - 1], [1, 0], clamp));
+  return (
+    <div style={{position: 'absolute', left: 36, top: 34, opacity: k, display: 'flex', fontFamily: WFONT, background: 'rgba(12,14,22,0.78)', borderRadius: 12, overflow: 'hidden'}}>
+      <div style={{width: 7, background: C.gold}} />
+      <div style={{padding: '9px 20px 11px 15px', whiteSpace: 'nowrap'}}>
+        <div style={{fontSize: 36, fontWeight: 900, color: C.white, lineHeight: 1.15}}>{n.name}</div>
+        <div style={{fontSize: 25, fontWeight: 800, color: C.gold, lineHeight: 1.25}}>{n.role}</div>
+      </div>
+    </div>
+  );
+};
+
 const edgeFade = (f: number, d: number, i: boolean, o: boolean) => interpolate(f, [0, 2, d - 2, d], [i ? 0 : 1, 1, 1, o ? 0 : 1], clamp);
 const joined = (a?: Clip, b?: Clip) => !!a && !!b && Math.abs(a.srcFrom + a.durationInFrames - b.srcFrom) <= 1;
 
@@ -324,6 +349,7 @@ export const WideEdit: React.FC<EditProps & {def: WideDef}> = ({def, preview}) =
       ))}
       {def.subs && <Subs def={def} />}
       {def.name && <NameTag n={def.name} />}
+      {def.name && <NameBox def={def} n={def.name} />}
       {Array.from({length: Math.ceil(total / LOOP)}, (_, i) => (
         <Sequence key={`m${i}`} from={i * LOOP} durationInFrames={Math.min(LOOP + 60, total - i * LOOP)} layout="none">
           <Audio src={staticFile(`music/${def.music.file}`)} startFrom={sec(def.music.startAt)}
