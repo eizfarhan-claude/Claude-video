@@ -23,7 +23,7 @@ const calc = (from: number, to: number, rows: Row[]): Scene =>
   ({from: o(from), to: o(to), mode: 'pip', render: () => <Calc rows={rows.map((r) => ({...r, parts: r.parts.map((p) => ({...p, t: o(p.t)}))}))} />});
 const page = (mode: Mode, from: number, to: number, render: React.FC): Scene => ({from: o(from), to: o(to), mode, render});
 const graph = (from: number, to: number, drawn: boolean) => page('pip', from, to, () => (
-  <HandGraph t0={drawn ? -9 : o(333)} flat={drawn ? -9 : o(338.9)} fd={drawn ? 1 : 2.6} rise={drawn ? o(367.6) : 9999}
+  <HandGraph t0={drawn ? -9 : o(329.9)} flat={drawn ? -9 : o(338.9)} fd={drawn ? 1 : 2.6} rise={drawn ? o(367.6) : 9999}
     note1={{t: drawn ? -9 : o(341.2), text: 'fasa bina diri'}} note2={{t: drawn ? o(368.6) : 9999, text: 'mula melonjak!'}} x1="6 bulan" x2="24 bulan" />
 ));
 
@@ -38,13 +38,13 @@ const scenes: Scene[] = [
   )),
   side(43.6, 47.8, [{t: 43.8, text: 'Simpan emas', size: 100, c: gold}, {t: 45.2, text: '+ pendapatan pasif', size: 68}]),
   side(50.2, 54.5, [{t: 50.4, text: '1. Pencen', size: 130, c: gold}]),
-  calc(63.9, 76.8, [
+  calc(65.6, 76.8, [
     {label: 'Pencen purata', parts: [{t: 66.1, text: 'RM5,000', sub: 'sebulan', size: 84}], h: 190},
     {label: 'Mula kerja umur 25', parts: [{t: 67.9, text: '+ 30 tahun', sub: 'berkhidmat', c: C.bronze, size: 84}], h: 200},
     {label: 'Duit mula masuk', parts: [{t: 74.1, text: 'Umur 55', c: C.bronze, size: 150}], h: 230}]),
   side(79.2, 82.8, [{t: 79.4, text: 'Tukar 30 tahun', size: 96, c: gold}, {t: 80.5, text: 'hidup anda', size: 76}]),
   side(88.4, 92.9, [{t: 88.6, text: '2. Hartanah', size: 122, c: gold}]),
-  calc(98.9, 108.1, [
+  calc(101.4, 108.1, [
     {label: 'Untung sewa bersih sebuah rumah', parts: [{t: 101.9, text: 'RM500', sub: 'sebulan'}], h: 200},
     {label: 'Sasaran', parts: [{t: 103.7, text: 'RM5,000', sub: 'sebulan'}], h: 210},
     {label: 'Perlu ada', parts: [{t: 106.4, text: '10 buah rumah', c: C.bronze, size: 140}], h: 220}]),

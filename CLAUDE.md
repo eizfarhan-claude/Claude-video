@@ -59,3 +59,11 @@ Owner's timestamps ("0.58", "1.01") are m.ss on the delivered video = output sec
 - Background music too loud → `music: {..., gain: 0.5}` in the VideoDef (scales the ducked bed).
 - Check the first second of every hook for a false start ("Sekarang anda… Sekarang dah bulan Disember").
 - Leftover "okey" / "ya" / breaths between takes count as "awkward sound" — start at the next clear word.
+
+# Landscape YouTube videos (v68, Disember 2026 — owner: "Edit macam video" youtu.be/1c-Al3JMZZ8)
+- Engine `src/engine/wide.tsx` (1920×1080), example `src/videos/v68/index.tsx`; graphics anchored in SOURCE seconds via `o()`.
+- Look: no burnt-in subtitles (deliver `.srt` from `scripts/make-srt.py`), speaker left + gold/white text on the darkened right, cream calculation
+  pages with portrait PiP, framed video + cards, hand-drawn graph. The x = 540 / TikTok band rules do not apply here.
+- Selfie-camera clips can be mirrored: check the shirt logo, then `FLIP=1 scripts/prep-wide.sh <id> raw.mov`.
+- Do not start a cream page > 0.5 s before its first number. Never use `backdrop-filter` (ghost head) — use `video_blur.mp4`.
+- Preview scale must give whole pixels: `--scale=0.6666666666666666`. Fast stills: `scripts/stills.mjs`; long-video ASR: `scripts/edited-asr.py`.
