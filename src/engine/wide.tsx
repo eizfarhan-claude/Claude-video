@@ -31,7 +31,7 @@ type Cam = {bx: number; by: number; bw: number; bh: number; r: number; s: number
 const CAMS: Record<Mode, Cam> = {
   full: {bx: 0, by: 0, bw: 1920, bh: 1080, r: 0, s: 1.16, ax: 0.47, ay: 0.385},
   side: {bx: 0, by: 0, bw: 1920, bh: 1080, r: 0, s: 1.3, ax: 0.3, ay: 0.385},
-  cards: {bx: 32, by: 30, bw: 1856, bh: 780, r: 26, s: 1.0, ax: 0.47, ay: 0.42},
+  cards: {bx: 32, by: 30, bw: 1856, bh: 780, r: 26, s: 1.14, ax: 0.47, ay: 0.4},
   pip: {bx: 1430, by: 245, bw: 410, bh: 590, r: 26, s: 0.88, ax: 0.5, ay: 0.36},
 };
 const TR = 14; // layout transition, frames
@@ -83,18 +83,20 @@ const Speaker: React.FC<{def: WideDef; clip: Clip; idx: number}> = ({def, clip, 
   const fk = g < fe ? interpolate(g, [0, 6, fe - 12, fe], [0.6, 1, 1, 0], {...clamp, easing: ease}) : 0;
   const pos: React.CSSProperties = {position: 'absolute', left, top, width: 1920 * s, height: 1080 * s, maxWidth: 'none'};
   const boxed = r > 1;
+  // pre-blurred 480×270 copy (scripts/prep-wide.sh): backdrop-filter mirrors a ghost head at the edges, so it is not used
+  const Blur = ({o}: {o: number}) => <OffthreadVideo src={staticFile(`${def.id}/source/video_blur.mp4`)} startFrom={clip.srcFrom} muted style={{...pos, opacity: o}} />;
   return (
     <div style={{position: 'absolute', left: bx, top: by, width: bw, height: bh, borderRadius: r, overflow: 'hidden', boxShadow: boxed ? '0 0 0 3px rgba(222,184,104,0.85), 0 22px 50px rgba(120,85,20,0.28)' : undefined}}>
       <OffthreadVideo src={staticFile(`${def.id}/source/video.mp4`)} startFrom={clip.srcFrom} muted style={pos} />
       {fk > 0.001 && (
         <>
-          <AbsoluteFill style={{backdropFilter: `blur(${14 * fk}px) brightness(${1 - 0.35 * fk})`}} />
+          {Blur({o: fk})}<AbsoluteFill style={{background: '#000', opacity: 0.32 * fk}} />
           <Img src={staticFile(`${def.id}/fg/${clip.srcFrom + f}.webp`)} style={{...pos, filter: `drop-shadow(0 16px 34px rgba(0,0,0,${0.5 * fk}))`, transform: `scale(${1 + 0.03 * fk})`, transformOrigin: `${(def.face.x / 1920) * 100}% 60%`}} />
         </>
       )}
       {dark > 0.001 && (
         <>
-          <AbsoluteFill style={{backdropFilter: `blur(${9 * dark}px)`, maskImage: 'linear-gradient(90deg, transparent 50%, #000 64%)', WebkitMaskImage: 'linear-gradient(90deg, transparent 50%, #000 64%)'}} />
+          <AbsoluteFill style={{maskImage: 'linear-gradient(90deg, transparent 52%, #000 66%)', WebkitMaskImage: 'linear-gradient(90deg, transparent 52%, #000 66%)'}}>{Blur({o: dark})}</AbsoluteFill>
           <AbsoluteFill style={{opacity: dark, background: 'linear-gradient(90deg, rgba(14,14,20,0.1) 0%, rgba(14,14,20,0.12) 36%, rgba(14,14,20,0.74) 62%, rgba(14,14,20,0.86) 100%)'}} />
         </>
       )}
@@ -131,7 +133,7 @@ export const SideText: React.FC<{lines: Line[]}> = ({lines}) => {
   );
 };
 
-export type Part = {t: number; text: string; sub?: string; c?: string; size?: number};
+export type Part = {t: number; text: string; sub?: string; below?: boolean; c?: string; size?: number};
 export type Row = {label?: string; parts: Part[]; h: number};
 /** cream calculation page: rows grow in, block stays vertically centred */
 export const Calc: React.FC<{rows: Row[]}> = ({rows}) => {
@@ -149,7 +151,7 @@ export const Calc: React.FC<{rows: Row[]}> = ({rows}) => {
                 return (
                   <div key={j} style={{opacity: q, transform: `translateY(${(1 - q) * 20}px)`}}>
                     <span style={{fontSize: p.size ?? 92, fontWeight: 900, letterSpacing: -1.5, color: p.c ?? C.navy, lineHeight: 1.1}}>{p.text}</span>
-                    {p.sub && <span style={{fontSize: 36, fontWeight: 700, color: C.soft, marginLeft: 14}}>{p.sub}</span>}
+                    {p.sub && <span style={{fontSize: 36, fontWeight: 700, color: C.soft, marginLeft: p.below ? 4 : 14, display: p.below ? 'block' : 'inline'}}>{p.sub}</span>}
                   </div>
                 );
               })}
@@ -197,7 +199,7 @@ export const BottomCards: React.FC<{cards: Card[]}> = ({cards}) => {
 };
 
 /** hand-drawn growth graph on the cream page. marks = seconds for each stroke */
-export const HandGraph: React.FC<{t0: number; flat: number; rise: number; note1: {t: number; text: string}; note2: {t: number; text: string}; x1: string; x2: string}> = ({t0, flat, rise, note1, note2, x1, x2}) => {
+export const HandGraph: React.FC<{t0: number; flat: number; fd?: number; rise: number; note1: {t: number; text: string}; note2: {t: number; text: string}; x1: string; x2: string}> = ({t0, flat, fd = 1.6, rise, note1, note2, x1, x2}) => {
   const g = useAbs();
   const draw = (t: number, d: number) => interpolate(g, [sec(t), sec(t + d)], [1, 0], {...clamp, easing: ease});
   const P: React.FC<{d: string; k: number; c?: string; w?: number}> = ({d, k, c = '#2B2620', w = 7}) =>
@@ -212,7 +214,7 @@ export const HandGraph: React.FC<{t0: number; flat: number; rise: number; note1:
       <P k={draw(rise, 0.3)} d="M1200 862 L1201 900" />
       <T x={540} y={962} t={t0 + 0.5}>{x1}</T>
       <T x={1200} y={962} t={rise}>{x2}</T>
-      <P k={draw(flat, 1.6)} c="#C98A1B" w={13} d="M158 862 C300 856 420 850 540 834" />
+      <P k={draw(flat, fd)} c="#C98A1B" w={13} d="M158 862 C300 856 420 850 540 834" />
       <P k={draw(rise, 1.5)} c="#C98A1B" w={13} d="M540 834 C800 800 1010 680 1200 262" />
       <T x={360} y={770} t={note1.t} size={56}>{note1.text}</T>
       <T x={850} y={470} t={note2.t} size={60} c="#A56F12">{note2.text}</T>

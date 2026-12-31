@@ -45,8 +45,28 @@ export const COVERS: Record<string, CoverBProps> = {
   v28: {id: 'v28', frame: 45, kicker: 'Dividen ASB 2026', white: 'ALIH DIVIDEN ASB', gold: 'KE EMAS?', sub: 'Jawapannya senang sahaja'},
 };
 
+/** YouTube thumbnail 1920×1080: blurred room, cut-out speaker (public/covers/<id>_fg.webp) left, 3 text lines right */
+export const CoverYT: React.FC<{id: string; kicker: string; gold: string; white: string; sub: string}> = ({id, kicker, gold, white, sub}) => {
+  const img: React.CSSProperties = {position: 'absolute', left: -770, top: -330, width: 2690, maxWidth: 'none'};
+  const t: React.CSSProperties = {fontFamily: FONT, fontWeight: 900, lineHeight: 1, letterSpacing: -3, whiteSpace: 'nowrap'};
+  return (
+    <AbsoluteFill style={{background: '#0b0d12', overflow: 'hidden'}}>
+      <Img src={staticFile(`covers/${id}.png`)} style={{...img, filter: 'blur(14px) brightness(0.55)'}} />
+      <AbsoluteFill style={{background: 'linear-gradient(90deg, rgba(8,9,14,0) 30%, rgba(8,9,14,0.9) 62%)'}} />
+      <Img src={staticFile(`covers/${id}_fg.webp`)} style={{...img, filter: 'drop-shadow(0 0 26px rgba(245,200,76,0.55)) brightness(1.08)'}} />
+      <div style={{position: 'absolute', left: 985, top: 175, display: 'flex', flexDirection: 'column', alignItems: 'flex-start'}}>
+        <div style={{...t, letterSpacing: 1, fontSize: 74, color: '#1d1300', background: '#F5C84C', borderRadius: 20, padding: '16px 34px'}}>{kicker}</div>
+        <div style={{...t, marginTop: 52, fontSize: 188, backgroundImage: GOLD, WebkitBackgroundClip: 'text', backgroundClip: 'text', color: 'transparent', filter: 'drop-shadow(0 8px 0 rgba(90,55,0,0.9)) drop-shadow(0 16px 26px rgba(0,0,0,0.7))'}}>{gold}</div>
+        <div style={{...t, marginTop: 22, fontSize: 164, color: '#fff', textShadow: '0 8px 24px rgba(0,0,0,0.7)'}}>{white}</div>
+        <div style={{...t, letterSpacing: 0, marginTop: 54, fontSize: 58, color: '#fff', borderLeft: '10px solid #F5C84C', paddingLeft: 24}}>{sub}</div>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
 export const CoverStills: React.FC = () => (
   <>
+    <Still id="cover-yt-v68" component={CoverYT} width={1920} height={1080} defaultProps={{id: 'v68', kicker: '4 JALAN', gold: 'RM5,000', white: 'SEBULAN', sub: 'No. 4 ramai tak tahu'}} />
     {Object.entries(COVERS).flatMap(([k, p]) => [
       <Still key={`${k}tt`} id={`cover-tt-${k}`} component={CoverB} width={1080} height={1920} defaultProps={p} />,
       <Still key={`${k}ig`} id={`cover-ig-${k}`} component={CoverB} width={1080} height={1350} defaultProps={{...p, ig: true}} />,
