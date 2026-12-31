@@ -38,19 +38,22 @@ def clean(c,a):
     """gate the matte with a person segmentation (drops chair / shelf bits) and remove red book slivers beside the head"""
     h,w=a.shape; sm=cv2.resize(c,(w//4,h//4),interpolation=cv2.INTER_AREA)
     r=seg.segment(mp.Image(image_format=mp.ImageFormat.SRGB,data=np.ascontiguousarray(sm[...,::-1])))
+    skin=np.maximum(r.confidence_masks[2].numpy_view().squeeze(),r.confidence_masks[3].numpy_view().squeeze())
     q=(1-r.confidence_masks[0].numpy_view().squeeze()).astype(np.float32)
     q=cv2.dilate(np.clip((q-.25)/.35,0,1),K9); a4=cv2.resize(a,(w//4,h//4),interpolation=cv2.INTER_AREA)
-    lim=(575-Y0)//4; hs=cv2.cvtColor(sm[:lim],cv2.COLOR_BGR2HSV); red=((hs[...,0]<9)|(hs[...,0]>168))&(hs[...,1]>172)&(hs[...,2]>70)
+    lim=(575-Y0)//4; hs=cv2.cvtColor(sm[:lim],cv2.COLOR_BGR2HSV); red=((hs[...,0]<9)|(hs[...,0]>168))&(hs[...,1]>172)&(hs[...,2]>70)&(skin[:lim]<.3)
     edge=a4[:lim]-cv2.erode(a4,K_E)[:lim]
     q[:lim]*=1-cv2.dilate((red&(edge>.3)).astype(np.float32),np.ones((3,3)))
     # chair: dark unsaturated pixels in the outer band of the matte, beside / below the neck (hair is above, tee + mic are inside)
-    skin=np.maximum(r.confidence_masks[2].numpy_view().squeeze(),r.confidence_masks[3].numpy_view().squeeze())
+    
     # -> below the ears the outer band of the matte may only hold skin or red shirt (+ the thin white piping next to it)
     j=(508-Y0)//4; t=sm[j:]; mx=cv2.max(t[...,0],t[...,1]); red=(cv2.subtract(t[...,2],mx)>16)&(t[...,2].astype(np.float32)>1.9*mx)   # ratio: shaded shirt too
     keep=cv2.morphologyEx((red|(skin[j:]>.25)).astype(np.uint8),cv2.MORPH_CLOSE,np.ones((5,5),np.uint8)); near=cv2.dilate(keep,np.ones((3,3),np.uint8))
     band=(a4-cv2.erode(a4,K_C,borderValue=1))[j:]; v=t.max(2)
     q[j:][((keep==0)&(v<92)&((band>.15)|(a4[j:]<.6)))|((near==0)&(a4[j:]<.6))]=0      # dark = chair; white collar / piping stays
     a=a*cv2.resize(cv2.GaussianBlur(q,(0,0),.8),(w,h))
+    # skin the segmentation is sure about is never cut (jaw next to the red books, fast hands)
+    sk=cv2.erode(np.clip((skin-.7)/.2,0,1),np.ones((3,3),np.uint8)); a=np.maximum(a,cv2.resize(cv2.GaussianBlur(sk,(0,0),.9),(w,h)))
     # shirt: saturated red below the shoulders is always the shirt (nothing else red there) -> never let the matte eat a sleeve
     b,g,r=cv2.split(c); d=cv2.subtract(r,cv2.max(g,b)).astype(np.float32); d=np.clip((cv2.GaussianBlur(d,(3,3),0)-85)/45,0,1)
     a=np.maximum(a,d*np.clip((np.arange(h)[:,None]+Y0-585)/15.,0,1).astype(np.float32))
@@ -60,7 +63,7 @@ LUT=(255*((np.arange(256)/255.)**.86)).astype(np.float32)                     # 
 def frame(f,rec):
     c=f[Y0:Y1,X0:X1]; x=(c[...,::-1].astype(np.float32)/255).transpose(2,0,1)[None]
     fg,a,*rec=net.run(None,{'src':x,'r1i':rec[0],'r2i':rec[1],'r3i':rec[2],'r4i':rec[3],'downsample_ratio':R})
-    a=clean(c,np.clip((a[0,0]-.06)/.88,0,1)); g=(fg[0].transpose(1,2,0)[...,::-1]*255).clip(0,255); rd=(cv2.subtract(c[...,2],cv2.max(c[...,0],c[...,1]))>85)[...,None]; g=np.where(rd,c,g)
+    a0=a[0,0]; a=clean(c,np.clip((a0-.06)/.88,0,1)); g=(fg[0].transpose(1,2,0)[...,::-1]*255).clip(0,255); rd=(cv2.subtract(c[...,2],cv2.max(c[...,0],c[...,1]))>85)[...,None]; rd|=((a-a0)>.25)[...,None]; g=np.where(rd,c,g)
     g=LUT[g.astype(np.uint8)]*(1.0+.13*KEY+.05*BODY)*np.array([.97,1.0,1.03],np.float32)
     s=cv2.GaussianBlur(cv2.resize(a,None,fx=.25,fy=.25),(0,0),2.2); s=cv2.resize(s,(a.shape[1],a.shape[0]))
     rim=np.clip(a-np.roll(s,-14,1),0,1)                                       # warm LED rim on the panel side
