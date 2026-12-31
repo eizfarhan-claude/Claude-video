@@ -67,3 +67,7 @@ Owner's timestamps ("0.58", "1.01") are m.ss on the delivered video = output sec
 - Selfie-camera clips can be mirrored: check the shirt logo, then `FLIP=1 scripts/prep-wide.sh <id> raw.mov`.
 - Do not start a cream page > 0.5 s before its first number. Never use `backdrop-filter` (ghost head) — use `video_blur.mp4`.
 - Preview scale must give whole pixels: `--scale=0.6666666666666666`. Fast stills: `scripts/stills.mjs`; long-video ASR: `scripts/edited-asr.py`.
+- **Studio background + lighting** (owner: "Tukar background canva yang lebih menarik dan tambah lighting"): `scripts/studio-bg.py` (needs `raw/rvm.onnx`
+  = RobustVideoMatting mobilenetv3 fp32, and `raw/selfie_multiclass.tflite`). Plate from Canva generate-image → export at 1920×1080 → `data/<id>/studio.png`.
+  Rename the graded clip to `source/video_room.mp4`, run 3 shards, concat to `source/video.mp4`, rebuild `video_blur.mp4`. The desk (y 932) hides the laptop.
+  Test stills on hands-up / chair-visible frames first; `SKIN` lines in the log = face or hand was cut.
