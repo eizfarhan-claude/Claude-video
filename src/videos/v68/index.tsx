@@ -69,7 +69,7 @@ const scenes: Scene[] = [
   graph(329.6, 342.6, false),
   side(342.9, 346.0, [{t: 343.0, text: 'Belajar ilmu emas', size: 72}, {t: 344.2, text: 'Belajar berkongsi', size: 72, c: gold}]),
   graph(364.4, 369.7, true),
-  side(372.94, 375.7, [{t: 372.95, text: 'Team mentor', size: 100, c: gold}, {t: 374.3, text: 'langkah demi langkah', size: 60}]),
+  side(372.94, 375.7, [{t: 372.95, text: 'Team, Mentor', size: 100, c: gold}, {t: 374.3, text: 'langkah demi langkah', size: 60}]),
   side(376.0, 381.6, [{t: 376.1, text: 'Berapa lama?', size: 72}, {t: 378.7, text: '2 tahun', size: 150, c: gold}, {t: 380.1, text: 'atau 24 bulan', size: 68}]),
   side(390.8, 396.5, [{t: 391.0, text: 'Bukan 30 tahun', size: 72}, {t: 392.1, text: 'Bukan RM1.2 juta', size: 72}, {t: 394.7, text: '2 tahun sahaja', size: 100, c: gold, gap: 22}]),
   side(412.4, 418.8, [{t: 413.6, text: 'Rumah', size: 72}, {t: 414.1, text: 'Haji', size: 72}, {t: 415.5, text: 'Pendidikan anak-anak', size: 72}, {t: 417.6, text: 'lebih awal', size: 112, c: gold}]),
