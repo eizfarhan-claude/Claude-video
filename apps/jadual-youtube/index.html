@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ms"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jadual YouTube</title>
+<meta name="claude:search" content="A posting tracker for one YouTube channel's horizontal videos: shows which are being rendered, waiting for review, ready to upload and already posted, with links and views. A person approves videos, edits the title, description and tags, sets a planned date and reorders the list. Red header with widescreen title tiles. Also called a content calendar, upload schedule or video pipeline.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600;700&family=Sofia+Sans+Condensed:wght@800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#140d0d);--ink:light-dark(#1c0c0c,#f9eeee);--mut:light-dark(#6b5555,#bfa9a9);--line:light-dark(#e6d8d8,#3d2a2a);--soft:light-dark(#faf3f3,#211616);--red:#c00d1e;--err:light-dark(#a80c1b,#ff9199);--gold:#f3b90b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+.w{max-width:1040px;margin:auto;padding:0 16px}
+header{background:var(--red);color:#fff;padding:24px 0 30px}
+h1,h2,.big,.tile{font-family:"Sofia Sans Condensed","Arial Narrow",sans-serif;font-weight:800;line-height:1.05;margin:0}
+h1{font-size:24px}h2{font-size:32px}.big{font-size:clamp(40px,8vw,68px);margin:0 0 6px}
+.top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:22px}a{color:inherit}.top a{font-weight:600}
+.hero{display:grid;gap:22px;align-items:center}.next{font-size:18px;font-weight:600;margin:0}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:20px}
+.steps div{border-top:3px solid #fff;padding-top:6px;font-size:14px}.steps b{display:block;font:800 32px/1 "Sofia Sans Condensed",sans-serif}
+.tile{aspect-ratio:16/9;background:#150f04;color:var(--gold);border-radius:8px;display:grid;place-items:center;text-align:center;padding:8%;font-size:21px;text-wrap:balance;overflow:hidden}
+.hero .tile{font-size:clamp(32px,7vw,52px);border-radius:14px}
+img.tile{padding:0;width:100%;object-fit:cover}
+section{padding:34px 0 6px}.sub{color:var(--mut);margin:4px 0 14px;max-width:66ch}
+.it{display:grid;grid-template-columns:200px minmax(0,1fr);gap:18px;padding:18px 0;border-top:1px solid var(--line)}
+.it h3{margin:0;font-size:18px;line-height:1.3;overflow-wrap:anywhere}.when{font-weight:700;margin:0 0 2px}.meta{color:var(--mut);font-size:14px;margin:4px 0 0}
+.warn{color:var(--err);font-weight:600;font-size:14px;margin:6px 0 0}
+.act{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+button{font:600 15px/1.2 "Instrument Sans",sans-serif;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:0 14px;cursor:pointer}
+button.pri{background:var(--red);color:#fff;border-color:var(--red)}button:disabled{opacity:.4;cursor:default}
+:focus-visible{outline:3px solid #2f6bff;outline-offset:2px}
+details{margin-top:8px;font-size:15px}summary{cursor:pointer;min-height:32px;font-weight:600}details p{white-space:pre-wrap;margin:4px 0 10px;overflow-wrap:anywhere;max-width:70ch}
+label{display:block;font-weight:600;font-size:14px;margin-top:12px}
+input,textarea{display:block;width:100%;min-height:44px;font:16px/1.5 "Instrument Sans",sans-serif;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--soft);color:var(--ink);margin-top:4px}textarea{min-height:240px}
+.num{display:flex;gap:18px;flex-wrap:wrap;align-items:baseline;margin-top:6px}.num b{font:800 26px/1 "Sofia Sans Condensed",sans-serif}
+.empty{color:var(--mut);border-top:1px solid var(--line);padding:18px 0}
+#msg{position:sticky;bottom:12px;background:var(--ink);color:var(--bg);border-radius:10px;padding:12px 16px;margin:12px 0}
+footer{color:var(--mut);font-size:14px;padding:26px 0 40px}
+@media(min-width:760px){.hero{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px}}
+@media(max-width:600px){.it{grid-template-columns:112px minmax(0,1fr);gap:12px}.it .tile{font-size:14px}.steps{font-size:13px}}
+</style></head><body>
+<header><div class="w">
+<div class="top"><h1>Jadual YouTube</h1><a href="https://studio.youtube.com" target="_blank" rel="noopener">YouTube Studio</a></div>
+<div class="hero"><div><p class="big" id="big">Memuatkan…</p><p class="next" id="next"></p><div class="steps" id="st"></div></div><div id="ht"></div></div>
+</div></header>
+<main class="w">
+<section><h2 id="hq">Akan datang</h2><p class="sub">Video mendatar 16:9, ikut susunan. Video yang anda luluskan dipost Public oleh Claude selepas final siap. App ini tidak memuat naik sendiri.</p><div id="q"></div></section>
+<section><h2 id="hp">Dah post</h2><p class="sub" id="ps"></p><div id="p"></div></section>
+<section id="ks" hidden><h2>Dilangkau</h2><div id="k"></div></section>
+<p id="msg" role="status" hidden></p><footer id="ft">Masa Malaysia.</footer>
+</main>
+<script>
+{
+const $=i=>document.getElementById(i),esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const HARI=["Ahad","Isnin","Selasa","Rabu","Khamis","Jumaat","Sabtu"],BLN=["Jan","Feb","Mac","Apr","Mei","Jun","Jul","Ogo","Sep","Okt","Nov","Dis"],KL=288e5,DAY=864e5;
+const ST={render:"Sedang dirender",belum:"Belum dirender",semak:"Final siap",naik:"Sedang dimuat naik",gagal:"Gagal dipost"};
+let db=null,C={},I=[],ed=null,draft={},loaded=false,busy=false,mt;
+const kl=ms=>new Date(ms+KL),dn=ms=>Math.floor((ms+KL)/DAY);
+const masa=ms=>{const k=kl(ms),d=dn(ms)-dn(Date.now()),h=k.getUTCHours();return (d===0?"Hari ini":d===1?"Esok":d===-1?"Semalam":HARI[k.getUTCDay()]+", "+k.getUTCDate()+" "+BLN[k.getUTCMonth()])+", "+(h%12||12)+"."+String(k.getUTCMinutes()).padStart(2,"0")+" "+(h<12?"pagi":h<14?"tengah hari":h<19?"petang":"malam")};
+const tile=x=>/^\/_blob\/[\w-]+$/.test(x.cover||"")?`<img class="tile" src="${esc(x.cover)}" alt="" loading="lazy">`:`<div class="tile" aria-hidden="true">${esc(x.hook||x.vid)}</div>`;
+const b=(a,id,l,c="",dis=false)=>`<button data-a="${a}" data-id="${esc(id)}" class="${c}"${dis?" disabled":""}>${l}</button>`;
+const F=[["title","Tajuk (maksimum 100 aksara)"],["plan","Tarikh dan masa dirancang (pilihan)"],["tags","Tags, asingkan dengan koma"]];
+const form=x=>F.map(([k,l])=>`<label for="e-${k}">${l}</label><input id="e-${k}" data-f="${k}"${k==="title"?' maxlength="100"':""}${k==="plan"?' type="datetime-local"':""} value="${esc(draft[k])}">`).join("")+`<label for="e-desc">Description</label><textarea id="e-desc" data-f="desc" maxlength="5000">${esc(draft.desc)}</textarea><div class="act">${b("save",x.id,"Simpan","pri")}${b("cancel",x.id,"Batal")}</div>`;
+const info=x=>`<details><summary>Description dan tags</summary><p>${esc(x.desc)}</p><p class="meta">Tags: ${esc(x.tags)}</p>${b("copy",x.id,"Salin description")}</details>`;
+const row=(x,top,act,extra="")=>`<article class="it"><div>${tile(x)}</div><div><p class="when">${top}</p><h3>${esc(x.title)}</h3><p class="meta">${esc(x.vid)}${x.dur?" · "+esc(x.dur):""}${x.note&&x.state!=="posted"?" · "+esc(x.note):""}</p>${x.error?`<p class="warn">${esc(x.error)}</p>`:""}${extra}${ed===x.id?form(x):info(x)+(act?`<div class="act">${act}</div>`:"")}</div></article>`;
+const put=(id,h)=>{if($(id)._h!==h){const o=[...$(id).querySelectorAll("details")].map(d=>d.open&&d.closest("article").querySelector("[data-id]")?.dataset.id);$(id).innerHTML=$(id)._h=h;for(const d of $(id).querySelectorAll("details"))if(o.includes(d.closest("article").querySelector("[data-id]")?.dataset.id))d.open=true}};
+const queue=()=>I.filter(x=>ST[x.state]).sort((a,c)=>(a.ord||0)-(c.ord||0));
+function draw(force){if(!loaded)return;
+ const q=queue(),p=I.filter(x=>x.state==="posted").sort((a,c)=>c.postedAt-a.postedAt),k=I.filter(x=>x.state==="langkau"),n=q[0]||p[0],c=s=>q.filter(x=>s.includes(x.state)).length;
+ $("big").textContent=q.length?(q[0].state==="semak"&&q[0].lulus?"Sedia untuk post":q[0].state==="semak"?"Tunggu anda semak":ST[q[0].state]):p.length?"Semua dah post":"Tiada video lagi";
+ $("next").textContent=n?n.title:"Video mendatar akan muncul di sini bila mula dirender.";
+ $("st").innerHTML=[[c(["belum"]),"Belum render"],[c(["render"]),"Dirender"],[c(["semak","naik","gagal"]),"Final"],[p.length,"Dah post"]].map(([v,l])=>`<div><b>${v}</b>${l}</div>`).join("");
+ put("ht",n?tile(n):"");
+ $("hq").textContent="Akan datang ("+q.length+")";$("hp").textContent="Dah post ("+p.length+")";
+ $("ps").textContent=C.statsAt?"Tontonan dikemas kini "+masa(C.statsAt)+".":"";$("ks").hidden=!k.length;
+ if(ed&&!force)return;
+ put("q",q.map((x,i)=>row(x,esc(ST[x.state])+(x.lulus?" · Diluluskan":" · Belum diluluskan")+(x.planAt?" · Rancangan "+masa(x.planAt):""),x.state==="naik"?"":(x.lulus?b("unok",x.id,"Tarik balik kelulusan"):b("ok",x.id,"Lulus untuk post","pri"))+b("edit",x.id,"Ubah butiran")+b("up",x.id,"Naikkan","",i===0)+b("down",x.id,"Turunkan","",i===q.length-1)+b("skip",x.id,"Langkau"))).join("")||'<p class="empty">Tiada video menunggu.</p>');
+ const N=v=>v==null?"–":Number(v).toLocaleString("ms-MY");
+ put("p",p.map(x=>row(x,masa(x.postedAt),"",`<div class="num"><span><b>${N(x.views)}</b> tontonan</span><span><b>${N(x.likes)}</b> suka</span>${/^https:\/\/(www\.youtube\.com|youtu\.be)\//.test(x.url||"")?`<a href="${esc(x.url)}" target="_blank" rel="noopener">Buka di YouTube</a>`:""}</div>`)).join("")||'<p class="empty">Belum ada video mendatar dipost ke YouTube.</p>');
+ put("k",k.map(x=>row(x,"Dilangkau",b("back",x.id,"Masukkan semula"))).join(""))}
+const say=m=>{$("msg").textContent=m;$("msg").hidden=false;clearTimeout(mt);mt=setTimeout(()=>$("msg").hidden=true,5000)};
+async function save(id,v,ok){if(!db){say("Belum bersambung. Log masuk ke claude.ai dahulu.");return false}try{await db.doc("items/"+id).update(v);if(ok)say(ok);return true}catch(e){say("Gagal simpan: "+(e.message||e.code||e));return false}}
+document.body.addEventListener("click",async e=>{const t=e.target.closest("button");if(!t||busy)return;busy=true;try{
+ const a=t.dataset.a,x=I.find(i=>i.id===t.dataset.id);if(!x)return;const q=queue(),i=q.indexOf(x);
+ if(a==="ok")await save(x.id,{lulus:true},"Diluluskan. Claude akan post selepas final siap.");
+ if(a==="unok")await save(x.id,{lulus:false},"Kelulusan ditarik balik.");
+ if(a==="skip")await save(x.id,{prev:x.state,state:"langkau",lulus:false},"Dilangkau.");
+ if(a==="back")await save(x.id,{state:ST[x.prev]?x.prev:"belum"},"Dimasukkan semula.");
+ if(a==="up"&&i>0)await save(x.id,{ord:((i>1?q[i-2].ord:q[i-1].ord-2)+q[i-1].ord)/2});
+ if(a==="down"&&i<q.length-1)await save(x.id,{ord:((i<q.length-2?q[i+2].ord:q[i+1].ord+2)+q[i+1].ord)/2});
+ if(a==="edit"){ed=x.id;draft={title:x.title||"",desc:x.desc||"",tags:x.tags||"",plan:x.planAt?kl(x.planAt).toISOString().slice(0,16):""};draw(true);$("e-title").focus()}
+ if(a==="cancel"){ed=null;draw()}
+ if(a==="copy")try{await navigator.clipboard.writeText(x.desc||"");say("Description disalin.")}catch{say("Tak dapat salin. Pilih teks dan salin sendiri.")}
+ if(a==="save"){const ti=draft.title.trim();if(!ti){say("Tajuk tak boleh kosong.");return}
+  const pl=draft.plan?Date.parse(draft.plan+":00Z")-KL:null;if(await save(x.id,{title:ti,desc:draft.desc.trim(),tags:draft.tags.trim(),planAt:pl},"Butiran disimpan.")){ed=null;draw()}}
+ }finally{busy=false}});
+document.body.addEventListener("input",e=>{const f=e.target.dataset.f;if(f)draft[f]=e.target.value});
+const hot=window.claude&&claude.hot;if(hot&&hot.snapshot)hot.snapshot(()=>({ed,draft}));
+const back=d=>{if(d&&d.ed){ed=d.ed;draft=d.draft||{};draw(true)}};if(hot&&hot.ready)hot.ready(back);else back(hot&&hot.data);
+const fail=m=>{if(!loaded){$("big").textContent="Tak dapat dimuatkan";$("next").textContent=m}};
+const tm=setTimeout(()=>fail("Buka app ini semasa log masuk claude.ai, kemudian cuba semula."),15000);
+if(window.claude&&claude.use)claude.use("db").then(d=>{if(!d){fail("Log masuk ke claude.ai untuk melihat jadual.");return}db=d;
+ d.doc("config/main").onSnapshot(s=>{if(s.exists)C=s.data();draw()},()=>{});
+ d.collection("items").limit(500).onSnapshot(s=>{I=s.docs.map(x=>({...x.data(),id:x.id}));clearTimeout(tm);const first=!loaded;loaded=true;draw(first)},e=>fail(e.message||"Ralat"))}).catch(e=>fail(e.message||"Ralat"));
+else fail("Log masuk ke claude.ai untuk melihat jadual.");
+}
+</script></body></html>
