@@ -1,12 +1,14 @@
 """Video teks bergerak 9:16 ikut suara, versi ANIMASI (ikon, huruf melantun, kilauan, percikan, header).
-Asas: skill video-teks-bergerak-emas. Tambahan dalam skrip.json: "header": [baris1, baris2]; baris {"anim": nama, "t": s, "cue": [s, ...]} (ikon.py).
+Asas: skill video-teks-bergerak-emas. Tambahan dalam skrip.json: "header": [baris1, baris2]; baris {"anim": nama, "t": s, "cue": [s, ...], "nilai": "10"} (ikon.py).
   python3 teks_bergerak.py skrip.json SUMBER.mp4 WORKDIR test            -> WORKDIR/test.jpg (akhir setiap blok)
   python3 teks_bergerak.py skrip.json SUMBER.mp4 WORKDIR render OUT.mp4  -> video + audio asal
 """
 import json, numpy as np, cv2, subprocess, sys, os, glob
 from multiprocessing import Pool
 from PIL import Image, ImageDraw, ImageFont
-HERE=os.environ.get('TEKS_SKILL') or next(iter(glob.glob(os.path.expanduser('~/.claude/plugins/synced/*/video-teks-bergerak-emas/skills/video-teks-bergerak-emas'))),None) or sys.exit('Skill video-teks-bergerak-emas tak dijumpai (set TEKS_SKILL)'); F=HERE+'/fonts'
+HERE=os.environ.get('TEKS_SKILL') or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+if not os.path.isdir(HERE+'/clips'): HERE=next(iter(glob.glob(os.path.expanduser('~/.claude/plugins/synced/*/video-teks-bergerak-emas/skills/video-teks-bergerak-emas'))),None) or sys.exit('Folder skill tak dijumpai (set TEKS_SKILL)')
+F=HERE+'/fonts'
 cv2.setNumThreads(1)  # sebelum fork: thread OpenCV + Pool = tersangkut
 import ikon; ikon.FONT=F+'/Poppins-ExtraBold.ttf'
 if len(sys.argv)<5: sys.exit(__doc__)
@@ -16,11 +18,11 @@ END=SPEC.get('end') or float(subprocess.check_output(['ffprobe','-v','error','-s
 DARK=(58,42,30); G=(210,140,14); RED=(190,40,44); GR=(40,130,70)
 COL={'gelap':DARK,'emas':G,'merah':RED,'hijau':GR}; SH={'petak':'sq','bulat':'ci','tick':'tk'}
 def _l(l):
-    if 'anim' in l: return (('anim',l['anim'],tuple(c-l['t'] for c in l.get('cue',()))),0,0,l['t'])
+    if 'anim' in l: return (('anim',l['anim'],tuple(c-l['t'] for c in l.get('cue',())),str(l.get('nilai',''))),0,0,l['t'])
     if 'clip' in l: return (('vid',l['clip'],l.get('speed',.6)),0,0,l['t'])
     q=(l['text'],l['size'],COL[l.get('color','gelap')],l['t']); return q+((SH[l['shape']],) if l.get('shape') else ())
 B=[(b.get('angle',0),[_l(l) for l in b['lines']]) for b in SPEC['blocks']]
-PUTIH=SPEC.get('bg')=='putih'; BGF=WD+('/bg_putih.png' if PUTIH else '/bg.png')  # "bg": "putih" -> putih bersih, renyuk sangat halus
+PUTIH=SPEC.get('bg','putih')!='krim'; BGF=WD+('/bg_putih.png' if PUTIH else '/bg.png')  # lalai putih bersih; "bg": "krim" -> kertas renyuk krim lama
 def bg():
     if os.path.exists(BGF): return cv2.imread(BGF)[:,:,::-1].copy()
     r=np.random.default_rng(4); n=WS//2; y,x=np.mgrid[0:n,0:n].astype(np.float32)
@@ -162,7 +164,7 @@ def draw(t):
         P0=k['o']+R@(k['l']+[-140*np.exp(-16*u),0])
         def X(L,h,w): return M@np.vstack([np.hstack([L,(P0-L@np.array([w/2,h/2]))[:,None]]),[0,0,1]])
         if k['m'] is None and k['what'][0]=='anim':
-            a,mk=ikon.gambar(k['what'][1],u,k['what'][2]); P0=k['o']+R@k['l']; put(im,mk,X(R/ikon.AS,*mk.shape),0,1,a)
+            a,mk=ikon.gambar(k['what'][1],u,k['what'][2],k['what'][3]); P0=k['o']+R@k['l']; put(im,mk,X(R/ikon.AS,*mk.shape),0,1,a)
         elif k['m'] is None:
             L=R@rot(-3)*s; T=X(L,*CARD); put(im,SHD,T,(40,28,18),al); put(im,CM,T,0,al,card(k,t))
         elif k['L']:  # kata emas: huruf melantun satu-satu, kilauan, garis berus, percikan
