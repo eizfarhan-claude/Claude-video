@@ -1,0 +1,517 @@
+{
+ "watermark": "Izzat Farhan | Public Gold",
+ "bg": "putih",
+ "header": [
+  "EMAS ATAU DUIT",
+  "MANA HABIS DULU?"
+ ],
+ "end": 36.36,
+ "blocks": [
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "anim": "emasduit",
+     "t": -0.5,
+     "cue": [
+      0.3,
+      0.9
+     ]
+    },
+    {
+     "text": "DULU SAYA MASUK",
+     "size": 118,
+     "color": "gelap",
+     "t": -0.1
+    },
+    {
+     "text": "SEMINAR",
+     "size": 205,
+     "color": "emas",
+     "t": 0.78
+    }
+   ]
+  },
+  {
+   "angle": -90,
+   "lines": [
+    {
+     "text": "DIA AJAR",
+     "size": 118,
+     "color": "gelap",
+     "t": 1.46
+    },
+    {
+     "text": "SATU CARA",
+     "size": 150,
+     "color": "emas",
+     "t": 1.86
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "anim": "imbangduit",
+     "t": 2.5
+    },
+    {
+     "text": "BANDINGKAN",
+     "size": 150,
+     "color": "gelap",
+     "t": 3.2
+    },
+    {
+     "text": "DUIT",
+     "size": 205,
+     "color": "gelap",
+     "t": 3.84
+    },
+    {
+     "text": "DENGAN",
+     "size": 118,
+     "color": "gelap",
+     "t": 4.18
+    },
+    {
+     "text": "EMAS",
+     "size": 270,
+     "color": "emas",
+     "t": 4.46
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "MACAM MANA",
+     "size": 118,
+     "color": "gelap",
+     "t": 4.72
+    },
+    {
+     "text": "NAK BANDING?",
+     "size": 150,
+     "color": "emas",
+     "t": 5.08
+    }
+   ]
+  },
+  {
+   "angle": 90,
+   "lines": [
+    {
+     "anim": "dompetduit",
+     "t": 5.7
+    },
+    {
+     "text": "LETAK DUIT",
+     "size": 150,
+     "color": "gelap",
+     "t": 5.84
+    },
+    {
+     "text": "DALAM",
+     "size": 118,
+     "color": "gelap",
+     "t": 6.38
+    },
+    {
+     "text": "DOMPET",
+     "size": 205,
+     "color": "emas",
+     "t": 6.6
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "clip": "bars",
+     "speed": 0.6,
+     "t": 7.3
+    },
+    {
+     "text": "SAYA PERNAH LETAK",
+     "size": 118,
+     "color": "gelap",
+     "t": 7.38
+    },
+    {
+     "text": "5 GRAM",
+     "size": 270,
+     "color": "emas",
+     "t": 8.1
+    },
+    {
+     "text": "DALAM DOMPET",
+     "size": 118,
+     "color": "gelap",
+     "t": 8.56
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "SAMPAI",
+     "size": 118,
+     "color": "gelap",
+     "t": 9.5
+    },
+    {
+     "text": "HANCUR",
+     "size": 205,
+     "color": "gelap",
+     "t": 9.8
+    },
+    {
+     "text": "5 GRAM",
+     "size": 150,
+     "color": "emas",
+     "t": 10.08
+    }
+   ]
+  },
+  {
+   "angle": -90,
+   "lines": [
+    {
+     "text": "SEBAB SAYA",
+     "size": 118,
+     "color": "gelap",
+     "t": 11.8
+    },
+    {
+     "text": "MASA TU",
+     "size": 118,
+     "color": "gelap",
+     "t": 12.16
+    },
+    {
+     "text": "NAIK MOTOR",
+     "size": 150,
+     "color": "emas",
+     "t": 12.84
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "anim": "hujan",
+     "t": 13.45
+    },
+    {
+     "text": "JADI KADANG-KADANG",
+     "size": 92,
+     "color": "gelap",
+     "t": 13.58
+    },
+    {
+     "text": "KENA",
+     "size": 118,
+     "color": "gelap",
+     "t": 14.18
+    },
+    {
+     "text": "HUJAN",
+     "size": 205,
+     "color": "emas",
+     "t": 14.36
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "SAMPAI ROSAK",
+     "size": 150,
+     "color": "gelap",
+     "t": 15.14
+    },
+    {
+     "text": "EMAS TU",
+     "size": 205,
+     "color": "emas",
+     "t": 15.86
+    },
+    {
+     "text": "LETAK DALAM DOMPET",
+     "size": 92,
+     "color": "gelap",
+     "t": 16.06
+    }
+   ]
+  },
+  {
+   "angle": 90,
+   "lines": [
+    {
+     "text": "AMBIL",
+     "size": 118,
+     "color": "gelap",
+     "t": 17.3
+    },
+    {
+     "text": "SARANAN",
+     "size": 205,
+     "color": "emas",
+     "t": 17.64
+    },
+    {
+     "text": "DARIPADA",
+     "size": 118,
+     "color": "gelap",
+     "t": 18.04
+    },
+    {
+     "text": "PAKAR",
+     "size": 205,
+     "color": "gelap",
+     "t": 19.32
+    },
+    {
+     "text": "DIA KATA APA?",
+     "size": 118,
+     "color": "gelap",
+     "t": 19.72
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "anim": "imbangduit",
+     "t": 20.36
+    },
+    {
+     "text": "NAK COMPARE",
+     "size": 118,
+     "color": "gelap",
+     "t": 20.42
+    },
+    {
+     "text": "EMAS",
+     "size": 205,
+     "color": "emas",
+     "t": 21.08
+    },
+    {
+     "text": "DENGAN DUIT",
+     "size": 118,
+     "color": "gelap",
+     "t": 21.38
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "anim": "dompetemas",
+     "t": 21.84
+    },
+    {
+     "text": "CUBA LETAK",
+     "size": 118,
+     "color": "gelap",
+     "t": 21.9
+    },
+    {
+     "text": "5 GRAM",
+     "size": 270,
+     "color": "emas",
+     "t": 22.52
+    },
+    {
+     "text": "DALAM DOMPET",
+     "size": 118,
+     "color": "gelap",
+     "t": 23.04
+    }
+   ]
+  },
+  {
+   "angle": -90,
+   "lines": [
+    {
+     "anim": "dompetduit",
+     "t": 23.94
+    },
+    {
+     "text": "CUBA LETAK",
+     "size": 118,
+     "color": "gelap",
+     "t": 24.0
+    },
+    {
+     "text": "DUIT",
+     "size": 270,
+     "color": "gelap",
+     "t": 24.44
+    },
+    {
+     "text": "DALAM DOMPET",
+     "size": 118,
+     "color": "gelap",
+     "t": 24.72
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "anim": "manahabis",
+     "t": 25.3
+    },
+    {
+     "text": "YANG MANA",
+     "size": 118,
+     "color": "gelap",
+     "t": 25.38
+    },
+    {
+     "text": "HABIS",
+     "size": 205,
+     "color": "gelap",
+     "t": 25.7
+    },
+    {
+     "text": "DULU?",
+     "size": 270,
+     "color": "emas",
+     "t": 25.94
+    }
+   ]
+  },
+  {
+   "angle": 90,
+   "lines": [
+    {
+     "anim": "kekal",
+     "t": 26.9
+    },
+    {
+     "text": "DUA TAHUN",
+     "size": 150,
+     "color": "gelap",
+     "t": 26.98
+    },
+    {
+     "text": "EMAS MASIH LAGI",
+     "size": 118,
+     "color": "gelap",
+     "t": 27.54
+    },
+    {
+     "text": "5 GRAM",
+     "size": 270,
+     "color": "emas",
+     "t": 28.32
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "anim": "duitsusut",
+     "t": 29.1,
+     "cue": [
+      30.22,
+      30.52,
+      30.88,
+      31.16,
+      31.64
+     ]
+    },
+    {
+     "text": "TAPI DUIT",
+     "size": 150,
+     "color": "gelap",
+     "t": 29.22
+    },
+    {
+     "text": "LEPAS MASUK, AMBIL",
+     "size": 92,
+     "color": "gelap",
+     "t": 29.96
+    },
+    {
+     "text": "MASUK, AMBIL LAGI",
+     "size": 92,
+     "color": "gelap",
+     "t": 30.88
+    },
+    {
+     "text": "TAK ADA",
+     "size": 205,
+     "color": "merah",
+     "t": 31.6
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "clip": "dinar",
+     "speed": 0.5,
+     "t": 32.34
+    },
+    {
+     "text": "JADI BOLEH",
+     "size": 118,
+     "color": "gelap",
+     "t": 32.42
+    },
+    {
+     "text": "CUBA BUAT",
+     "size": 205,
+     "color": "emas",
+     "t": 33.2
+    }
+   ]
+  },
+  {
+   "angle": -90,
+   "lines": [
+    {
+     "text": "NAK MULA",
+     "size": 118,
+     "color": "gelap",
+     "t": 34.3
+    },
+    {
+     "text": "SIMPAN EMAS?",
+     "size": 150,
+     "color": "emas",
+     "t": 34.55
+    },
+    {
+     "text": "TENGOK PIN VIDEO",
+     "size": 92,
+     "color": "gelap",
+     "t": 34.95,
+     "shape": "tick"
+    },
+    {
+     "text": "ISI BEG BIRU",
+     "size": 92,
+     "color": "gelap",
+     "t": 35.3,
+     "shape": "tick"
+    }
+   ]
+  }
+ ]
+}
