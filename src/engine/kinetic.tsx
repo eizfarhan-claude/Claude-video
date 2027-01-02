@@ -33,7 +33,7 @@ export const makePhrases = (words: Word[], hot: RegExp, total: number): Phrase[]
     const nx = words[i + 1];
     const len = cur.map((x) => x.text).join(' ').length;
     const then = nx ? group([...cur, nx]) : [];
-    const stop = !nx || /[.?!]$/.test(w.text) || nx.section !== w.section || nx.start - w.end > 0.45 || (/,$/.test(w.text) && len > 9)
+    const stop = !nx || /[.?!]$/.test(w.text) || nx.section !== w.section || nx.start - w.end > 0.45 || (/,$/.test(w.text) && (len > 9 || isHot(w)))
       || (len + nx.text.length > 27 && !(isHot(w) && isHot(nx))) || then.length > 3 || then.filter((x) => x.hot).length > 1;
     if (stop) { runs.push(cur); cur = []; }
   });

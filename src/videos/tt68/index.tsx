@@ -75,7 +75,8 @@ export const TT3 = make(e71, c71, {tag: 'Hartanah', line1: 'NAK RM5,000 SEBULAN?
   const {at, sectionStart: S, sectionEnd: E} = t;
   const f = [at('fikir', 'deposit'), at('fikir', 'guaman'), at('fikir', 'pinjaman')], k = [at('kerja', 'cari'), at('kerja', 'kejar'), at('kerja', 'baiki')];
   return {items: [
-    {from: at('kira', 'rm500') - 0.1, to: E('kira') + 0.1, render: (d, r) => <CalcCard dur={d} label="Untung sewa bersih sebulan" a="RM500" aAt={2} b="10 rumah" bAt={r(at('kira', '10'))} result={5000} rAt={r(at('kira', '10')) + 10} />},
+    {from: at('kira', 'rm500') - 0.1, to: at('kira', '10') - 0.2, render: (d) => <BigStat dur={d} label="Untung sewa bersih sebuah rumah" value={500} prefix="RM" suffix=" SEBULAN" icon={<IconHouse size={84} />} />},
+    {from: at('kira', '10') - 0.2, to: E('kira') + 0.45, render: (d) => <CalcCard dur={d} label="Untung sewa bersih sebulan" a="RM500" aAt={2} b="10 rumah" bAt={6} result={5000} rAt={12} />},
     {from: f[0] - 0.35, to: E('fikir') + 0.05, render: (d, r) => <ChecklistCard dur={d} label="Setiap rumah perlu" rows={[{text: 'Duit deposit', at: r(f[0])}, {text: 'Kos guaman', at: r(f[1])}, {text: 'Pinjaman lulus', at: r(f[2])}]} />},
     {from: k[0] - 0.35, to: E('kerja') + 0.05, render: (d, r) => <ChecklistCard dur={d} label="Kerja anda pula" rows={[{text: 'Cari penyewa', at: r(k[0]), bad: true}, {text: 'Kejar sewa lambat', at: r(k[1]), bad: true}, {text: 'Paip bocor pukul 2 pagi', at: r(k[2]), bad: true}]} />},
     {from: at('lama', 'perlu') - 0.05, to: E('lama') + 0.05, render: (d) => <TitleCard dur={d} icon={<IconHouse size={80} />} label="Untuk kumpul 10 buah rumah" title="10 HINGGA 15 TAHUN" size={60} />},
