@@ -249,7 +249,7 @@ const BrollInner: React.FC<{src: string; dur: number; srcStart: number}> = ({src
 };
 
 /** Silent closing animation: question slams in, then a comment box types the word to comment. Background = frozen, blurred last frame */
-export const EndAsk: React.FC<{ask: string; gold: string; type: string; src: string; at: number}> = ({ask, gold, type, src, at}) => {
+export const EndAsk: React.FC<{ask: string; gold: string; type: string; src: string; at: number; shade?: React.ReactNode}> = ({ask, gold, type, src, at, shade}) => {
   const f = useCurrentFrame();
   const c = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
   const k = interpolate(f, [0, 8], [0, 1], {...c, easing: Easing.out(Easing.cubic)});
@@ -268,6 +268,9 @@ export const EndAsk: React.FC<{ask: string; gold: string; type: string; src: str
       <AbsoluteFill style={{filter: `blur(${22 * k}px) brightness(${1 - 0.58 * k})`, transform: `scale(${1.03 + 0.09 * k})`}}>
         <Freeze frame={0}><OffthreadVideo muted src={staticFile(src)} startFrom={at} style={{width: '100%', height: '100%', objectFit: 'cover'}} /></Freeze>
       </AbsoluteFill>
+      {/* same vignette as the video underneath, otherwise the cut flashes bright */}
+      <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(0,0,0,0.35) 0%, rgba(0,0,0,0) 28%, rgba(0,0,0,0) 58%, rgba(0,0,0,0.35) 100%)'}} />
+      {shade}
       <AbsoluteFill style={{opacity: k, background: 'radial-gradient(circle at 50% 42%, rgba(247,215,116,0.20), rgba(0,0,0,0.25) 60%)'}} />
       <div style={{position: 'absolute', left: 90, width: 900, top: 560, display: 'flex', flexDirection: 'column', alignItems: 'center', fontFamily: FONT, fontWeight: 900, color: 'white', textAlign: 'center'}}>
         <div style={{fontSize: size(ask, 84), lineHeight: 1.1, whiteSpace: 'nowrap', textShadow: '0 6px 24px rgba(0,0,0,0.8)', ...slam(3)}}>{ask}</div>

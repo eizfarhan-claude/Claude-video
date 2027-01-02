@@ -36,7 +36,7 @@ const make = (edl: unknown, caps: unknown, title: Title, music: number, build: (
       <IntroFlash />
       <Schedule items={all} total={endAt + 4} />
       <Kinetic words={tl.words} hot={HOT} total={endAt} />
-      <Sequence from={endAt} layout="none"><EndAsk {...end} src="v68t/source/video.mp4" at={last.srcFrom + last.durationInFrames - 2} /></Sequence>
+      <Sequence from={endAt} layout="none"><EndAsk {...end} shade={<KineticShade />} src="v68t/source/video.mp4" at={last.srcFrom + last.durationInFrames - 2} /></Sequence>
     </>
   );
   const zoom: Record<string, number[]> = {hook: [1]};
