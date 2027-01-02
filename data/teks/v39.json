@@ -1,0 +1,719 @@
+{
+ "watermark": "Izzat Farhan | Public Gold",
+ "bg": "putih",
+ "blocks": [
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "BAGI ANAK MUDA",
+     "size": 118,
+     "color": "gelap",
+     "t": -0.1
+    },
+    {
+     "text": "YANG DAH PLAN",
+     "size": 118,
+     "color": "gelap",
+     "t": 0.86
+    },
+    {
+     "text": "UNTUK KAHWIN",
+     "size": 205,
+     "color": "emas",
+     "t": 1.3
+    }
+   ]
+  },
+  {
+   "angle": -90,
+   "lines": [
+    {
+     "text": "DENGAN BAJET",
+     "size": 118,
+     "color": "gelap",
+     "t": 2.18
+    },
+    {
+     "text": "SEKITAR",
+     "size": 118,
+     "color": "gelap",
+     "t": 2.88
+    },
+    {
+     "text": "RM40,000",
+     "size": 270,
+     "color": "emas",
+     "t": 3.36
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "DAN TARGET",
+     "size": 118,
+     "color": "gelap",
+     "t": 4.48
+    },
+    {
+     "text": "UNTUK KAHWIN",
+     "size": 118,
+     "color": "gelap",
+     "t": 5.56
+    },
+    {
+     "text": "SEKITAR 5 TAHUN",
+     "size": 150,
+     "color": "emas",
+     "t": 6.08
+    },
+    {
+     "text": "YANG AKAN DATANG",
+     "size": 118,
+     "color": "gelap",
+     "t": 7.12
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "clip": "dinar",
+     "speed": 0.5,
+     "t": 8.03
+    },
+    {
+     "text": "ANDA BOLEH TARGET",
+     "size": 92,
+     "color": "gelap",
+     "t": 8.28
+    },
+    {
+     "text": "SIMPANAN",
+     "size": 118,
+     "color": "gelap",
+     "t": 9.68
+    },
+    {
+     "text": "SATU DINAR EMAS INI",
+     "size": 92,
+     "color": "gelap",
+     "t": 10.6
+    },
+    {
+     "text": "20 KEPING",
+     "size": 205,
+     "color": "emas",
+     "t": 12.9
+    }
+   ]
+  },
+  {
+   "angle": 90,
+   "lines": [
+    {
+     "text": "SATU DINAR EMAS INI",
+     "size": 92,
+     "color": "gelap",
+     "t": 13.88
+    },
+    {
+     "text": "SEKITAR",
+     "size": 118,
+     "color": "gelap",
+     "t": 15.68
+    },
+    {
+     "text": "4.25 GRAM",
+     "size": 205,
+     "color": "emas",
+     "t": 16.18
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "EMAS 999",
+     "size": 205,
+     "color": "gelap",
+     "t": 17.72
+    },
+    {
+     "text": "HARGA HARI INI",
+     "size": 118,
+     "color": "gelap",
+     "t": 19.34
+    },
+    {
+     "text": "SEKITAR RM2,300",
+     "size": 150,
+     "color": "emas",
+     "t": 20.24
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "CARANYA",
+     "size": 118,
+     "color": "gelap",
+     "t": 22.82
+    },
+    {
+     "text": "PALING MUDAH",
+     "size": 150,
+     "color": "emas",
+     "t": 23.52
+    }
+   ]
+  },
+  {
+   "angle": -90,
+   "lines": [
+    {
+     "text": "UNTUK ANDA MILIKI",
+     "size": 118,
+     "color": "gelap",
+     "t": 24.06
+    },
+    {
+     "text": "SATU DINAR",
+     "size": 150,
+     "color": "gelap",
+     "t": 24.82
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "DAN CAPAI TARGET",
+     "size": 118,
+     "color": "gelap",
+     "t": 25.48
+    },
+    {
+     "text": "UNTUK KAHWIN",
+     "size": 118,
+     "color": "gelap",
+     "t": 26.66
+    },
+    {
+     "text": "TANPA HUTANG",
+     "size": 205,
+     "color": "emas",
+     "t": 27.24
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "clip": "coin",
+     "speed": 0.5,
+     "t": 28.91
+    },
+    {
+     "text": "MENABUNG",
+     "size": 205,
+     "color": "emas",
+     "t": 29.16
+    },
+    {
+     "text": "DALAM AKAUN EMAS",
+     "size": 118,
+     "color": "gelap",
+     "t": 29.96
+    },
+    {
+     "text": "GAP BERSAMA PASANGAN",
+     "size": 92,
+     "color": "gelap",
+     "t": 31.02
+    }
+   ]
+  },
+  {
+   "angle": 90,
+   "lines": [
+    {
+     "text": "STEP PERTAMA",
+     "size": 118,
+     "color": "gelap",
+     "t": 33.24,
+     "shape": "tick"
+    },
+    {
+     "text": "AJAK PASANGAN",
+     "size": 150,
+     "color": "emas",
+     "t": 34.64
+    },
+    {
+     "text": "SAMA-SAMA DAFTAR",
+     "size": 118,
+     "color": "gelap",
+     "t": 35.5
+    },
+    {
+     "text": "AKAUN EMAS GAP",
+     "size": 118,
+     "color": "gelap",
+     "t": 36.9
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "YANG KEDUA",
+     "size": 118,
+     "color": "gelap",
+     "t": 38.39,
+     "shape": "tick"
+    },
+    {
+     "text": "KONSISTEN MENABUNG",
+     "size": 92,
+     "color": "gelap",
+     "t": 38.95
+    },
+    {
+     "text": "2 GRAM",
+     "size": 270,
+     "color": "emas",
+     "t": 39.99
+    },
+    {
+     "text": "SEBULAN",
+     "size": 118,
+     "color": "gelap",
+     "t": 40.51
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "LELAKI 1 GRAM",
+     "size": 150,
+     "color": "gelap",
+     "t": 41.23
+    },
+    {
+     "text": "PEREMPUAN 1 GRAM",
+     "size": 118,
+     "color": "gelap",
+     "t": 42.59
+    },
+    {
+     "text": "KONSISTEN SETIAP BULAN",
+     "size": 118,
+     "color": "emas",
+     "t": 43.99
+    }
+   ]
+  },
+  {
+   "angle": -90,
+   "lines": [
+    {
+     "text": "KONSISTEN SAHAJA",
+     "size": 118,
+     "color": "gelap",
+     "t": 45.89
+    },
+    {
+     "text": "SELAMA",
+     "size": 118,
+     "color": "gelap",
+     "t": 46.77
+    },
+    {
+     "text": "5 TAHUN",
+     "size": 270,
+     "color": "emas",
+     "t": 47.21
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "LELAKI",
+     "size": 118,
+     "color": "gelap",
+     "t": 48.57
+    },
+    {
+     "text": "10 DINAR EMAS",
+     "size": 150,
+     "color": "emas",
+     "t": 50.59
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "PEREMPUAN",
+     "size": 118,
+     "color": "gelap",
+     "t": 51.73
+    },
+    {
+     "text": "10 DINAR EMAS",
+     "size": 150,
+     "color": "emas",
+     "t": 53.65
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "clip": "dinar",
+     "speed": 0.5,
+     "t": 54.68
+    },
+    {
+     "text": "DAN BOLEH JADIKAN",
+     "size": 92,
+     "color": "gelap",
+     "t": 54.93
+    },
+    {
+     "text": "DINAR EMAS INI",
+     "size": 118,
+     "color": "gelap",
+     "t": 55.73
+    },
+    {
+     "text": "DANA UNTUK MAJLIS",
+     "size": 118,
+     "color": "emas",
+     "t": 56.97
+    },
+    {
+     "text": "PERKAHWINAN",
+     "size": 150,
+     "color": "emas",
+     "t": 58.25
+    }
+   ]
+  },
+  {
+   "angle": 90,
+   "lines": [
+    {
+     "text": "5 TAHUN",
+     "size": 205,
+     "color": "gelap",
+     "t": 58.89
+    },
+    {
+     "text": "YANG AKAN DATANG",
+     "size": 118,
+     "color": "gelap",
+     "t": 59.69
+    },
+    {
+     "text": "TANPA",
+     "size": 118,
+     "color": "gelap",
+     "t": 60.55
+    },
+    {
+     "text": "SEBARANG HUTANG",
+     "size": 150,
+     "color": "emas",
+     "t": 61.03
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "DITAMBAH PULA",
+     "size": 118,
+     "color": "gelap",
+     "t": 62.25
+    },
+    {
+     "text": "KENAIKAN HARGA EMAS",
+     "size": 92,
+     "color": "gelap",
+     "t": 63.09
+    },
+    {
+     "text": "SEKITAR 10%",
+     "size": 205,
+     "color": "emas",
+     "t": 64.29
+    },
+    {
+     "text": "SETAHUN",
+     "size": 118,
+     "color": "gelap",
+     "t": 65.73
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "INSYAALLAH",
+     "size": 118,
+     "color": "gelap",
+     "t": 66.43
+    },
+    {
+     "text": "5 TAHUN",
+     "size": 150,
+     "color": "gelap",
+     "t": 67.07
+    },
+    {
+     "text": "AKAN DATANG",
+     "size": 118,
+     "color": "gelap",
+     "t": 67.51
+    }
+   ]
+  },
+  {
+   "angle": -90,
+   "lines": [
+    {
+     "text": "LEBIH DARI CUKUP",
+     "size": 150,
+     "color": "emas",
+     "t": 68.07
+    },
+    {
+     "text": "UNTUK DANA",
+     "size": 118,
+     "color": "gelap",
+     "t": 69.25
+    },
+    {
+     "text": "PERKAHWINAN",
+     "size": 150,
+     "color": "gelap",
+     "t": 70.09
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "KEDUA-DUA",
+     "size": 118,
+     "color": "gelap",
+     "t": 71.47
+    },
+    {
+     "text": "BELAH PIHAK",
+     "size": 118,
+     "color": "gelap",
+     "t": 72.37
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "JADI BAGI ANAK MUDA",
+     "size": 92,
+     "color": "gelap",
+     "t": 73.51
+    },
+    {
+     "text": "DAH MERANCANG",
+     "size": 118,
+     "color": "gelap",
+     "t": 74.51
+    },
+    {
+     "text": "MAJLIS PERKAHWINAN",
+     "size": 118,
+     "color": "emas",
+     "t": 75.31
+    }
+   ]
+  },
+  {
+   "angle": 90,
+   "lines": [
+    {
+     "text": "STEP YANG PERTAMA",
+     "size": 118,
+     "color": "gelap",
+     "t": 77.95,
+     "shape": "tick"
+    },
+    {
+     "text": "DAFTAR AKAUN",
+     "size": 118,
+     "color": "gelap",
+     "t": 79.05
+    },
+    {
+     "text": "EMAS GAP",
+     "size": 205,
+     "color": "emas",
+     "t": 79.95
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "clip": "coin",
+     "speed": 0.5,
+     "t": 80.52
+    },
+    {
+     "text": "KONSISTEN MENABUNG",
+     "size": 92,
+     "color": "gelap",
+     "t": 80.77
+    },
+    {
+     "text": "1 GRAM",
+     "size": 205,
+     "color": "emas",
+     "t": 82.25
+    },
+    {
+     "text": "1 BULAN",
+     "size": 150,
+     "color": "gelap",
+     "t": 83.05
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "NAK SAYA",
+     "size": 118,
+     "color": "gelap",
+     "t": 84.37
+    },
+    {
+     "text": "BANTU?",
+     "size": 150,
+     "color": "gelap",
+     "t": 84.71
+    }
+   ]
+  },
+  {
+   "angle": -90,
+   "lines": [
+    {
+     "text": "BOLEH TENGOK",
+     "size": 118,
+     "color": "gelap",
+     "t": 85.21
+    },
+    {
+     "text": "PIN VIDEO",
+     "size": 150,
+     "color": "emas",
+     "t": 85.91
+    },
+    {
+     "text": "ATAUPUN ISI",
+     "size": 118,
+     "color": "gelap",
+     "t": 86.37
+    },
+    {
+     "text": "BEG BIRU",
+     "size": 205,
+     "color": "emas",
+     "t": 87.47
+    },
+    {
+     "text": "UNTUK SAYA GUIDE",
+     "size": 92,
+     "color": "gelap",
+     "t": 87.95
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "MENABUNG",
+     "size": 118,
+     "color": "gelap",
+     "t": 89.37
+    },
+    {
+     "text": "SERENDAH RM100",
+     "size": 150,
+     "color": "emas",
+     "t": 90.97
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "IKUT BAJET",
+     "size": 118,
+     "color": "gelap",
+     "t": 93.03
+    },
+    {
+     "text": "MASING-MASING",
+     "size": 118,
+     "color": "gelap",
+     "t": 93.65
+    },
+    {
+     "text": "SAMPAI CAPAI",
+     "size": 118,
+     "color": "gelap",
+     "t": 94.13
+    },
+    {
+     "text": "MATLAMAT",
+     "size": 205,
+     "color": "emas",
+     "t": 95.63
+    }
+   ]
+  }
+ ],
+ "header": [
+  "BAJET KAHWIN RM40,000",
+  "20 KEPING 1 DINAR"
+ ],
+ "end": 98.4
+}

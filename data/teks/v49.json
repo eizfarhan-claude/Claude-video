@@ -1,0 +1,861 @@
+{
+ "watermark": "Izzat Farhan | Public Gold",
+ "bg": "putih",
+ "blocks": [
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "SIMPAN",
+     "size": 118,
+     "color": "gelap",
+     "t": -0.1
+    },
+    {
+     "text": "SIKIT-SIKIT",
+     "size": 150,
+     "color": "gelap",
+     "t": 0.4
+    },
+    {
+     "text": "LAMA-LAMA",
+     "size": 118,
+     "color": "gelap",
+     "t": 0.94
+    },
+    {
+     "text": "MASIH SEDIKIT",
+     "size": 118,
+     "color": "merah",
+     "t": 1.68
+    }
+   ]
+  },
+  {
+   "angle": -90,
+   "lines": [
+    {
+     "text": "ANDA TAK RASA",
+     "size": 118,
+     "color": "gelap",
+     "t": 2.58
+    },
+    {
+     "text": "KECEWA KE?",
+     "size": 150,
+     "color": "emas",
+     "t": 3.18
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "SIMPAN",
+     "size": 118,
+     "color": "gelap",
+     "t": 4.06
+    },
+    {
+     "text": "RM100 SEBULAN",
+     "size": 150,
+     "color": "emas",
+     "t": 4.54
+    },
+    {
+     "text": "HARI INI",
+     "size": 118,
+     "color": "gelap",
+     "t": 5.46
+    },
+    {
+     "text": "TAK ADA RM1,200",
+     "size": 118,
+     "color": "gelap",
+     "t": 5.98
+    }
+   ]
+  },
+  {
+   "angle": 90,
+   "lines": [
+    {
+     "text": "SIMPAN",
+     "size": 118,
+     "color": "gelap",
+     "t": 7.38
+    },
+    {
+     "text": "RM500 SEBULAN",
+     "size": 150,
+     "color": "emas",
+     "t": 7.86
+    },
+    {
+     "text": "HARI INI",
+     "size": 118,
+     "color": "gelap",
+     "t": 8.72
+    },
+    {
+     "text": "TAK ADA RM6,000",
+     "size": 118,
+     "color": "gelap",
+     "t": 9.04
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "SEBENARNYA ITU",
+     "size": 118,
+     "color": "gelap",
+     "t": 11.58
+    },
+    {
+     "text": "PERKARA BIASA",
+     "size": 150,
+     "color": "gelap",
+     "t": 12.48
+    },
+    {
+     "text": "YANG TERJADI",
+     "size": 118,
+     "color": "gelap",
+     "t": 13.38
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "BILA KITA",
+     "size": 118,
+     "color": "gelap",
+     "t": 14.14
+    },
+    {
+     "text": "TUKAR SIMPANAN",
+     "size": 118,
+     "color": "gelap",
+     "t": 14.54
+    }
+   ]
+  },
+  {
+   "angle": -90,
+   "lines": [
+    {
+     "text": "MENABUNG",
+     "size": 118,
+     "color": "gelap",
+     "t": 16.68
+    },
+    {
+     "text": "DALAM BENTUK",
+     "size": 118,
+     "color": "gelap",
+     "t": 17.18
+    },
+    {
+     "text": "SIMPANAN DUIT",
+     "size": 150,
+     "color": "merah",
+     "t": 17.7
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "SIMPANAN DUIT",
+     "size": 118,
+     "color": "gelap",
+     "t": 19.14
+    },
+    {
+     "text": "FUNGSINYA",
+     "size": 118,
+     "color": "gelap",
+     "t": 19.98
+    },
+    {
+     "text": "BUKAN UNTUK",
+     "size": 118,
+     "color": "gelap",
+     "t": 20.62
+    },
+    {
+     "text": "DISIMPAN",
+     "size": 150,
+     "color": "gelap",
+     "t": 21.08
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "TETAPI UNTUK",
+     "size": 118,
+     "color": "gelap",
+     "t": 21.6
+    },
+    {
+     "text": "DIBELANJAKAN",
+     "size": 150,
+     "color": "merah",
+     "t": 22.58
+    }
+   ]
+  },
+  {
+   "angle": 90,
+   "lines": [
+    {
+     "text": "KALAU NAK SIMPAN",
+     "size": 118,
+     "color": "gelap",
+     "t": 23.8
+    },
+    {
+     "text": "ANDA KENA TUKAR",
+     "size": 118,
+     "color": "gelap",
+     "t": 24.52
+    },
+    {
+     "text": "LEBIH BAIK",
+     "size": 150,
+     "color": "gelap",
+     "t": 25.86
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "clip": "dinar",
+     "speed": 0.5,
+     "t": 26.85
+    },
+    {
+     "text": "UNTUK SIMPANAN",
+     "size": 118,
+     "color": "gelap",
+     "t": 27.1
+    },
+    {
+     "text": "IAITU",
+     "size": 92,
+     "color": "gelap",
+     "t": 27.72
+    },
+    {
+     "text": "SIMPANAN EMAS",
+     "size": 150,
+     "color": "emas",
+     "t": 28.1
+    }
+   ]
+  },
+  {
+   "angle": -90,
+   "lines": [
+    {
+     "text": "MAJORITI FEEDBACK",
+     "size": 118,
+     "color": "gelap",
+     "t": 29.92
+    },
+    {
+     "text": "YANG SAYA TERIMA",
+     "size": 118,
+     "color": "gelap",
+     "t": 31.18
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "BILA KITA",
+     "size": 118,
+     "color": "gelap",
+     "t": 32.14
+    },
+    {
+     "text": "SIMPAN DUIT",
+     "size": 150,
+     "color": "gelap",
+     "t": 32.56
+    },
+    {
+     "text": "SIMPAN SIKIT-SIKIT",
+     "size": 92,
+     "color": "gelap",
+     "t": 33.24
+    },
+    {
+     "text": "LAMA-LAMA",
+     "size": 118,
+     "color": "gelap",
+     "t": 34.08
+    },
+    {
+     "text": "TETAP SEDIKIT",
+     "size": 118,
+     "color": "merah",
+     "t": 34.62
+    }
+   ]
+  },
+  {
+   "angle": 90,
+   "lines": [
+    {
+     "text": "TAPI TUKAR SAHAJA",
+     "size": 118,
+     "color": "gelap",
+     "t": 35.6
+    },
+    {
+     "text": "KEPADA",
+     "size": 118,
+     "color": "gelap",
+     "t": 36.7
+    },
+    {
+     "text": "SIMPANAN EMAS",
+     "size": 150,
+     "color": "emas",
+     "t": 36.9
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "clip": "coin",
+     "speed": 0.5,
+     "t": 38.03
+    },
+    {
+     "text": "SIKIT-SIKIT",
+     "size": 118,
+     "color": "gelap",
+     "t": 38.28
+    },
+    {
+     "text": "1 GRAM SEBULAN",
+     "size": 118,
+     "color": "emas",
+     "t": 38.78
+    },
+    {
+     "text": "SETAHUN",
+     "size": 118,
+     "color": "gelap",
+     "t": 39.92
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "LEBIH DARIPADA",
+     "size": 118,
+     "color": "gelap",
+     "t": 40.44
+    },
+    {
+     "text": "12 GRAM",
+     "size": 270,
+     "color": "emas",
+     "t": 41.14
+    }
+   ]
+  },
+  {
+   "angle": -90,
+   "lines": [
+    {
+     "text": "SIMPAN SIKIT-SIKIT",
+     "size": 92,
+     "color": "gelap",
+     "t": 42.26
+    },
+    {
+     "text": "LAMA-LAMA",
+     "size": 118,
+     "color": "gelap",
+     "t": 43.08
+    },
+    {
+     "text": "MAKIN BANYAK",
+     "size": 150,
+     "color": "emas",
+     "t": 43.66
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "DAN TAK TERGUNA",
+     "size": 118,
+     "color": "gelap",
+     "t": 44.26,
+     "shape": "tick"
+    },
+    {
+     "text": "DAN TAK TERBOROS",
+     "size": 118,
+     "color": "gelap",
+     "t": 45.34,
+     "shape": "tick"
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "TUKAR BENTUK",
+     "size": 150,
+     "color": "gelap",
+     "t": 47.46
+    },
+    {
+     "text": "SIMPANAN SAHAJA",
+     "size": 118,
+     "color": "emas",
+     "t": 48.32
+    }
+   ]
+  },
+  {
+   "angle": 90,
+   "lines": [
+    {
+     "text": "SEBAB ITULAH",
+     "size": 118,
+     "color": "gelap",
+     "t": 49.54
+    },
+    {
+     "text": "TAHUN 2026 INI",
+     "size": 118,
+     "color": "gelap",
+     "t": 50.8
+    },
+    {
+     "text": "SENTIASA GAGAL",
+     "size": 118,
+     "color": "gelap",
+     "t": 52.06
+    },
+    {
+     "text": "SIMPAN DUIT",
+     "size": 150,
+     "color": "merah",
+     "t": 53.04
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "ASYIK KECEWA",
+     "size": 118,
+     "color": "gelap",
+     "t": 53.7
+    },
+    {
+     "text": "DENGAN SIMPANAN",
+     "size": 118,
+     "color": "gelap",
+     "t": 54.72
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "SIMPANAN",
+     "size": 118,
+     "color": "gelap",
+     "t": 55.66
+    },
+    {
+     "text": "UNTUK KECEMASAN",
+     "size": 118,
+     "color": "gelap",
+     "t": 56.36
+    },
+    {
+     "text": "BELUM CEMAS DAH HABIS",
+     "size": 92,
+     "color": "merah",
+     "t": 57.16
+    }
+   ]
+  },
+  {
+   "angle": -90,
+   "lines": [
+    {
+     "clip": "dinar",
+     "speed": 0.5,
+     "t": 58.05
+    },
+    {
+     "text": "TUKAR KEPADA",
+     "size": 118,
+     "color": "gelap",
+     "t": 58.3
+    },
+    {
+     "text": "SIMPANAN EMAS",
+     "size": 150,
+     "color": "emas",
+     "t": 59.1
+    },
+    {
+     "text": "TAHUN 2027",
+     "size": 118,
+     "color": "gelap",
+     "t": 60.28
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "NANTI ANDA",
+     "size": 118,
+     "color": "gelap",
+     "t": 61.16
+    },
+    {
+     "text": "TENGOK HASILNYA",
+     "size": 118,
+     "color": "emas",
+     "t": 61.84
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "PADA TAHUN",
+     "size": 118,
+     "color": "gelap",
+     "t": 63.02
+    },
+    {
+     "text": "HADAPAN",
+     "size": 150,
+     "color": "gelap",
+     "t": 63.42
+    },
+    {
+     "text": "BERAPA BANYAK",
+     "size": 118,
+     "color": "gelap",
+     "t": 64.02
+    },
+    {
+     "text": "GRAM TERKUMPUL",
+     "size": 118,
+     "color": "emas",
+     "t": 64.82
+    }
+   ]
+  },
+  {
+   "angle": 90,
+   "lines": [
+    {
+     "text": "SIMPANAN",
+     "size": 118,
+     "color": "gelap",
+     "t": 66.18
+    },
+    {
+     "text": "JANGKA MASA",
+     "size": 118,
+     "color": "gelap",
+     "t": 66.68
+    },
+    {
+     "text": "YANG PANJANG",
+     "size": 150,
+     "color": "emas",
+     "t": 67.22
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "SIMPANAN ANDA",
+     "size": 118,
+     "color": "gelap",
+     "t": 68.34
+    },
+    {
+     "text": "BERTAHAN LAMA",
+     "size": 150,
+     "color": "emas",
+     "t": 69.44
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "DARIPADA TERGUNA",
+     "size": 118,
+     "color": "gelap",
+     "t": 70.06
+    },
+    {
+     "text": "TERBELANJA",
+     "size": 150,
+     "color": "merah",
+     "t": 71.26
+    }
+   ]
+  },
+  {
+   "angle": -90,
+   "lines": [
+    {
+     "text": "DAN SAYA YAKIN",
+     "size": 118,
+     "color": "gelap",
+     "t": 73.5
+    },
+    {
+     "text": "SIMPANAN EMAS INI",
+     "size": 118,
+     "color": "emas",
+     "t": 74.34
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "BANYAK KELEBIHAN",
+     "size": 118,
+     "color": "gelap",
+     "t": 76.04
+    },
+    {
+     "text": "BANYAK MANFAAT",
+     "size": 118,
+     "color": "gelap",
+     "t": 76.96
+    },
+    {
+     "text": "BERBANDING",
+     "size": 118,
+     "color": "gelap",
+     "t": 78.7
+    },
+    {
+     "text": "SIMPAN DUIT",
+     "size": 150,
+     "color": "gelap",
+     "t": 79.46
+    }
+   ]
+  },
+  {
+   "angle": 90,
+   "lines": [
+    {
+     "text": "BERTAHUN-TAHUN",
+     "size": 118,
+     "color": "gelap",
+     "t": 81.4
+    },
+    {
+     "text": "SIMPAN DUIT",
+     "size": 118,
+     "color": "gelap",
+     "t": 82.24
+    },
+    {
+     "text": "ASYIK GAGAL",
+     "size": 150,
+     "color": "merah",
+     "t": 82.92
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "KALAU ULANG",
+     "size": 118,
+     "color": "gelap",
+     "t": 83.96
+    },
+    {
+     "text": "BENDA YANG SAMA",
+     "size": 118,
+     "color": "gelap",
+     "t": 84.56
+    },
+    {
+     "text": "HASILNYA PASTI",
+     "size": 118,
+     "color": "gelap",
+     "t": 85.3
+    },
+    {
+     "text": "AKAN SAMA",
+     "size": 150,
+     "color": "gelap",
+     "t": 86.26
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "SO",
+     "size": 92,
+     "color": "gelap",
+     "t": 86.9
+    },
+    {
+     "text": "TAHUN 2027 INI",
+     "size": 118,
+     "color": "gelap",
+     "t": 87.1
+    },
+    {
+     "text": "TUKAR CARA",
+     "size": 205,
+     "color": "emas",
+     "t": 88.28
+    },
+    {
+     "text": "TUKAR KAEDAH",
+     "size": 150,
+     "color": "gelap",
+     "t": 89.06
+    }
+   ]
+  },
+  {
+   "angle": -90,
+   "lines": [
+    {
+     "text": "ANDA PASTI DAPAT",
+     "size": 118,
+     "color": "gelap",
+     "t": 89.92
+    },
+    {
+     "text": "HASIL YANG BERBEZA",
+     "size": 118,
+     "color": "emas",
+     "t": 91.0
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "clip": "coin",
+     "speed": 0.5,
+     "t": 92.27
+    },
+    {
+     "text": "NAK SAYA BANTU",
+     "size": 118,
+     "color": "gelap",
+     "t": 92.52
+    },
+    {
+     "text": "MULAKAN",
+     "size": 118,
+     "color": "gelap",
+     "t": 93.58
+    },
+    {
+     "text": "SIMPANAN EMAS?",
+     "size": 118,
+     "color": "emas",
+     "t": 93.92
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "BOLEH TENGOK",
+     "size": 118,
+     "color": "gelap",
+     "t": 94.98
+    },
+    {
+     "text": "PIN VIDEO",
+     "size": 150,
+     "color": "emas",
+     "t": 95.32
+    },
+    {
+     "text": "ATAUPUN ISI",
+     "size": 118,
+     "color": "gelap",
+     "t": 95.68
+    },
+    {
+     "text": "BEG BIRU",
+     "size": 205,
+     "color": "emas",
+     "t": 96.44
+    },
+    {
+     "text": "UNTUK SAYA BANTU",
+     "size": 92,
+     "color": "gelap",
+     "t": 96.88
+    }
+   ]
+  }
+ ],
+ "header": [
+  "SIMPAN SIKIT-SIKIT",
+  "LAMA-LAMA TETAP SEDIKIT?"
+ ],
+ "end": 98.1
+}

@@ -1,0 +1,699 @@
+{
+ "watermark": "Izzat Farhan | Public Gold",
+ "bg": "putih",
+ "blocks": [
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "BERITA BAIK",
+     "size": 205,
+     "color": "emas",
+     "t": -0.1
+    },
+    {
+     "text": "UNTUK SEMUA",
+     "size": 118,
+     "color": "gelap",
+     "t": 1.0
+    },
+    {
+     "text": "RAKYAT MALAYSIA",
+     "size": 118,
+     "color": "gelap",
+     "t": 1.56
+    }
+   ]
+  },
+  {
+   "angle": -90,
+   "lines": [
+    {
+     "text": "DIVIDEN ASB",
+     "size": 150,
+     "color": "gelap",
+     "t": 2.4
+    },
+    {
+     "text": "PARAS YANG",
+     "size": 118,
+     "color": "gelap",
+     "t": 4.02
+    },
+    {
+     "text": "PALING TINGGI",
+     "size": 150,
+     "color": "emas",
+     "t": 4.5
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "SEJAK 7 TAHUN",
+     "size": 118,
+     "color": "gelap",
+     "t": 5.26
+    },
+    {
+     "text": "YANG LALU",
+     "size": 118,
+     "color": "gelap",
+     "t": 6.2
+    },
+    {
+     "text": "SEKITAR 6%",
+     "size": 205,
+     "color": "emas",
+     "t": 7.3
+    }
+   ]
+  },
+  {
+   "angle": 90,
+   "lines": [
+    {
+     "text": "SAYA NAK UCAPKAN",
+     "size": 118,
+     "color": "gelap",
+     "t": 8.88
+    },
+    {
+     "text": "TAHNIAH",
+     "size": 205,
+     "color": "emas",
+     "t": 9.44
+    },
+    {
+     "text": "KEPADA SEMUA",
+     "size": 118,
+     "color": "gelap",
+     "t": 9.92
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "PENYIMPAN-PENYIMPAN",
+     "size": 92,
+     "color": "gelap",
+     "t": 10.6
+    },
+    {
+     "text": "DUIT DALAM ASB",
+     "size": 118,
+     "color": "gelap",
+     "t": 11.58
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "KALAU ANDA SIMPAN",
+     "size": 118,
+     "color": "gelap",
+     "t": 12.7
+    },
+    {
+     "text": "RM100,000",
+     "size": 205,
+     "color": "emas",
+     "t": 13.92
+    },
+    {
+     "text": "DALAM ASB",
+     "size": 118,
+     "color": "gelap",
+     "t": 14.7
+    }
+   ]
+  },
+  {
+   "angle": -90,
+   "lines": [
+    {
+     "text": "ANDA AKAN DAPAT",
+     "size": 118,
+     "color": "gelap",
+     "t": 16.0
+    },
+    {
+     "text": "RM6,000",
+     "size": 270,
+     "color": "emas",
+     "t": 17.32
+    },
+    {
+     "text": "DIVIDEN",
+     "size": 118,
+     "color": "gelap",
+     "t": 17.98
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "HASIL DARIPADA",
+     "size": 118,
+     "color": "gelap",
+     "t": 18.92
+    },
+    {
+     "text": "SIMPANAN ANDA",
+     "size": 118,
+     "color": "gelap",
+     "t": 19.74
+    },
+    {
+     "text": "DALAM ASB",
+     "size": 118,
+     "color": "gelap",
+     "t": 20.38
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "JADI BILA",
+     "size": 118,
+     "color": "gelap",
+     "t": 22.48
+    },
+    {
+     "text": "DAH DAPAT DIVIDEN",
+     "size": 118,
+     "color": "gelap",
+     "t": 23.18
+    },
+    {
+     "text": "NAK BUAT APA?",
+     "size": 150,
+     "color": "emas",
+     "t": 24.04
+    }
+   ]
+  },
+  {
+   "angle": 90,
+   "lines": [
+    {
+     "text": "NAK ENJOY?",
+     "size": 205,
+     "color": "gelap",
+     "t": 26.66
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "ATAUPUN",
+     "size": 92,
+     "color": "gelap",
+     "t": 27.12
+    },
+    {
+     "text": "MERAIKAN",
+     "size": 150,
+     "color": "gelap",
+     "t": 28.28
+    },
+    {
+     "text": "KEUNTUNGAN ASB",
+     "size": 118,
+     "color": "gelap",
+     "t": 29.04
+    },
+    {
+     "text": "ATAUPUN",
+     "size": 92,
+     "color": "gelap",
+     "t": 30.74
+    },
+    {
+     "text": "NAK SIMPAN?",
+     "size": 150,
+     "color": "emas",
+     "t": 31.62
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "clip": "dinar",
+     "speed": 0.5,
+     "t": 33.19
+    },
+    {
+     "text": "PESANAN",
+     "size": 118,
+     "color": "gelap",
+     "t": 33.44
+    },
+    {
+     "text": "DARIPADA MENTOR SAYA",
+     "size": 92,
+     "color": "emas",
+     "t": 33.86
+    }
+   ]
+  },
+  {
+   "angle": -90,
+   "lines": [
+    {
+     "text": "ORANG KAYA",
+     "size": 205,
+     "color": "emas",
+     "t": 35.0
+    },
+    {
+     "text": "TAK AKAN TARAH",
+     "size": 118,
+     "color": "gelap",
+     "t": 36.14
+    },
+    {
+     "text": "KEUNTUNGAN",
+     "size": 118,
+     "color": "gelap",
+     "t": 36.84
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "SIMPANAN",
+     "size": 118,
+     "color": "gelap",
+     "t": 37.62
+    },
+    {
+     "text": "ATAUPUN",
+     "size": 92,
+     "color": "gelap",
+     "t": 38.44
+    },
+    {
+     "text": "KEKAYAAN MEREKA",
+     "size": 118,
+     "color": "gelap",
+     "t": 38.8
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "JADI BAGI ANDA",
+     "size": 118,
+     "color": "gelap",
+     "t": 39.84
+    },
+    {
+     "text": "DAPAT DIVIDEN",
+     "size": 150,
+     "color": "gelap",
+     "t": 40.84
+    }
+   ]
+  },
+  {
+   "angle": 90,
+   "lines": [
+    {
+     "text": "TAK KISAHLAH",
+     "size": 118,
+     "color": "gelap",
+     "t": 41.56
+    },
+    {
+     "text": "TINGGI ATAUPUN RENDAH",
+     "size": 92,
+     "color": "gelap",
+     "t": 42.02
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "PERKARA PERTAMA",
+     "size": 118,
+     "color": "gelap",
+     "t": 43.02
+    },
+    {
+     "text": "JANGAN TERUS",
+     "size": 118,
+     "color": "gelap",
+     "t": 44.1
+    },
+    {
+     "text": "BELANJAKAN",
+     "size": 150,
+     "color": "merah",
+     "t": 44.96
+    },
+    {
+     "text": "DIVIDEN TADI",
+     "size": 118,
+     "color": "gelap",
+     "t": 45.54
+    }
+   ]
+  },
+  {
+   "angle": -90,
+   "lines": [
+    {
+     "text": "YANG KEDUA",
+     "size": 118,
+     "color": "gelap",
+     "t": 46.88
+    },
+    {
+     "text": "JANGAN RAIKAN",
+     "size": 118,
+     "color": "merah",
+     "t": 47.6
+    },
+    {
+     "text": "DENGAN MEMBELI",
+     "size": 118,
+     "color": "gelap",
+     "t": 48.96
+    },
+    {
+     "text": "SHOPPING",
+     "size": 118,
+     "color": "gelap",
+     "t": 49.88
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "DUA PERBUATAN INI",
+     "size": 118,
+     "color": "gelap",
+     "t": 51.58
+    },
+    {
+     "text": "ANDA SEDANG TARAH",
+     "size": 92,
+     "color": "merah",
+     "t": 52.6
+    },
+    {
+     "text": "KEKAYAAN ANDA",
+     "size": 118,
+     "color": "gelap",
+     "t": 53.48
+    }
+   ]
+  },
+  {
+   "angle": 90,
+   "lines": [
+    {
+     "text": "JADI APA YANG",
+     "size": 118,
+     "color": "gelap",
+     "t": 54.28
+    },
+    {
+     "text": "ANDA BOLEH BUAT",
+     "size": 118,
+     "color": "gelap",
+     "t": 54.9
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "YANG PERTAMA",
+     "size": 118,
+     "color": "gelap",
+     "t": 55.74,
+     "shape": "tick"
+    },
+    {
+     "text": "REINVEST BALIK",
+     "size": 150,
+     "color": "emas",
+     "t": 56.76
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "clip": "coin",
+     "speed": 0.5,
+     "t": 58.45
+    },
+    {
+     "text": "DALAM ASB",
+     "size": 118,
+     "color": "gelap",
+     "t": 58.7
+    },
+    {
+     "text": "ATAUPUN",
+     "size": 92,
+     "color": "gelap",
+     "t": 59.7
+    },
+    {
+     "text": "SIMPANAN EMAS",
+     "size": 150,
+     "color": "emas",
+     "t": 60.14
+    }
+   ]
+  },
+  {
+   "angle": -90,
+   "lines": [
+    {
+     "text": "REINVEST DALAM ASB",
+     "size": 92,
+     "color": "gelap",
+     "t": 61.02
+    },
+    {
+     "text": "UNTUK DAPATKAN",
+     "size": 118,
+     "color": "gelap",
+     "t": 62.14
+    },
+    {
+     "text": "COMPOUNDING EFFECT",
+     "size": 92,
+     "color": "emas",
+     "t": 62.94
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "clip": "dinar",
+     "speed": 0.5,
+     "t": 63.71
+    },
+    {
+     "text": "REINVEST DALAM EMAS",
+     "size": 92,
+     "color": "emas",
+     "t": 63.96
+    },
+    {
+     "text": "SIMPANAN",
+     "size": 118,
+     "color": "gelap",
+     "t": 66.24
+    },
+    {
+     "text": "JANGKA MASA",
+     "size": 118,
+     "color": "gelap",
+     "t": 67.12
+    },
+    {
+     "text": "YANG PANJANG",
+     "size": 118,
+     "color": "gelap",
+     "t": 67.68
+    }
+   ]
+  },
+  {
+   "angle": 90,
+   "lines": [
+    {
+     "text": "PASTIKAN DAPAT",
+     "size": 118,
+     "color": "gelap",
+     "t": 69.02
+    },
+    {
+     "text": "DIVIDEN",
+     "size": 118,
+     "color": "gelap",
+     "t": 69.72
+    },
+    {
+     "text": "JANGAN SAMPAI",
+     "size": 118,
+     "color": "gelap",
+     "t": 70.22
+    },
+    {
+     "text": "TERGUNA",
+     "size": 150,
+     "color": "merah",
+     "t": 70.76
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "REINVEST",
+     "size": 205,
+     "color": "emas",
+     "t": 71.58
+    },
+    {
+     "text": "SUPAYA KITA DAPAT",
+     "size": 118,
+     "color": "gelap",
+     "t": 72.18
+    },
+    {
+     "text": "KEUNTUNGAN",
+     "size": 118,
+     "color": "gelap",
+     "t": 73.04
+    },
+    {
+     "text": "YANG LEBIH BESAR",
+     "size": 118,
+     "color": "emas",
+     "t": 73.54
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "PADA MASA YANG",
+     "size": 118,
+     "color": "gelap",
+     "t": 74.08
+    },
+    {
+     "text": "AKAN DATANG",
+     "size": 150,
+     "color": "gelap",
+     "t": 75.16
+    }
+   ]
+  },
+  {
+   "angle": -90,
+   "lines": [
+    {
+     "clip": "coin",
+     "speed": 0.5,
+     "t": 75.95
+    },
+    {
+     "text": "JADI BAGI ANDA",
+     "size": 118,
+     "color": "gelap",
+     "t": 76.2
+    },
+    {
+     "text": "NAK REINVEST",
+     "size": 118,
+     "color": "gelap",
+     "t": 77.24
+    },
+    {
+     "text": "SIMPANAN EMAS",
+     "size": 150,
+     "color": "emas",
+     "t": 78.08
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "BOLEH TENGOK",
+     "size": 118,
+     "color": "gelap",
+     "t": 79.16
+    },
+    {
+     "text": "PIN VIDEO",
+     "size": 150,
+     "color": "emas",
+     "t": 79.74
+    },
+    {
+     "text": "ATAUPUN ISI",
+     "size": 118,
+     "color": "gelap",
+     "t": 79.94
+    },
+    {
+     "text": "BEG BIRU",
+     "size": 205,
+     "color": "emas",
+     "t": 81.0
+    },
+    {
+     "text": "UNTUK SAYA BANTU",
+     "size": 92,
+     "color": "gelap",
+     "t": 81.5
+    }
+   ]
+  }
+ ],
+ "header": [
+  "BERITA BAIK!",
+  "DIVIDEN ASB TERTINGGI"
+ ],
+ "end": 83.3
+}

@@ -1,0 +1,706 @@
+{
+ "watermark": "Izzat Farhan | Public Gold",
+ "bg": "putih",
+ "blocks": [
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "KALAU HASIL",
+     "size": 118,
+     "color": "gelap",
+     "t": -0.1
+    },
+    {
+     "text": "SIMPANAN ASB",
+     "size": 150,
+     "color": "gelap",
+     "t": 0.54
+    },
+    {
+     "text": "TAHUN 2027 INI",
+     "size": 118,
+     "color": "gelap",
+     "t": 1.8
+    }
+   ]
+  },
+  {
+   "angle": -90,
+   "lines": [
+    {
+     "text": "DAPAT SEKITAR",
+     "size": 118,
+     "color": "gelap",
+     "t": 3.1
+    },
+    {
+     "text": "RM10,000",
+     "size": 270,
+     "color": "emas",
+     "t": 4.44
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "clip": "dinar",
+     "speed": 0.5,
+     "t": 5.01
+    },
+    {
+     "text": "ANDA BOLEH TARGET",
+     "size": 92,
+     "color": "gelap",
+     "t": 5.26
+    },
+    {
+     "text": "KELUARKAN",
+     "size": 118,
+     "color": "gelap",
+     "t": 6.8
+    },
+    {
+     "text": "5 DINAR EMAS",
+     "size": 150,
+     "color": "emas",
+     "t": 7.36
+    },
+    {
+     "text": "SEPERTI INI",
+     "size": 118,
+     "color": "gelap",
+     "t": 8.52
+    }
+   ]
+  },
+  {
+   "angle": 90,
+   "lines": [
+    {
+     "text": "SEBAGAI HASIL",
+     "size": 118,
+     "color": "gelap",
+     "t": 9.14
+    },
+    {
+     "text": "KEUNTUNGAN",
+     "size": 118,
+     "color": "gelap",
+     "t": 10.62
+    },
+    {
+     "text": "DIVIDEN",
+     "size": 150,
+     "color": "gelap",
+     "t": 11.34
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "DITUKARKAN KEPADA",
+     "size": 118,
+     "color": "gelap",
+     "t": 12.12
+    },
+    {
+     "text": "SIMPANAN",
+     "size": 118,
+     "color": "gelap",
+     "t": 13.02
+    },
+    {
+     "text": "JANGKA MASA",
+     "size": 118,
+     "color": "gelap",
+     "t": 13.7
+    },
+    {
+     "text": "YANG PANJANG",
+     "size": 150,
+     "color": "emas",
+     "t": 14.28
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "5 DINAR EMAS INI",
+     "size": 118,
+     "color": "emas",
+     "t": 15.34
+    },
+    {
+     "text": "ITEM YANG",
+     "size": 118,
+     "color": "gelap",
+     "t": 16.62
+    },
+    {
+     "text": "PALING IDEAL",
+     "size": 150,
+     "color": "gelap",
+     "t": 17.12
+    }
+   ]
+  },
+  {
+   "angle": -90,
+   "lines": [
+    {
+     "text": "DENGAN KEUNTUNGAN",
+     "size": 118,
+     "color": "gelap",
+     "t": 17.74
+    },
+    {
+     "text": "SEKITAR",
+     "size": 118,
+     "color": "gelap",
+     "t": 19.0
+    },
+    {
+     "text": "RM10,000",
+     "size": 205,
+     "color": "emas",
+     "t": 19.5
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "DAN HARI INI",
+     "size": 118,
+     "color": "gelap",
+     "t": 20.2
+    },
+    {
+     "text": "KEJATUHAN",
+     "size": 150,
+     "color": "gelap",
+     "t": 21.38
+    },
+    {
+     "text": "HARGA EMAS",
+     "size": 118,
+     "color": "gelap",
+     "t": 21.92
+    }
+   ]
+  },
+  {
+   "angle": 90,
+   "lines": [
+    {
+     "text": "INILAH PELUANG",
+     "size": 150,
+     "color": "emas",
+     "t": 22.88
+    },
+    {
+     "text": "UNTUK KITA",
+     "size": 118,
+     "color": "gelap",
+     "t": 23.7
+    },
+    {
+     "text": "TAMBAH SIMPANAN",
+     "size": 118,
+     "color": "gelap",
+     "t": 24.12
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "SEBELUM",
+     "size": 118,
+     "color": "gelap",
+     "t": 25.1
+    },
+    {
+     "text": "HARGA EMAS",
+     "size": 118,
+     "color": "gelap",
+     "t": 25.8
+    },
+    {
+     "text": "KEMBALI MEROKET",
+     "size": 118,
+     "color": "emas",
+     "t": 26.36
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "2 HINGGA 3 TAHUN",
+     "size": 118,
+     "color": "gelap",
+     "t": 27.66
+    },
+    {
+     "text": "YANG AKAN DATANG",
+     "size": 118,
+     "color": "gelap",
+     "t": 28.84
+    }
+   ]
+  },
+  {
+   "angle": -90,
+   "lines": [
+    {
+     "text": "BILA DAPAT",
+     "size": 118,
+     "color": "gelap",
+     "t": 30.1
+    },
+    {
+     "text": "DIVIDEN",
+     "size": 150,
+     "color": "gelap",
+     "t": 30.54
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "JANGAN TERLALU",
+     "size": 118,
+     "color": "gelap",
+     "t": 31.18
+    },
+    {
+     "text": "RAMBANG MATA",
+     "size": 150,
+     "color": "merah",
+     "t": 32.02
+    },
+    {
+     "text": "NAK BERBELANJA",
+     "size": 118,
+     "color": "gelap",
+     "t": 32.58
+    }
+   ]
+  },
+  {
+   "angle": 90,
+   "lines": [
+    {
+     "text": "JANGAN TERLALU",
+     "size": 118,
+     "color": "gelap",
+     "t": 33.5
+    },
+    {
+     "text": "RAMBANG MATA",
+     "size": 150,
+     "color": "merah",
+     "t": 34.38
+    },
+    {
+     "text": "NAK TUKAR ITU INI",
+     "size": 118,
+     "color": "gelap",
+     "t": 34.98
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "HASILNYA",
+     "size": 118,
+     "color": "gelap",
+     "t": 36.46
+    },
+    {
+     "text": "KEUNTUNGAN KITA",
+     "size": 118,
+     "color": "gelap",
+     "t": 37.24
+    },
+    {
+     "text": "ENTAH KE MANA",
+     "size": 150,
+     "color": "merah",
+     "t": 38.02
+    }
+   ]
+  },
+  {
+   "angle": -90,
+   "lines": [
+    {
+     "text": "KEKALKAN",
+     "size": 150,
+     "color": "gelap",
+     "t": 39.26
+    },
+    {
+     "text": "KEUNTUNGAN DIVIDEN",
+     "size": 92,
+     "color": "gelap",
+     "t": 39.92
+    },
+    {
+     "text": "LEBIH",
+     "size": 118,
+     "color": "gelap",
+     "t": 41.64
+    },
+    {
+     "text": "BERTAHAN LAMA",
+     "size": 150,
+     "color": "emas",
+     "t": 41.82
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "clip": "coin",
+     "speed": 0.5,
+     "t": 42.77
+    },
+    {
+     "text": "ANDA BOLEH",
+     "size": 118,
+     "color": "gelap",
+     "t": 43.02
+    },
+    {
+     "text": "TUKARKAN KEPADA",
+     "size": 118,
+     "color": "gelap",
+     "t": 43.54
+    },
+    {
+     "text": "5 DINAR EMAS",
+     "size": 150,
+     "color": "emas",
+     "t": 44.4
+    }
+   ]
+  },
+  {
+   "angle": 90,
+   "lines": [
+    {
+     "text": "KALAU ANDA",
+     "size": 118,
+     "color": "gelap",
+     "t": 45.8
+    },
+    {
+     "text": "DAPAT DIVIDEN",
+     "size": 118,
+     "color": "gelap",
+     "t": 46.24
+    },
+    {
+     "text": "SEKITAR",
+     "size": 118,
+     "color": "gelap",
+     "t": 46.9
+    },
+    {
+     "text": "RM10,000",
+     "size": 205,
+     "color": "emas",
+     "t": 47.28
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "ATAUPUN KALAU",
+     "size": 118,
+     "color": "gelap",
+     "t": 47.9
+    },
+    {
+     "text": "DAPAT DIVIDEN",
+     "size": 118,
+     "color": "gelap",
+     "t": 49.54
+    },
+    {
+     "text": "SEKITAR RM3,000",
+     "size": 150,
+     "color": "emas",
+     "t": 50.12
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "clip": "dinar",
+     "speed": 0.5,
+     "t": 50.85
+    },
+    {
+     "text": "BOLEH TUKARKAN",
+     "size": 118,
+     "color": "gelap",
+     "t": 51.1
+    },
+    {
+     "text": "KEPADA",
+     "size": 118,
+     "color": "gelap",
+     "t": 51.84
+    },
+    {
+     "text": "1 DINAR EMAS",
+     "size": 150,
+     "color": "emas",
+     "t": 52.2,
+     "shape": "bulat"
+    }
+   ]
+  },
+  {
+   "angle": -90,
+   "lines": [
+    {
+     "text": "PASTIKAN",
+     "size": 118,
+     "color": "gelap",
+     "t": 54.0
+    },
+    {
+     "text": "KEUNTUNGAN",
+     "size": 118,
+     "color": "gelap",
+     "t": 54.7
+    },
+    {
+     "text": "LEBIH BERTAHAN",
+     "size": 118,
+     "color": "gelap",
+     "t": 55.48
+    },
+    {
+     "text": "LAMA",
+     "size": 205,
+     "color": "emas",
+     "t": 56.22
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "TUKARKAN KEPADA",
+     "size": 118,
+     "color": "gelap",
+     "t": 57.68
+    },
+    {
+     "text": "PLATFORM",
+     "size": 118,
+     "color": "gelap",
+     "t": 58.96
+    },
+    {
+     "text": "LEBIH STABIL",
+     "size": 150,
+     "color": "emas",
+     "t": 59.9
+    }
+   ]
+  },
+  {
+   "angle": 90,
+   "lines": [
+    {
+     "text": "JANGKA MASA",
+     "size": 118,
+     "color": "gelap",
+     "t": 60.98
+    },
+    {
+     "text": "YANG PANJANG",
+     "size": 118,
+     "color": "gelap",
+     "t": 61.52
+    },
+    {
+     "text": "IAITU",
+     "size": 92,
+     "color": "gelap",
+     "t": 62.16
+    },
+    {
+     "text": "SIMPANAN EMAS",
+     "size": 150,
+     "color": "emas",
+     "t": 62.84
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "BAGI YANG",
+     "size": 118,
+     "color": "gelap",
+     "t": 63.82
+    },
+    {
+     "text": "DAH READY",
+     "size": 150,
+     "color": "gelap",
+     "t": 64.2
+    },
+    {
+     "text": "ALIHKAN DIVIDEN",
+     "size": 118,
+     "color": "gelap",
+     "t": 64.7
+    },
+    {
+     "text": "ASB KEPADA EMAS",
+     "size": 118,
+     "color": "emas",
+     "t": 65.64
+    }
+   ]
+  },
+  {
+   "angle": -90,
+   "lines": [
+    {
+     "text": "BOLEH TENGOK",
+     "size": 118,
+     "color": "gelap",
+     "t": 66.98
+    },
+    {
+     "text": "PIN VIDEO",
+     "size": 150,
+     "color": "emas",
+     "t": 67.72
+    },
+    {
+     "text": "ATAUPUN ISI",
+     "size": 118,
+     "color": "gelap",
+     "t": 67.86
+    },
+    {
+     "text": "BEG BIRU",
+     "size": 205,
+     "color": "emas",
+     "t": 69.02
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "UNTUK SAYA GUIDE",
+     "size": 118,
+     "color": "gelap",
+     "t": 69.44
+    },
+    {
+     "text": "STEP BY STEP",
+     "size": 150,
+     "color": "gelap",
+     "t": 70.06
+    }
+   ]
+  },
+  {
+   "angle": 90,
+   "lines": [
+    {
+     "text": "MACAM MANA",
+     "size": 118,
+     "color": "gelap",
+     "t": 70.78
+    },
+    {
+     "text": "NAK ALIHKAN",
+     "size": 118,
+     "color": "gelap",
+     "t": 71.66
+    },
+    {
+     "text": "KEUNTUNGAN",
+     "size": 118,
+     "color": "gelap",
+     "t": 72.62
+    },
+    {
+     "text": "DIVIDEN ASB",
+     "size": 150,
+     "color": "gelap",
+     "t": 73.24
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "clip": "coin",
+     "speed": 0.5,
+     "t": 75.25
+    },
+    {
+     "text": "JANGKA MASA",
+     "size": 118,
+     "color": "gelap",
+     "t": 75.5
+    },
+    {
+     "text": "YANG PANJANG",
+     "size": 118,
+     "color": "gelap",
+     "t": 76.04
+    },
+    {
+     "text": "SIMPANAN EMAS",
+     "size": 150,
+     "color": "emas",
+     "t": 77.08
+    }
+   ]
+  }
+ ],
+ "header": [
+  "DIVIDEN ASB RM10,000?",
+  "TUKAR JADI 5 DINAR EMAS"
+ ],
+ "end": 79.0
+}

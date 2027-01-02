@@ -1,0 +1,686 @@
+{
+ "watermark": "Izzat Farhan | Public Gold",
+ "bg": "putih",
+ "blocks": [
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "BAGI ANDA YANG DAH",
+     "size": 92,
+     "color": "gelap",
+     "t": -0.1
+    },
+    {
+     "text": "BIASA MENABUNG",
+     "size": 118,
+     "color": "gelap",
+     "t": 0.82
+    },
+    {
+     "text": "RM1,000 SEBULAN",
+     "size": 118,
+     "color": "emas",
+     "t": 2.74
+    }
+   ]
+  },
+  {
+   "angle": -90,
+   "lines": [
+    {
+     "text": "DALAM AKAUN BANK",
+     "size": 118,
+     "color": "gelap",
+     "t": 3.86
+    },
+    {
+     "text": "UNTUK TAHUN 2026",
+     "size": 118,
+     "color": "gelap",
+     "t": 4.56
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "clip": "dinar",
+     "speed": 0.5,
+     "t": 6.45
+    },
+    {
+     "text": "ANDA BOLEH TARGET",
+     "size": 92,
+     "color": "gelap",
+     "t": 6.7
+    },
+    {
+     "text": "UNTUK ADA",
+     "size": 118,
+     "color": "gelap",
+     "t": 7.92
+    },
+    {
+     "text": "5 DINAR EMAS",
+     "size": 150,
+     "color": "emas",
+     "t": 8.36
+    },
+    {
+     "text": "UNTUK TAHUN 2027",
+     "size": 92,
+     "color": "gelap",
+     "t": 9.48
+    }
+   ]
+  },
+  {
+   "angle": 90,
+   "lines": [
+    {
+     "text": "SO BAYANGKAN",
+     "size": 118,
+     "color": "gelap",
+     "t": 10.98
+    },
+    {
+     "text": "ANDA DAH MENABUNG",
+     "size": 92,
+     "color": "gelap",
+     "t": 11.56
+    },
+    {
+     "text": "RM1,000 SEBULAN",
+     "size": 118,
+     "color": "emas",
+     "t": 12.46
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "ANDA DAH PUN ADA",
+     "size": 118,
+     "color": "gelap",
+     "t": 13.28
+    },
+    {
+     "text": "DANA KECEMASAN",
+     "size": 150,
+     "color": "emas",
+     "t": 13.92
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "NEXT",
+     "size": 118,
+     "color": "gelap",
+     "t": 14.98
+    },
+    {
+     "text": "ANDA BOLEH FOKUS",
+     "size": 118,
+     "color": "gelap",
+     "t": 15.48
+    },
+    {
+     "text": "SIMPANAN",
+     "size": 150,
+     "color": "gelap",
+     "t": 16.96
+    },
+    {
+     "text": "JANGKA MASA",
+     "size": 118,
+     "color": "emas",
+     "t": 17.64
+    },
+    {
+     "text": "YANG PANJANG",
+     "size": 118,
+     "color": "emas",
+     "t": 18.28
+    }
+   ]
+  },
+  {
+   "angle": -90,
+   "lines": [
+    {
+     "text": "PALING BAIK",
+     "size": 150,
+     "color": "gelap",
+     "t": 19.18
+    },
+    {
+     "text": "ANDA BOLEH",
+     "size": 118,
+     "color": "gelap",
+     "t": 20.16
+    },
+    {
+     "text": "TUKARKAN SIMPANAN",
+     "size": 92,
+     "color": "gelap",
+     "t": 20.98
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "DALAM BENTUK",
+     "size": 118,
+     "color": "gelap",
+     "t": 21.88
+    },
+    {
+     "text": "SIMPANAN EMAS",
+     "size": 150,
+     "color": "emas",
+     "t": 22.48
+    },
+    {
+     "text": "MELALUI KAEDAH",
+     "size": 118,
+     "color": "gelap",
+     "t": 23.26
+    },
+    {
+     "text": "AKAUN EMAS GAP",
+     "size": 118,
+     "color": "gelap",
+     "t": 24.5
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "RM1,000 SEBULAN",
+     "size": 118,
+     "color": "gelap",
+     "t": 25.54
+    },
+    {
+     "text": "SEKITAR",
+     "size": 118,
+     "color": "gelap",
+     "t": 26.62
+    },
+    {
+     "text": "2 GRAM",
+     "size": 270,
+     "color": "emas",
+     "t": 27.3
+    },
+    {
+     "text": "SEBULAN",
+     "size": 118,
+     "color": "gelap",
+     "t": 27.84
+    }
+   ]
+  },
+  {
+   "angle": 90,
+   "lines": [
+    {
+     "text": "KALAU ANDA",
+     "size": 118,
+     "color": "gelap",
+     "t": 28.42
+    },
+    {
+     "text": "KONSISTEN MENABUNG",
+     "size": 92,
+     "color": "gelap",
+     "t": 28.8
+    },
+    {
+     "text": "SELAMA 1 TAHUN",
+     "size": 150,
+     "color": "emas",
+     "t": 29.72
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "clip": "coin",
+     "speed": 0.5,
+     "t": 31.25
+    },
+    {
+     "text": "SIMPANAN SEKITAR",
+     "size": 118,
+     "color": "gelap",
+     "t": 31.5
+    },
+    {
+     "text": "24 GRAM EMAS",
+     "size": 150,
+     "color": "emas",
+     "t": 32.58
+    },
+    {
+     "text": "DALAM AKAUN",
+     "size": 118,
+     "color": "gelap",
+     "t": 33.98
+    },
+    {
+     "text": "DISEMBER 2027",
+     "size": 118,
+     "color": "gelap",
+     "t": 35.24
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "JADI DENGAN",
+     "size": 118,
+     "color": "gelap",
+     "t": 37.16
+    },
+    {
+     "text": "SIMPANAN TADI",
+     "size": 118,
+     "color": "gelap",
+     "t": 37.64
+    }
+   ]
+  },
+  {
+   "angle": -90,
+   "lines": [
+    {
+     "text": "ANDA BOLEH CONVERT",
+     "size": 92,
+     "color": "gelap",
+     "t": 38.42
+    },
+    {
+     "text": "KEPADA",
+     "size": 118,
+     "color": "gelap",
+     "t": 39.0
+    },
+    {
+     "text": "5 DINAR EMAS",
+     "size": 150,
+     "color": "emas",
+     "t": 39.32
+    },
+    {
+     "text": "BERAT 21.25 GRAM",
+     "size": 118,
+     "color": "gelap",
+     "t": 41.18
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "SYILING EMAS",
+     "size": 118,
+     "color": "gelap",
+     "t": 43.24
+    },
+    {
+     "text": "KETULINAN",
+     "size": 118,
+     "color": "gelap",
+     "t": 44.2
+    },
+    {
+     "text": "999.9",
+     "size": 270,
+     "color": "emas",
+     "t": 44.9
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "SO KELEBIHAN",
+     "size": 118,
+     "color": "gelap",
+     "t": 46.74
+    },
+    {
+     "text": "KITA TUKAR",
+     "size": 118,
+     "color": "gelap",
+     "t": 47.42
+    },
+    {
+     "text": "KEPADA EMAS",
+     "size": 205,
+     "color": "emas",
+     "t": 47.84
+    }
+   ]
+  },
+  {
+   "angle": 90,
+   "lines": [
+    {
+     "text": "YANG PERTAMA",
+     "size": 118,
+     "color": "gelap",
+     "t": 48.56,
+     "shape": "tick"
+    },
+    {
+     "text": "SIMPANAN",
+     "size": 118,
+     "color": "gelap",
+     "t": 49.5
+    },
+    {
+     "text": "JANGKA MASA PANJANG",
+     "size": 92,
+     "color": "emas",
+     "t": 49.88
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "YANG KEDUA",
+     "size": 118,
+     "color": "gelap",
+     "t": 51.0,
+     "shape": "tick"
+    },
+    {
+     "text": "SIMPANAN",
+     "size": 118,
+     "color": "gelap",
+     "t": 52.48
+    },
+    {
+     "text": "TAK MUDAH BOCOR",
+     "size": 118,
+     "color": "emas",
+     "t": 52.98
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "YANG KETIGA",
+     "size": 118,
+     "color": "gelap",
+     "t": 54.04,
+     "shape": "tick"
+    },
+    {
+     "text": "LEBIH KALIS INFLASI",
+     "size": 92,
+     "color": "emas",
+     "t": 55.28
+    },
+    {
+     "text": "DAN KEJATUHAN",
+     "size": 118,
+     "color": "gelap",
+     "t": 56.54
+    },
+    {
+     "text": "NILAI MATA WANG",
+     "size": 118,
+     "color": "gelap",
+     "t": 57.1
+    }
+   ]
+  },
+  {
+   "angle": -90,
+   "lines": [
+    {
+     "text": "JADI BAGI ANDA",
+     "size": 118,
+     "color": "gelap",
+     "t": 60.12
+    },
+    {
+     "text": "DAH ADA",
+     "size": 118,
+     "color": "gelap",
+     "t": 61.34
+    },
+    {
+     "text": "DANA KECEMASAN",
+     "size": 150,
+     "color": "emas",
+     "t": 61.76
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "DALAM BENTUK",
+     "size": 118,
+     "color": "gelap",
+     "t": 62.62
+    },
+    {
+     "text": "SIMPANAN DUIT",
+     "size": 118,
+     "color": "gelap",
+     "t": 63.0
+    },
+    {
+     "text": "DAH PUN BERJAYA",
+     "size": 118,
+     "color": "gelap",
+     "t": 63.68
+    },
+    {
+     "text": "SIMPAN DUIT",
+     "size": 150,
+     "color": "gelap",
+     "t": 64.46
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "NEXT",
+     "size": 118,
+     "color": "gelap",
+     "t": 65.22
+    },
+    {
+     "text": "FOKUS PULA",
+     "size": 118,
+     "color": "gelap",
+     "t": 65.78
+    },
+    {
+     "text": "JANGKA MASA",
+     "size": 150,
+     "color": "emas",
+     "t": 67.2
+    },
+    {
+     "text": "YANG PANJANG",
+     "size": 118,
+     "color": "emas",
+     "t": 67.7
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "clip": "dinar",
+     "speed": 0.5,
+     "t": 68.43
+    },
+    {
+     "text": "TUKAR SIMPANAN",
+     "size": 118,
+     "color": "gelap",
+     "t": 68.68
+    },
+    {
+     "text": "DALAM BENTUK",
+     "size": 118,
+     "color": "gelap",
+     "t": 69.36
+    },
+    {
+     "text": "SIMPANAN EMAS",
+     "size": 150,
+     "color": "emas",
+     "t": 69.82
+    }
+   ]
+  },
+  {
+   "angle": 90,
+   "lines": [
+    {
+     "text": "SUPAYA SIMPANAN",
+     "size": 118,
+     "color": "gelap",
+     "t": 70.7
+    },
+    {
+     "text": "LEBIH",
+     "size": 118,
+     "color": "gelap",
+     "t": 72.12
+    },
+    {
+     "text": "BERTAHAN LAMA",
+     "size": 150,
+     "color": "emas",
+     "t": 72.54
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "BAGI YANG BERMINAT",
+     "size": 92,
+     "color": "gelap",
+     "t": 73.46
+    },
+    {
+     "text": "MULAKAN",
+     "size": 118,
+     "color": "gelap",
+     "t": 74.32
+    },
+    {
+     "text": "SIMPANAN EMAS",
+     "size": 150,
+     "color": "emas",
+     "t": 74.58
+    },
+    {
+     "text": "YANG PERTAMA",
+     "size": 118,
+     "color": "gelap",
+     "t": 75.12
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "BOLEH TENGOK VIDEO",
+     "size": 92,
+     "color": "gelap",
+     "t": 75.78
+    },
+    {
+     "text": "ATAUPUN ISI",
+     "size": 118,
+     "color": "gelap",
+     "t": 76.82
+    },
+    {
+     "text": "BEG BIRU",
+     "size": 205,
+     "color": "emas",
+     "t": 77.86
+    },
+    {
+     "text": "UNTUK SAYA GUIDE",
+     "size": 92,
+     "color": "gelap",
+     "t": 78.28
+    }
+   ]
+  },
+  {
+   "angle": -90,
+   "lines": [
+    {
+     "clip": "coin",
+     "speed": 0.5,
+     "t": 79.39
+    },
+    {
+     "text": "MEMBINA SIMPANAN",
+     "size": 118,
+     "color": "gelap",
+     "t": 79.64
+    },
+    {
+     "text": "JANGKA MASA PANJANG",
+     "size": 92,
+     "color": "gelap",
+     "t": 81.5
+    },
+    {
+     "text": "SIMPANAN EMAS",
+     "size": 150,
+     "color": "emas",
+     "t": 83.48
+    }
+   ]
+  }
+ ],
+ "header": [
+  "MENABUNG RM1,000 SEBULAN?",
+  "TARGET 5 DINAR EMAS"
+ ],
+ "end": 85.0
+}

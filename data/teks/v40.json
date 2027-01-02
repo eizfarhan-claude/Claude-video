@@ -1,0 +1,580 @@
+{
+ "watermark": "Izzat Farhan | Public Gold",
+ "bg": "putih",
+ "blocks": [
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "DAH PLAN UNTUK",
+     "size": 118,
+     "color": "gelap",
+     "t": -0.1
+    },
+    {
+     "text": "PERGI UMRAH",
+     "size": 205,
+     "color": "emas",
+     "t": 0.68
+    },
+    {
+     "text": "LAGI 2 TAHUN?",
+     "size": 150,
+     "color": "gelap",
+     "t": 1.26
+    }
+   ]
+  },
+  {
+   "angle": -90,
+   "lines": [
+    {
+     "text": "INILAH ITEM",
+     "size": 118,
+     "color": "gelap",
+     "t": 2.1
+    },
+    {
+     "text": "TABUNGAN",
+     "size": 150,
+     "color": "gelap",
+     "t": 3.02
+    },
+    {
+     "text": "YANG TERBAIK",
+     "size": 205,
+     "color": "emas",
+     "t": 3.78
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "YANG ANDA BOLEH",
+     "size": 118,
+     "color": "gelap",
+     "t": 4.38
+    },
+    {
+     "text": "GUNAKAN UNTUK",
+     "size": 118,
+     "color": "gelap",
+     "t": 5.12
+    },
+    {
+     "text": "CAPAI MATLAMAT",
+     "size": 118,
+     "color": "gelap",
+     "t": 6.14
+    },
+    {
+     "text": "UMRAH",
+     "size": 205,
+     "color": "emas",
+     "t": 7.24
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "clip": "dinar",
+     "speed": 0.5,
+     "t": 9.19
+    },
+    {
+     "text": "1 DINAR EMAS",
+     "size": 150,
+     "color": "emas",
+     "t": 9.44,
+     "shape": "bulat"
+    },
+    {
+     "text": "DIKUMPUL SEBANYAK",
+     "size": 92,
+     "color": "gelap",
+     "t": 11.52
+    },
+    {
+     "text": "5 KEPING",
+     "size": 205,
+     "color": "emas",
+     "t": 12.78
+    }
+   ]
+  },
+  {
+   "angle": 90,
+   "lines": [
+    {
+     "text": "KHAS UNTUK",
+     "size": 118,
+     "color": "gelap",
+     "t": 13.6
+    },
+    {
+     "text": "DANA UMRAH",
+     "size": 205,
+     "color": "emas",
+     "t": 14.38
+    },
+    {
+     "text": "UNTUK SEORANG",
+     "size": 118,
+     "color": "gelap",
+     "t": 15.32
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "SATU DINAR EMAS INI",
+     "size": 92,
+     "color": "gelap",
+     "t": 16.44
+    },
+    {
+     "text": "SYILING EMAS",
+     "size": 118,
+     "color": "gelap",
+     "t": 17.92
+    },
+    {
+     "text": "4.25 GRAM",
+     "size": 205,
+     "color": "emas",
+     "t": 19.38
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "HARGA HARI INI",
+     "size": 118,
+     "color": "gelap",
+     "t": 21.25
+    },
+    {
+     "text": "SEKITAR",
+     "size": 118,
+     "color": "gelap",
+     "t": 22.07
+    },
+    {
+     "text": "RM2,300",
+     "size": 270,
+     "color": "emas",
+     "t": 22.59
+    }
+   ]
+  },
+  {
+   "angle": -90,
+   "lines": [
+    {
+     "text": "JADI BAGI ANDA",
+     "size": 118,
+     "color": "gelap",
+     "t": 23.83
+    },
+    {
+     "text": "NAK PERGI UMRAH",
+     "size": 118,
+     "color": "gelap",
+     "t": 25.63
+    },
+    {
+     "text": "5 KEPING",
+     "size": 205,
+     "color": "emas",
+     "t": 26.41
+    },
+    {
+     "text": "1 DINAR",
+     "size": 150,
+     "color": "gelap",
+     "t": 27.27
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "DAH LEBIH",
+     "size": 118,
+     "color": "gelap",
+     "t": 27.99
+    },
+    {
+     "text": "DARIPADA CUKUP",
+     "size": 150,
+     "color": "emas",
+     "t": 28.43
+    },
+    {
+     "text": "UNTUK KOS",
+     "size": 118,
+     "color": "gelap",
+     "t": 29.19
+    },
+    {
+     "text": "DANA UMRAH",
+     "size": 118,
+     "color": "gelap",
+     "t": 29.77
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "clip": "coin",
+     "speed": 0.5,
+     "t": 31.88
+    },
+    {
+     "text": "DAH ADA BAJET",
+     "size": 118,
+     "color": "gelap",
+     "t": 32.13
+    },
+    {
+     "text": "SEKITAR RM2,300",
+     "size": 150,
+     "color": "emas",
+     "t": 32.69
+    }
+   ]
+  },
+  {
+   "angle": 90,
+   "lines": [
+    {
+     "text": "DAH PUN BOLEH MILIKI",
+     "size": 92,
+     "color": "gelap",
+     "t": 34.11
+    },
+    {
+     "text": "1 DINAR EMAS",
+     "size": 150,
+     "color": "emas",
+     "t": 35.17
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "DAN ULANG",
+     "size": 118,
+     "color": "gelap",
+     "t": 36.45
+    },
+    {
+     "text": "LANGKAH YANG SAMA",
+     "size": 118,
+     "color": "gelap",
+     "t": 37.65
+    },
+    {
+     "text": "5 KALI",
+     "size": 270,
+     "color": "emas",
+     "t": 39.03
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "SAMPAI CUKUP",
+     "size": 118,
+     "color": "gelap",
+     "t": 39.55
+    },
+    {
+     "text": "5 DINAR",
+     "size": 205,
+     "color": "emas",
+     "t": 40.75
+    },
+    {
+     "text": "UNTUK DANA UMRAH",
+     "size": 118,
+     "color": "gelap",
+     "t": 41.39
+    }
+   ]
+  },
+  {
+   "angle": -90,
+   "lines": [
+    {
+     "text": "YANG KEDUA",
+     "size": 118,
+     "color": "gelap",
+     "t": 43.05,
+     "shape": "tick"
+    },
+    {
+     "text": "PALING MUDAH",
+     "size": 118,
+     "color": "gelap",
+     "t": 43.83
+    },
+    {
+     "text": "MENABUNG",
+     "size": 205,
+     "color": "emas",
+     "t": 44.63
+    },
+    {
+     "text": "DALAM AKAUN EMAS GAP",
+     "size": 92,
+     "color": "gelap",
+     "t": 45.21
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "1 GRAM",
+     "size": 270,
+     "color": "emas",
+     "t": 46.23
+    },
+    {
+     "text": "1 BULAN",
+     "size": 205,
+     "color": "gelap",
+     "t": 46.97
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "KONSISTEN",
+     "size": 118,
+     "color": "gelap",
+     "t": 47.89
+    },
+    {
+     "text": "SELAMA",
+     "size": 118,
+     "color": "gelap",
+     "t": 48.41
+    },
+    {
+     "text": "2 TAHUN",
+     "size": 270,
+     "color": "emas",
+     "t": 48.83
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "clip": "dinar",
+     "speed": 0.5,
+     "t": 49.66
+    },
+    {
+     "text": "ANDA AKAN ADA",
+     "size": 118,
+     "color": "gelap",
+     "t": 49.91
+    },
+    {
+     "text": "SIMPANAN SEKITAR",
+     "size": 118,
+     "color": "gelap",
+     "t": 50.61
+    },
+    {
+     "text": "24 GRAM",
+     "size": 205,
+     "color": "emas",
+     "t": 51.87
+    }
+   ]
+  },
+  {
+   "angle": 90,
+   "lines": [
+    {
+     "text": "DAH PUN LEBIH",
+     "size": 118,
+     "color": "gelap",
+     "t": 53.41
+    },
+    {
+     "text": "DARIPADA",
+     "size": 118,
+     "color": "gelap",
+     "t": 54.19
+    },
+    {
+     "text": "5 DINAR EMAS",
+     "size": 150,
+     "color": "emas",
+     "t": 54.89
+    },
+    {
+     "text": "TARGET DANA UMRAH",
+     "size": 92,
+     "color": "gelap",
+     "t": 55.97
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "BOLEH JUAL TERUS",
+     "size": 118,
+     "color": "gelap",
+     "t": 57.43
+    },
+    {
+     "text": "DARIPADA AKAUN",
+     "size": 118,
+     "color": "gelap",
+     "t": 58.41
+    },
+    {
+     "text": "EMAS GAP",
+     "size": 205,
+     "color": "emas",
+     "t": 59.15
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "DAN CONVERT",
+     "size": 118,
+     "color": "gelap",
+     "t": 59.67
+    },
+    {
+     "text": "UNTUK CAPAI",
+     "size": 118,
+     "color": "gelap",
+     "t": 60.52
+    },
+    {
+     "text": "MATLAMAT UMRAH",
+     "size": 150,
+     "color": "emas",
+     "t": 61.24
+    }
+   ]
+  },
+  {
+   "angle": -90,
+   "lines": [
+    {
+     "text": "NAK SAYA BANTU",
+     "size": 118,
+     "color": "gelap",
+     "t": 63.38
+    },
+    {
+     "text": "MULAKAN SIMPANAN",
+     "size": 118,
+     "color": "emas",
+     "t": 64.44
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "clip": "coin",
+     "speed": 0.5,
+     "t": 65.57
+    },
+    {
+     "text": "DAN MILIKI",
+     "size": 118,
+     "color": "gelap",
+     "t": 65.82
+    },
+    {
+     "text": "5 DINAR EMAS",
+     "size": 150,
+     "color": "emas",
+     "t": 66.3
+    },
+    {
+     "text": "UNTUK DANA UMRAH",
+     "size": 118,
+     "color": "gelap",
+     "t": 67.32
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "BOLEH TENGOK VIDEO",
+     "size": 92,
+     "color": "gelap",
+     "t": 68.14
+    },
+    {
+     "text": "ATAUPUN ISI",
+     "size": 118,
+     "color": "gelap",
+     "t": 69.04
+    },
+    {
+     "text": "BEG BIRU",
+     "size": 205,
+     "color": "emas",
+     "t": 70.06
+    },
+    {
+     "text": "UNTUK SAYA GUIDE",
+     "size": 118,
+     "color": "gelap",
+     "t": 70.48
+    },
+    {
+     "text": "STEP BY STEP",
+     "size": 118,
+     "color": "gelap",
+     "t": 71.1
+    }
+   ]
+  }
+ ],
+ "header": [
+  "UMRAH LAGI 2 TAHUN?",
+  "KUMPUL 5 KEPING 1 DINAR"
+ ],
+ "end": 72.7
+}

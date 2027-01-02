@@ -1,0 +1,743 @@
+{
+ "watermark": "Izzat Farhan | Public Gold",
+ "bg": "putih",
+ "blocks": [
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "SUKA BENTUK",
+     "size": 118,
+     "color": "gelap",
+     "t": -0.1
+    },
+    {
+     "text": "PETAK",
+     "size": 205,
+     "color": "merah",
+     "t": 0.58,
+     "shape": "petak"
+    },
+    {
+     "text": "ATAUPUN BULAT?",
+     "size": 118,
+     "color": "emas",
+     "t": 1.0,
+     "shape": "bulat"
+    }
+   ]
+  },
+  {
+   "angle": -90,
+   "lines": [
+    {
+     "text": "INILAH SOALAN",
+     "size": 118,
+     "color": "gelap",
+     "t": 1.92
+    },
+    {
+     "text": "YANG SAYA",
+     "size": 118,
+     "color": "gelap",
+     "t": 2.72
+    },
+    {
+     "text": "SELALU TANYA",
+     "size": 150,
+     "color": "emas",
+     "t": 3.12
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "BAGI SIAPA YANG",
+     "size": 118,
+     "color": "gelap",
+     "t": 3.8
+    },
+    {
+     "text": "MASIH KELIRU",
+     "size": 150,
+     "color": "gelap",
+     "t": 4.82
+    },
+    {
+     "text": "NAK KELUARKAN EMAS",
+     "size": 92,
+     "color": "gelap",
+     "t": 5.86
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "DALAM BENTUK",
+     "size": 118,
+     "color": "gelap",
+     "t": 7.3
+    },
+    {
+     "text": "GOLD BAR",
+     "size": 205,
+     "color": "emas",
+     "t": 8.14,
+     "shape": "petak"
+    },
+    {
+     "text": "ATAUPUN",
+     "size": 92,
+     "color": "gelap",
+     "t": 8.52
+    },
+    {
+     "text": "DINAR EMAS",
+     "size": 150,
+     "color": "emas",
+     "t": 9.08,
+     "shape": "bulat"
+    }
+   ]
+  },
+  {
+   "angle": 90,
+   "lines": [
+    {
+     "text": "SEBENARNYA",
+     "size": 118,
+     "color": "gelap",
+     "t": 9.9
+    },
+    {
+     "text": "BEZA ANTARA",
+     "size": 118,
+     "color": "gelap",
+     "t": 10.36
+    },
+    {
+     "text": "GOLD BAR",
+     "size": 150,
+     "color": "emas",
+     "t": 11.1
+    },
+    {
+     "text": "DAN DINAR EMAS INI",
+     "size": 92,
+     "color": "gelap",
+     "t": 11.46
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "HANYA PADA",
+     "size": 118,
+     "color": "gelap",
+     "t": 12.32
+    },
+    {
+     "text": "BENTUK SAHAJA",
+     "size": 150,
+     "color": "emas",
+     "t": 12.94
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "clip": "dinar",
+     "speed": 0.5,
+     "t": 13.77
+    },
+    {
+     "text": "YANG LAIN",
+     "size": 118,
+     "color": "gelap",
+     "t": 14.02
+    },
+    {
+     "text": "SEMUA SAMA",
+     "size": 150,
+     "color": "emas",
+     "t": 14.82
+    },
+    {
+     "text": "HARGA PER GRAM",
+     "size": 118,
+     "color": "gelap",
+     "t": 16.32,
+     "shape": "tick"
+    }
+   ]
+  },
+  {
+   "angle": -90,
+   "lines": [
+    {
+     "text": "TERMASUKLAH SPREAD",
+     "size": 92,
+     "color": "gelap",
+     "t": 17.54,
+     "shape": "tick"
+    },
+    {
+     "text": "DAN JUGA",
+     "size": 118,
+     "color": "gelap",
+     "t": 18.34
+    },
+    {
+     "text": "KEUNTUNGAN",
+     "size": 150,
+     "color": "emas",
+     "t": 18.94
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "JADI SELALU",
+     "size": 118,
+     "color": "gelap",
+     "t": 20.72
+    },
+    {
+     "text": "SAYA ULANG",
+     "size": 118,
+     "color": "gelap",
+     "t": 21.38
+    },
+    {
+     "text": "SOALAN INI",
+     "size": 150,
+     "color": "gelap",
+     "t": 21.94
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "ANDA SUKA",
+     "size": 118,
+     "color": "gelap",
+     "t": 22.5
+    },
+    {
+     "text": "YANG BULAT",
+     "size": 150,
+     "color": "emas",
+     "t": 23.02,
+     "shape": "bulat"
+    },
+    {
+     "text": "ATAUPUN",
+     "size": 92,
+     "color": "gelap",
+     "t": 23.68
+    },
+    {
+     "text": "YANG PETAK?",
+     "size": 150,
+     "color": "merah",
+     "t": 24.02,
+     "shape": "petak"
+    }
+   ]
+  },
+  {
+   "angle": 90,
+   "lines": [
+    {
+     "text": "KALAU SUKA BULAT",
+     "size": 118,
+     "color": "gelap",
+     "t": 24.54
+    },
+    {
+     "text": "TAK PAYAH",
+     "size": 118,
+     "color": "gelap",
+     "t": 25.54
+    },
+    {
+     "text": "FIKIR PANJANG",
+     "size": 118,
+     "color": "gelap",
+     "t": 26.0
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "clip": "coin",
+     "speed": 0.5,
+     "t": 26.43
+    },
+    {
+     "text": "TERUS KELUARKAN",
+     "size": 118,
+     "color": "gelap",
+     "t": 26.68
+    },
+    {
+     "text": "DINAR EMAS",
+     "size": 150,
+     "color": "emas",
+     "t": 27.6
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "KALAU ANDA SUKA",
+     "size": 118,
+     "color": "gelap",
+     "t": 28.42
+    },
+    {
+     "text": "YANG PETAK",
+     "size": 150,
+     "color": "merah",
+     "t": 29.14,
+     "shape": "petak"
+    },
+    {
+     "text": "TAK PERLU",
+     "size": 118,
+     "color": "gelap",
+     "t": 29.86
+    },
+    {
+     "text": "FIKIR PANJANG",
+     "size": 118,
+     "color": "gelap",
+     "t": 30.36
+    }
+   ]
+  },
+  {
+   "angle": -90,
+   "lines": [
+    {
+     "clip": "bars",
+     "speed": 0.5,
+     "t": 31.13
+    },
+    {
+     "text": "BOLEH KELUARKAN",
+     "size": 118,
+     "color": "gelap",
+     "t": 31.38
+    },
+    {
+     "text": "GOLD BAR INI",
+     "size": 150,
+     "color": "emas",
+     "t": 32.1
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "CUMA YANG LEBIH",
+     "size": 118,
+     "color": "gelap",
+     "t": 33.04
+    },
+    {
+     "text": "PENTING ADALAH",
+     "size": 118,
+     "color": "gelap",
+     "t": 33.84
+    },
+    {
+     "text": "BERAPA GRAM",
+     "size": 205,
+     "color": "emas",
+     "t": 34.42
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "EMAS YANG ANDA",
+     "size": 118,
+     "color": "gelap",
+     "t": 35.18
+    },
+    {
+     "text": "DAH SIMPAN",
+     "size": 118,
+     "color": "gelap",
+     "t": 36.22
+    },
+    {
+     "text": "DALAM AKAUN GAP",
+     "size": 118,
+     "color": "emas",
+     "t": 36.86
+    }
+   ]
+  },
+  {
+   "angle": 90,
+   "lines": [
+    {
+     "text": "KALAU ANDA ADA",
+     "size": 118,
+     "color": "gelap",
+     "t": 37.9
+    },
+    {
+     "text": "BANYAK GRAM",
+     "size": 205,
+     "color": "emas",
+     "t": 39.02
+    },
+    {
+     "text": "DALAM AKAUN GAP",
+     "size": 118,
+     "color": "gelap",
+     "t": 39.56
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "ANDA ADA",
+     "size": 118,
+     "color": "gelap",
+     "t": 40.8
+    },
+    {
+     "text": "LEBIH BANYAK",
+     "size": 118,
+     "color": "gelap",
+     "t": 41.22
+    },
+    {
+     "text": "PILIHAN",
+     "size": 205,
+     "color": "emas",
+     "t": 41.7
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "GOLD BAR",
+     "size": 150,
+     "color": "emas",
+     "t": 42.8,
+     "shape": "petak"
+    },
+    {
+     "text": "ATAUPUN DINAR",
+     "size": 118,
+     "color": "gelap",
+     "t": 43.2,
+     "shape": "bulat"
+    },
+    {
+     "text": "ATAUPUN",
+     "size": 92,
+     "color": "gelap",
+     "t": 44.1
+    },
+    {
+     "text": "KEDUA-DUANYA",
+     "size": 118,
+     "color": "gelap",
+     "t": 44.84
+    }
+   ]
+  },
+  {
+   "angle": -90,
+   "lines": [
+    {
+     "text": "JADI KEUTAMAAN KITA",
+     "size": 92,
+     "color": "gelap",
+     "t": 45.86
+    },
+    {
+     "text": "MENABUNG DULU",
+     "size": 150,
+     "color": "emas",
+     "t": 47.26
+    },
+    {
+     "text": "DALAM AKAUN GAP",
+     "size": 118,
+     "color": "gelap",
+     "t": 48.06
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "NANTI BUAT",
+     "size": 118,
+     "color": "gelap",
+     "t": 48.98
+    },
+    {
+     "text": "DECISION",
+     "size": 205,
+     "color": "emas",
+     "t": 49.5
+    },
+    {
+     "text": "KEMUDIAN",
+     "size": 118,
+     "color": "gelap",
+     "t": 49.84
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "GOLD BAR",
+     "size": 118,
+     "color": "gelap",
+     "t": 52.48,
+     "shape": "petak"
+    },
+    {
+     "text": "ATAUPUN DINAR",
+     "size": 118,
+     "color": "gelap",
+     "t": 52.84,
+     "shape": "bulat"
+    }
+   ]
+  },
+  {
+   "angle": 90,
+   "lines": [
+    {
+     "text": "KALAU CONTOH",
+     "size": 118,
+     "color": "gelap",
+     "t": 53.66
+    },
+    {
+     "text": "KITA NAK JADIKAN",
+     "size": 118,
+     "color": "gelap",
+     "t": 54.24
+    },
+    {
+     "text": "EMAS KAHWIN",
+     "size": 205,
+     "color": "emas",
+     "t": 55.04
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "MAJORITI",
+     "size": 118,
+     "color": "gelap",
+     "t": 55.86
+    },
+    {
+     "text": "PENYIMPAN EMAS",
+     "size": 118,
+     "color": "gelap",
+     "t": 57.1
+    },
+    {
+     "text": "LEBIH SUKA",
+     "size": 118,
+     "color": "gelap",
+     "t": 57.72
+    },
+    {
+     "text": "KELUARKAN DINAR",
+     "size": 118,
+     "color": "emas",
+     "t": 58.18
+    }
+   ]
+  },
+  {
+   "angle": -90,
+   "lines": [
+    {
+     "text": "BILA DAH",
+     "size": 118,
+     "color": "gelap",
+     "t": 60.52
+    },
+    {
+     "text": "CUKUP GRAM",
+     "size": 205,
+     "color": "emas",
+     "t": 60.92
+    },
+    {
+     "text": "DAH PLAN",
+     "size": 118,
+     "color": "gelap",
+     "t": 61.38
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "clip": "dinar",
+     "speed": 0.5,
+     "t": 61.93
+    },
+    {
+     "text": "EMAS KAHWIN",
+     "size": 118,
+     "color": "gelap",
+     "t": 62.18
+    },
+    {
+     "text": "TERUS KELUARKAN",
+     "size": 118,
+     "color": "gelap",
+     "t": 63.26
+    },
+    {
+     "text": "DINAR SEPERTI INI",
+     "size": 118,
+     "color": "emas",
+     "t": 64.12
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "JADI BAGI ANDA",
+     "size": 118,
+     "color": "gelap",
+     "t": 65.06
+    },
+    {
+     "text": "MASIH LAGI",
+     "size": 118,
+     "color": "gelap",
+     "t": 66.08
+    },
+    {
+     "text": "KOSONG GRAM",
+     "size": 150,
+     "color": "gelap",
+     "t": 66.5
+    },
+    {
+     "text": "DALAM AKAUN GAP",
+     "size": 118,
+     "color": "gelap",
+     "t": 67.08
+    }
+   ]
+  },
+  {
+   "angle": 90,
+   "lines": [
+    {
+     "text": "ISI DULU",
+     "size": 205,
+     "color": "emas",
+     "t": 68.32
+    },
+    {
+     "text": "GRAM DALAM",
+     "size": 118,
+     "color": "gelap",
+     "t": 68.7
+    },
+    {
+     "text": "AKAUN GAP",
+     "size": 118,
+     "color": "gelap",
+     "t": 69.14
+    }
+   ]
+  },
+  {
+   "angle": 0,
+   "lines": [
+    {
+     "text": "LEPAS TU BARU",
+     "size": 118,
+     "color": "gelap",
+     "t": 69.82
+    },
+    {
+     "text": "DECIDE",
+     "size": 205,
+     "color": "gelap",
+     "t": 70.68
+    },
+    {
+     "text": "GOLD BAR",
+     "size": 150,
+     "color": "emas",
+     "t": 71.64,
+     "shape": "petak"
+    },
+    {
+     "text": "ATAUPUN",
+     "size": 92,
+     "color": "gelap",
+     "t": 72.06
+    },
+    {
+     "text": "DINAR EMAS",
+     "size": 118,
+     "color": "emas",
+     "t": 72.8,
+     "shape": "bulat"
+    }
+   ]
+  }
+ ],
+ "header": [
+  "SUKA PETAK ATAU BULAT?",
+  "GOLD BAR VS DINAR EMAS"
+ ],
+ "end": 73.7
+}
