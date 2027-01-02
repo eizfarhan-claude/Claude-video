@@ -6,7 +6,8 @@
    "angle": 0,
    "lines": [
     {
-     "anim": "timbun",
+     "clip": "dinar",
+     "speed": 0.5,
      "t": -0.29
     },
     {
@@ -74,7 +75,8 @@
    "angle": 90,
    "lines": [
     {
-     "anim": "akaun",
+     "clip": "coin",
+     "speed": 0.5,
      "t": 6.11
     },
     {
@@ -123,10 +125,6 @@
   {
    "angle": 0,
    "lines": [
-    {
-     "anim": "mentol",
-     "t": 9.83
-    },
     {
      "text": "AMBIL KESEMPATAN",
      "size": 150,
@@ -216,10 +214,6 @@
    "angle": 0,
    "lines": [
     {
-     "anim": "soalan",
-     "t": 18.65
-    },
-    {
      "text": "JADI BAGI ANDA",
      "size": 118,
      "color": "gelap",
@@ -283,7 +277,8 @@
    "angle": 0,
    "lines": [
     {
-     "anim": "mentol",
+     "clip": "dinar",
+     "speed": 0.5,
      "t": 25.71
     },
     {
@@ -357,10 +352,6 @@
    "angle": 0,
    "lines": [
     {
-     "anim": "akaun",
-     "t": 32.85
-    },
-    {
      "text": "YANG KEDUA",
      "size": 118,
      "color": "gelap",
@@ -402,7 +393,8 @@
    "angle": 0,
    "lines": [
     {
-     "anim": "timbun",
+     "clip": "coin",
+     "speed": 0.5,
      "t": 36.71
     },
     {
@@ -569,7 +561,8 @@
    "angle": 0,
    "lines": [
     {
-     "anim": "cincin",
+     "clip": "dinar",
+     "speed": 0.5,
      "t": 53.55
     },
     {
@@ -630,10 +623,6 @@
   {
    "angle": 0,
    "lines": [
-    {
-     "anim": "kaabah",
-     "t": 59.83
-    },
     {
      "text": "NAK PERGI UMRAH?",
      "size": 118,
@@ -726,10 +715,6 @@
   {
    "angle": 0,
    "lines": [
-    {
-     "anim": "akaun",
-     "t": 68.89
-    },
     {
      "text": "ATAUPUN ISI",
      "size": 118,

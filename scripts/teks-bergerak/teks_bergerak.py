@@ -25,7 +25,9 @@ def _l(l):
     q=(l['text'],l['size'],COL[l.get('color','gelap')],l['t']); return q+((SH[l['shape']],) if l.get('shape') else ())
 B=[(b.get('angle',0),[_l(l) for l in b['lines']]) for b in SPEC['blocks']]
 PUTIH=SPEC.get('bg','putih')!='krim'; BGF=WD+('/bg_putih.png' if PUTIH else '/bg.png')  # lalai putih bersih; "bg": "krim" -> kertas renyuk krim lama
+ANIMASI=SPEC.get('gaya')=='animasi'  # lalai = gaya skill asal (teks + klip emas) atas putih kosong; "animasi" = huruf melantun, percikan, habuk emas
 def bg():
+    if PUTIH and not ANIMASI: return np.full((WS,WS,3),255,np.uint8)
     if os.path.exists(BGF): return cv2.imread(BGF)[:,:,::-1].copy()
     r=np.random.default_rng(4); n=WS//2; y,x=np.mgrid[0:n,0:n].astype(np.float32)
     def noise(c,a): return cv2.resize(r.normal(size=(c,c)).astype(np.float32),(n,n),interpolation=cv2.INTER_CUBIC)*a
@@ -82,7 +84,7 @@ for bi,(ang,ls) in enumerate(B):
             m,ss,p=spr(what,s); w=(m.shape[1]-2*p)/ss; h=(m.shape[0]-2*p)/ss
         sb=(h*1.12 if sh else 0); x=(0 if i%2==0 else 12)
         pre=sb+30 if sh=='tk' else 0; tw=w+(sb+34 if sh else 0)
-        L=huruf(what,s,ss,p) if m is not None and c==G else None
+        L=huruf(what,s,ss,p) if ANIMASI and m is not None and c==G else None
         it.append(dict(L=L,s=s,m=m,what=what,ss=ss,p=p,w=w,h=h,x=x+pre,x0=x,tw=tw,y=ys,c=c,t=tm,sh=sh,sb=sb)); ys+=h+(40 if m is not None else 46)
     ik=WIDE and len(it)>1 and it[0]['m'] is None
     if ik:  # 16:9: ikon/klip di kiri, teks di kanan
@@ -166,7 +168,7 @@ def header(im,t):  # melantun masuk pada saat 0, kemudian kilauan melintas setia
 def draw(t):
     M=M2(cam(t)); im=cv2.warpAffine(BG,M,(W,H),flags=cv2.INTER_LINEAR,borderMode=cv2.BORDER_REFLECT)
     cur=max([k['b'] for k in ITEMS if k['t']<=t+.3] or [0])
-    debu(im,t,M)
+    if ANIMASI: debu(im,t,M)
     for k in ITEMS:
         u=t-k['t']
         if u<0 or k['b']<cur-1: continue

@@ -1,8 +1,8 @@
 /* v11+ additions: more motion-graphic cards. Same rules as kit.tsx: top band (above head) or bottom band (chest), never the face. */
 import React from 'react';
-import {AbsoluteFill, Easing, Img, interpolate, OffthreadVideo, Sequence, staticFile, useCurrentFrame} from 'remotion';
+import {AbsoluteFill, Easing, Freeze, Img, interpolate, OffthreadVideo, Sequence, staticFile, useCurrentFrame} from 'remotion';
 import {sec} from './timeline';
-import {FONT, FONT2, GOLD_SOLID, GREEN} from './theme';
+import {FONT, FONT2, GOLD, GOLD_SOLID, GREEN} from './theme';
 import {Card, GoldText, Label, Shine, TopBand, useEnvelope, usePop} from './ui';
 import {popStyle} from './kit';
 
@@ -244,6 +244,44 @@ const BrollInner: React.FC<{src: string; dur: number; srcStart: number}> = ({src
         <OffthreadVideo src={staticFile(src)} startFrom={sec(srcStart)} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} />
       </AbsoluteFill>
       <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(0,0,0,0.45) 0%, rgba(0,0,0,0) 30%, rgba(0,0,0,0) 65%, rgba(0,0,0,0.5) 100%)'}} />
+    </AbsoluteFill>
+  );
+};
+
+/** Silent closing animation: question slams in, then a comment box types the word to comment. Background = frozen, blurred last frame */
+export const EndAsk: React.FC<{ask: string; gold: string; type: string; src: string; at: number}> = ({ask, gold, type, src, at}) => {
+  const f = useCurrentFrame();
+  const c = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
+  const k = interpolate(f, [0, 8], [0, 1], {...c, easing: Easing.out(Easing.cubic)});
+  const slam = (t: number): React.CSSProperties => {
+    const p = interpolate(f, [t, t + 9], [0, 1], {...c, easing: Easing.out(Easing.cubic)});
+    return {opacity: Math.min(1, p * 1.6), transform: `scale(${1 + 0.8 * (1 - p)})`, filter: p < 0.98 ? `blur(${14 * (1 - p)}px)` : undefined};
+  };
+  const box = interpolate(f, [26, 36], [0, 1], {...c, easing: Easing.out(Easing.back(1.7))});
+  const n = Math.floor(interpolate(f, [38, 38 + type.length * 3], [0, type.length], c));
+  const done = f > 40 + type.length * 3, pulse = done ? 1 + 0.035 * Math.sin((f - 40) / 3.2) : 1;
+  const size = (t: string, max: number) => Math.min(max, Math.floor(840 / (t.length * 0.69)));
+  const bounce = 12 * Math.abs(Math.sin(f / 6));
+  return (
+    <AbsoluteFill>
+      {/* opaque from the first frame: the frames after the last cut are not matted in the studio plate */}
+      <AbsoluteFill style={{filter: `blur(${22 * k}px) brightness(${1 - 0.58 * k})`, transform: `scale(${1.03 + 0.09 * k})`}}>
+        <Freeze frame={0}><OffthreadVideo muted src={staticFile(src)} startFrom={at} style={{width: '100%', height: '100%', objectFit: 'cover'}} /></Freeze>
+      </AbsoluteFill>
+      <AbsoluteFill style={{opacity: k, background: 'radial-gradient(circle at 50% 42%, rgba(247,215,116,0.20), rgba(0,0,0,0.25) 60%)'}} />
+      <div style={{position: 'absolute', left: 90, width: 900, top: 560, display: 'flex', flexDirection: 'column', alignItems: 'center', fontFamily: FONT, fontWeight: 900, color: 'white', textAlign: 'center'}}>
+        <div style={{fontSize: size(ask, 84), lineHeight: 1.1, whiteSpace: 'nowrap', textShadow: '0 6px 24px rgba(0,0,0,0.8)', ...slam(3)}}>{ask}</div>
+        <div style={slam(11)}>
+          <div style={{fontSize: size(gold, 146), lineHeight: 1.12, whiteSpace: 'nowrap', backgroundImage: GOLD, WebkitBackgroundClip: 'text', backgroundClip: 'text', color: 'transparent', filter: 'drop-shadow(0 4px 0 rgba(70,42,0,0.95)) drop-shadow(0 10px 22px rgba(0,0,0,0.8))'}}>{gold}</div>
+        </div>
+        <div style={{opacity: Math.min(1, Math.max(0, box)), transform: `scale(${0.6 + 0.4 * box})`, marginTop: 64, display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
+          <div style={{fontSize: 46, letterSpacing: 3, marginBottom: 18}}>KOMEN</div>
+          <div style={{transform: `scale(${pulse})`, minWidth: 560, height: 136, borderRadius: 68, background: 'white', border: `6px solid ${GOLD_SOLID}`, boxShadow: '0 0 50px rgba(247,215,116,0.55), 0 18px 50px rgba(0,0,0,0.5)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#1b1408', fontSize: 78, whiteSpace: 'pre', padding: '0 50px', boxSizing: 'border-box'}}>
+            {type.slice(0, n)}<span style={{width: 6, height: 80, marginLeft: 8, background: '#B07A1F', opacity: Math.floor(f / 8) % 2 ? 0.15 : 1}} />
+          </div>
+          <svg width="90" height="90" viewBox="0 0 26 26" style={{marginTop: 34, transform: `translateY(${bounce}px)`}}><path d="M13 2v19M5 14l8 8 8-8" stroke={GOLD_SOLID} strokeWidth="3.6" fill="none" strokeLinecap="round" strokeLinejoin="round" /></svg>
+        </div>
+      </div>
     </AbsoluteFill>
   );
 };

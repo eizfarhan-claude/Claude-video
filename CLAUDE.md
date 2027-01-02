@@ -75,12 +75,17 @@ Owner's timestamps ("0.58", "1.01") are m.ss on the delivered video = output sec
   Background and cut-out must be SHARP (owner: "sharpkan"). Offer background choices as labelled still images first.
   Test stills on hands-up / chair-visible frames first; `SKIN` lines in the log = face or hand was cut.
 
+# Teks bergerak (kinetic text, from the audio of old videos)
+- Owner: same look as the skill `video-teks-bergerak-emas` (header + brown/gold text + real gold clips, no cartoon icons, no gold dust) but on PLAIN WHITE. Two versions: TikTok 9:16 and YouTube 16:9.
+- `data/teks/<id>.txt` -> `scripts/teks-bergerak/bina.py` (word times from the video's captions.json) -> `teks_bergerak.py … render` (`WIDE=1` = 16:9), then raise the audio to -15 LUFS.
+
 # TikTok cut-downs of a landscape video (v69–v74 from v68, Januari 2027 — owner: "cut buat TT content, tunjuk muka dan tulisan bergerak")
 - Word ranges of the parent's captions in `data/<parent>/tt.json` → `scripts/tt-cuts.py` (EDL + captions; `edges` = hand-set cut points); check every short with ASR.
 - Portrait source `public/<parent>t/source/video.mp4`: `TT=data/<id>/tt.json scripts/studio-bg.py …` in 3 shards (plate moved so the gold-bar shelf sits behind the speaker).
 - Moving text = `Kinetic` (`src/engine/kinetic.tsx`), cards in the top band, NO name pill (owner); all six in `src/videos/tt68/index.tsx`.
 - Intro = the owner's chosen style: glowing line around the body + blur + zoom in (`outline: true, introZoom: 0.1, introShift: 48`).
-- Series: `part: 'PART n'` in the title, last section `sambung` = his own line leading into the next part + card "Bersambung di PART n".
+- Series: `part: 'PART n'` in the title. ENDING (owner): no spoken CTA ("kalau anda berminat"), no spoken teaser of the next way; cut after the last content sentence, then the silent
+  animation `EndAsk` ("NAK TAHU JALAN KE-2?" + KOMEN "PART 2" typed in a comment box). Third tile stays "ASB", fourth stays "?".
 - PART 1 opens with the original hook ("Cuba bayangkan setiap bulan masuk RM5,000…") and names the topic: 4 jalan bina pendapatan pasif RM5,000 sebulan
   (pencen, hartanah, ASB, dealer emas). They are 4 SEPARATE ways (owner), not one journey: `PathsCard`, never a connected line or a filling progress bar.
 - Original room instead of the studio: `scripts/tt-room.sh <id>` then `--props='{"room":true}'`. Render one video at a time (two at once = out of memory).
