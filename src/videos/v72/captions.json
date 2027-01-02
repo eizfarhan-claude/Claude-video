@@ -552,201 +552,189 @@
 "section": "jauh"
 },
 {
-"text": "Anda",
+"text": "jalan",
 "start": 43.633,
-"end": 43.811,
-"section": "emas"
+"end": 43.931,
+"section": "rahsia"
 },
 {
-"text": "simpan",
-"start": 43.754,
-"end": 44.192,
-"section": "emas"
+"text": "keempat",
+"start": 43.794,
+"end": 44.252,
+"section": "rahsia"
 },
 {
-"text": "emas",
-"start": 44.194,
-"end": 44.552,
-"section": "emas"
+"text": "ini",
+"start": 44.254,
+"end": 44.492,
+"section": "rahsia"
 },
 {
-"text": "dan",
-"start": 44.554,
-"end": 44.892,
-"section": "emas"
+"text": "adalah",
+"start": 44.494,
+"end": 44.832,
+"section": "rahsia"
 },
 {
-"text": "dalam",
-"start": 44.894,
+"text": "jalan",
+"start": 44.834,
 "end": 45.312,
-"section": "emas"
-},
-{
-"text": "masa",
-"start": 45.314,
-"end": 45.532,
-"section": "emas"
+"section": "rahsia"
 },
 {
 "text": "yang",
-"start": 45.534,
-"end": 45.752,
-"section": "emas"
+"start": 45.314,
+"end": 45.432,
+"section": "rahsia"
 },
 {
-"text": "sama",
-"start": 45.754,
-"end": 45.972,
-"section": "emas"
+"text": "paling",
+"start": 45.434,
+"end": 45.672,
+"section": "rahsia"
 },
 {
-"text": "anda",
-"start": 45.974,
-"end": 46.552,
-"section": "emas"
+"text": "ramai",
+"start": 45.674,
+"end": 46.252,
+"section": "rahsia"
 },
 {
-"text": "jana",
-"start": 46.554,
-"end": 47.232,
-"section": "emas"
+"text": "tak",
+"start": 46.254,
+"end": 46.712,
+"section": "rahsia"
 },
 {
-"text": "pendapatan",
-"start": 47.614,
-"end": 48.192,
-"section": "emas"
-},
-{
-"text": "pasif.",
-"start": 48.194,
-"end": 48.572,
-"section": "emas"
+"text": "tahu.",
+"start": 46.714,
+"end": 46.972,
+"section": "rahsia"
 },
 {
 "text": "Kalau",
-"start": 48.728,
-"end": 49.146,
+"start": 47.261,
+"end": 47.679,
 "section": "cta"
 },
 {
 "text": "anda",
-"start": 49.148,
-"end": 49.606,
+"start": 47.681,
+"end": 48.139,
 "section": "cta"
 },
 {
 "text": "berminat,",
-"start": 49.608,
-"end": 50.266,
+"start": 48.141,
+"end": 48.799,
 "section": "cta"
 },
 {
 "text": "nak",
-"start": 50.268,
-"end": 50.546,
+"start": 48.801,
+"end": 49.079,
 "section": "cta"
 },
 {
 "text": "tahu",
-"start": 50.548,
-"end": 50.806,
+"start": 49.081,
+"end": 49.339,
 "section": "cta"
 },
 {
 "text": "lebih",
-"start": 50.808,
-"end": 51.106,
+"start": 49.341,
+"end": 49.639,
 "section": "cta"
 },
 {
 "text": "lanjut,",
-"start": 51.108,
-"end": 51.566,
+"start": 49.641,
+"end": 50.099,
 "section": "cta"
 },
 {
 "text": "komen",
-"start": 51.568,
-"end": 51.826,
+"start": 50.101,
+"end": 50.359,
 "section": "cta"
 },
 {
 "text": "berminat",
-"start": 51.828,
-"end": 52.326,
+"start": 50.361,
+"end": 50.859,
 "section": "cta"
 },
 {
 "text": "di",
-"start": 52.328,
-"end": 52.426,
+"start": 50.861,
+"end": 50.959,
 "section": "cta"
 },
 {
 "text": "bawah.",
-"start": 52.428,
-"end": 52.786,
+"start": 50.961,
+"end": 51.319,
 "section": "cta"
 },
 {
 "text": "Jadi",
-"start": 53.0,
-"end": 53.178,
+"start": 51.533,
+"end": 51.711,
 "section": "sambung"
 },
 {
 "text": "sekarang",
-"start": 53.127,
-"end": 53.425,
+"start": 51.66,
+"end": 51.958,
 "section": "sambung"
 },
 {
 "text": "jalan",
-"start": 53.427,
-"end": 53.905,
+"start": 51.96,
+"end": 52.438,
 "section": "sambung"
 },
 {
 "text": "keempat,",
-"start": 53.907,
-"end": 54.565,
+"start": 52.44,
+"end": 53.098,
 "section": "sambung"
 },
 {
 "text": "jalan",
-"start": 54.567,
-"end": 55.085,
+"start": 53.1,
+"end": 53.618,
 "section": "sambung"
 },
 {
 "text": "ini",
-"start": 55.087,
-"end": 55.345,
+"start": 53.62,
+"end": 53.878,
 "section": "sambung"
 },
 {
 "text": "saya",
-"start": 55.347,
-"end": 55.605,
+"start": 53.88,
+"end": 54.138,
 "section": "sambung"
 },
 {
 "text": "sendiri",
-"start": 55.607,
-"end": 55.925,
+"start": 54.14,
+"end": 54.458,
 "section": "sambung"
 },
 {
 "text": "sedang",
-"start": 55.927,
-"end": 56.685,
+"start": 54.46,
+"end": 55.218,
 "section": "sambung"
 },
 {
 "text": "lalui.",
-"start": 56.687,
-"end": 57.025,
+"start": 55.22,
+"end": 55.558,
 "section": "sambung"
 }
 ]

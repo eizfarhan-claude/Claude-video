@@ -159,10 +159,11 @@ export const PathsCard: React.FC<{dur: number; goal: string; items: {text: strin
           return (
             <div key={i} style={{opacity: Math.min(1, Math.max(0, p) * 1.6), transform: `translateY(${40 * (1 - p)}px) scale(${0.8 + 0.2 * p})`}}>
               <Card style={{width: 204, height: 226, padding: '16px 0 14px', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'space-between'}}>
+                {!it.text ? <div style={{fontWeight: 900, fontSize: 168, lineHeight: '190px', color: GOLD_SOLID, textShadow: '0 0 34px rgba(247,215,116,0.75)', transform: `scale(${1 + 0.05 * Math.sin(frame / 5)})`}}>?</div> : <>
                 <div style={{width: 78, height: 78, borderRadius: 24, background: 'linear-gradient(180deg,#FFF1B8,#F2C14E 50%,#B07A1F)', display: 'flex', alignItems: 'center', justifyContent: 'center'}}>{it.icon}</div>
                 <div style={{fontWeight: 900, fontSize: it.text.length > 9 ? 22 : 25, whiteSpace: 'nowrap'}}>{it.text}</div>
                 <svg width="26" height="26" viewBox="0 0 26 26" style={{opacity: g, transform: `translateY(${-10 * (1 - g)}px)`}}><path d="M13 2v19M5 14l8 8 8-8" stroke={GOLD_SOLID} strokeWidth="4" fill="none" strokeLinecap="round" strokeLinejoin="round" /></svg>
-                <div style={{fontWeight: 900, fontSize: 30, color: GOLD_SOLID, whiteSpace: 'nowrap', opacity: g}}>{goal}</div>
+                <div style={{fontWeight: 900, fontSize: 30, color: GOLD_SOLID, whiteSpace: 'nowrap', opacity: g}}>{goal}</div></>}
               </Card>
             </div>
           );

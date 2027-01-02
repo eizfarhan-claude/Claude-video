@@ -1,6 +1,6 @@
 {
  "fps": 30,
- "durationInFrames": 1510,
+ "durationInFrames": 1466,
  "clips": [
   {
    "section": "hook",
@@ -63,28 +63,28 @@
    "outFrom": 1000
   },
   {
-   "section": "emas",
-   "srcFrom": 12649,
-   "durationInFrames": 150,
+   "section": "rahsia",
+   "srcFrom": 925,
+   "durationInFrames": 106,
    "outFrom": 1086
   },
   {
    "section": "cta",
    "srcFrom": 14645,
    "durationInFrames": 11,
-   "outFrom": 1236
+   "outFrom": 1192
   },
   {
    "section": "cta",
    "srcFrom": 14659,
    "durationInFrames": 120,
-   "outFrom": 1247
+   "outFrom": 1203
   },
   {
    "section": "sambung",
    "srcFrom": 5122,
    "durationInFrames": 143,
-   "outFrom": 1367
+   "outFrom": 1323
   }
  ],
  "words": [
@@ -659,213 +659,201 @@
    "section": "boleh"
   },
   {
-   "text": "Anda",
+   "text": "jalan",
    "start": 36.2,
-   "end": 36.378,
-   "section": "emas"
+   "end": 36.498,
+   "section": "rahsia"
   },
   {
-   "text": "simpan",
-   "start": 36.321,
-   "end": 36.759,
-   "section": "emas"
+   "text": "keempat",
+   "start": 36.361,
+   "end": 36.819,
+   "section": "rahsia"
   },
   {
-   "text": "emas",
-   "start": 36.761,
-   "end": 37.119,
-   "section": "emas"
+   "text": "ini",
+   "start": 36.821,
+   "end": 37.059,
+   "section": "rahsia"
   },
   {
-   "text": "dan",
-   "start": 37.121,
-   "end": 37.459,
-   "section": "emas"
+   "text": "adalah",
+   "start": 37.061,
+   "end": 37.399,
+   "section": "rahsia"
   },
   {
-   "text": "dalam",
-   "start": 37.461,
+   "text": "jalan",
+   "start": 37.401,
    "end": 37.879,
-   "section": "emas"
-  },
-  {
-   "text": "masa",
-   "start": 37.881,
-   "end": 38.099,
-   "section": "emas"
+   "section": "rahsia"
   },
   {
    "text": "yang",
-   "start": 38.101,
-   "end": 38.319,
-   "section": "emas"
+   "start": 37.881,
+   "end": 37.999,
+   "section": "rahsia"
   },
   {
-   "text": "sama",
-   "start": 38.321,
-   "end": 38.539,
-   "section": "emas"
+   "text": "paling",
+   "start": 38.001,
+   "end": 38.239,
+   "section": "rahsia"
   },
   {
-   "text": "anda",
-   "start": 38.541,
-   "end": 39.119,
-   "section": "emas"
+   "text": "ramai",
+   "start": 38.241,
+   "end": 38.819,
+   "section": "rahsia"
   },
   {
-   "text": "jana",
-   "start": 39.121,
-   "end": 39.799,
-   "section": "emas"
+   "text": "tak",
+   "start": 38.821,
+   "end": 39.279,
+   "section": "rahsia"
   },
   {
-   "text": "pendapatan",
-   "start": 40.181,
-   "end": 40.759,
-   "section": "emas"
-  },
-  {
-   "text": "pasif.",
-   "start": 40.761,
-   "end": 41.139,
-   "section": "emas"
+   "text": "tahu.",
+   "start": 39.281,
+   "end": 39.539,
+   "section": "rahsia"
   },
   {
    "text": "Kalau",
-   "start": 41.294,
-   "end": 41.712,
+   "start": 39.828,
+   "end": 40.246,
    "section": "cta"
   },
   {
    "text": "anda",
-   "start": 41.714,
-   "end": 42.172,
+   "start": 40.248,
+   "end": 40.706,
    "section": "cta"
   },
   {
    "text": "berminat,",
-   "start": 42.174,
-   "end": 42.832,
+   "start": 40.708,
+   "end": 41.366,
    "section": "cta"
   },
   {
    "text": "nak",
-   "start": 42.834,
-   "end": 43.112,
+   "start": 41.368,
+   "end": 41.646,
    "section": "cta"
   },
   {
    "text": "tahu",
-   "start": 43.114,
-   "end": 43.372,
+   "start": 41.648,
+   "end": 41.906,
    "section": "cta"
   },
   {
    "text": "lebih",
-   "start": 43.374,
-   "end": 43.672,
+   "start": 41.908,
+   "end": 42.206,
    "section": "cta"
   },
   {
    "text": "lanjut,",
-   "start": 43.674,
-   "end": 44.132,
+   "start": 42.208,
+   "end": 42.666,
    "section": "cta"
   },
   {
    "text": "komen",
-   "start": 44.134,
-   "end": 44.392,
+   "start": 42.668,
+   "end": 42.926,
    "section": "cta"
   },
   {
    "text": "berminat",
-   "start": 44.394,
-   "end": 44.892,
+   "start": 42.928,
+   "end": 43.426,
    "section": "cta"
   },
   {
    "text": "di",
-   "start": 44.894,
-   "end": 44.992,
+   "start": 43.428,
+   "end": 43.526,
    "section": "cta"
   },
   {
    "text": "bawah.",
-   "start": 44.994,
-   "end": 45.352,
+   "start": 43.528,
+   "end": 43.886,
    "section": "cta"
   },
   {
    "text": "Jalan",
-   "start": 45.567,
-   "end": 45.805,
+   "start": 44.1,
+   "end": 44.338,
    "section": "sambung"
   },
   {
    "text": "ketiga,",
-   "start": 45.768,
-   "end": 46.226,
+   "start": 44.301,
+   "end": 44.759,
    "section": "sambung"
   },
   {
    "text": "simpan",
-   "start": 46.288,
-   "end": 46.866,
+   "start": 44.821,
+   "end": 45.399,
    "section": "sambung"
   },
   {
    "text": "duit",
-   "start": 46.868,
-   "end": 47.146,
+   "start": 45.401,
+   "end": 45.679,
    "section": "sambung"
   },
   {
    "text": "dan",
-   "start": 47.148,
-   "end": 47.366,
+   "start": 45.681,
+   "end": 45.899,
    "section": "sambung"
   },
   {
    "text": "biar",
-   "start": 47.368,
-   "end": 47.886,
+   "start": 45.901,
+   "end": 46.419,
    "section": "sambung"
   },
   {
    "text": "dividen",
-   "start": 47.888,
-   "end": 48.346,
+   "start": 46.421,
+   "end": 46.879,
    "section": "sambung"
   },
   {
    "text": "yang",
-   "start": 48.348,
-   "end": 48.506,
+   "start": 46.881,
+   "end": 47.039,
    "section": "sambung"
   },
   {
    "text": "bayar",
-   "start": 48.508,
-   "end": 48.966,
+   "start": 47.041,
+   "end": 47.499,
    "section": "sambung"
   },
   {
    "text": "anda",
-   "start": 48.968,
-   "end": 49.126,
+   "start": 47.501,
+   "end": 47.659,
    "section": "sambung"
   },
   {
    "text": "setiap",
-   "start": 49.128,
-   "end": 49.906,
+   "start": 47.661,
+   "end": 48.439,
    "section": "sambung"
   },
   {
    "text": "bulan.",
-   "start": 49.908,
-   "end": 50.266,
+   "start": 48.441,
+   "end": 48.799,
    "section": "sambung"
   }
  ]

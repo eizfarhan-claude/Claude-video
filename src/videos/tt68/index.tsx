@@ -48,8 +48,8 @@ const cta = (t: Timeline, until = 9999): GItem => ({from: t.sectionStart('cta') 
 /** series: last seconds lead into the next part (his own line from the long video + card) */
 const next = (t: Timeline, n: number, title: string, icon: React.ReactNode): GItem => ({from: t.sectionStart('sambung') + 0.05, to: 9999, render: (d) => (
   <TitleCard dur={d} icon={icon} label={`Bersambung di PART ${n}`} title={title} size={60} sub="follow supaya tak terlepas" subAt={14} shine />)});
-const emas = (t: Timeline): GItem => ({from: t.sectionStart('emas') + 0.05, to: t.sectionEnd('emas') + 0.1, render: (d, r) => (
-  <TitleCard dur={d} icon={<IconCoin size={86} />} label="Ada jalan lain" title="SIMPAN EMAS" size={68} sub="sambil jana pendapatan pasif" subAt={r(t.at('emas', 'jana'))} shine />)});
+/* owner: jalan ke-4 ramai belum tahu -> only a "?" until PART 4 */
+const rahsia = (t: Timeline): GItem => ({from: t.sectionStart('rahsia') + 0.05, to: t.sectionEnd('rahsia') + 0.05, render: (d) => <TitleCard dur={d} icon={<span style={{fontWeight: 900, fontSize: 96, lineHeight: 1, color: '#F7D774'}}>?</span>} label="Jalan ke-4" title="RAMAI BELUM TAHU" size={54} shine />});
 
 /* 1 — ringkasan empat jalan */
 export const TT1 = make(e69, c69, {tag: 'Pendapatan pasif', line1: '4 JALAN UNTUK', line2: 'RM5,000 SEBULAN'}, 0, (t) => {
@@ -67,17 +67,18 @@ export const TT1 = make(e69, c69, {tag: 'Pendapatan pasif', line1: '4 JALAN UNTU
 /* 2 — pencen */
 export const TT2 = make(e70, c70, {part: 'PART 1', tag: 'Pencen', line0: '4 JALAN BINA', line1: 'PENDAPATAN PASIF', line2: 'RM5,000 SEBULAN?'}, 30, (t) => {
   const {at, sectionStart: S, sectionEnd: E} = t;
+  // tile 4 is only a "?" (owner: ramai belum tahu)
   const q = at('topik', 'empat');
   const ic = (I: React.FC<{size?: number}>) => <I size={54} />;
   return {items: [
     // four separate ways, not one journey (owner): own tile + own arrow to RM5,000, nothing joining them
     {from: q - 0.15, to: E('topik') + 0.05, render: (d) => <PathsCard dur={d} goal="RM5,000" items={[
-      {text: 'PENCEN', icon: ic(IconClock), at: 2}, {text: 'HARTANAH', icon: ic(IconHouse), at: 2}, {text: 'ASB', icon: ic(IconWallet), at: 2}, {text: 'DEALER EMAS', icon: ic(IconCoin), at: 2}]} />},
+      {text: 'PENCEN', icon: ic(IconClock), at: 2}, {text: 'HARTANAH', icon: ic(IconHouse), at: 2}, {text: 'ASB', icon: ic(IconWallet), at: 2}, {text: '', icon: null, at: 8}]} />},
     {from: S('j1') + 0.05, to: E('j1') + 0.05, render: (d, r) => <StepCard dur={d} n={1} total={4} solo="Jalan 1" title="PENCEN" sub="jalan paling biasa kita dengar" subAt={r(at('j1', 'paling'))} />},
     {from: at('pencen', 'purata') - 0.1, to: E('pencen') + 0.05, render: (d, r) => <BigStat dur={d} label="Pencen purata sebulan" value={5000} prefix="RM" sub="perlu 30 tahun berkhidmat" subAt={r(at('pencen', '30'))} icon={<IconCoin size={92} />} />},
     {from: at('maksud', 'anda') - 0.1, to: E('maksud') + 0.05, render: (d) => <TitleCard dur={d} icon={<IconClock size={84} />} label="Mula umur 25 + 30 tahun" title="UMUR 55" size={84} />},
     {from: at('pasif', 'tapi'), to: E('pasif') + 0.1, render: (d) => <TitleCard dur={d} icon={<IconRepeat size={80} />} label="Harganya" title="30 TAHUN HIDUP ANDA" size={54} gold={false} />},
-    emas(t), cta(t, t.sectionEnd('cta') + 0.05), next(t, 2, 'HARTANAH', <IconHouse size={84} />)], ticks: [q, at('pencen', '30'), at('pasif', '30'), at('cta', 'komen')], coins: [at('pencen', 'rm5,000')]};
+    rahsia(t), cta(t, t.sectionEnd('cta') + 0.05), next(t, 2, 'HARTANAH', <IconHouse size={84} />)], ticks: [q, at('pencen', '30'), at('pasif', '30'), at('cta', 'komen')], coins: [at('pencen', 'rm5,000')]};
 });
 
 /* 3 — hartanah */
@@ -90,7 +91,7 @@ export const TT3 = make(e71, c71, {part: 'PART 2', tag: 'Hartanah', line1: 'NAK 
     {from: f[0] - 0.35, to: E('fikir') + 0.05, render: (d, r) => <ChecklistCard dur={d} label="Setiap rumah perlu" rows={[{text: 'Duit deposit', at: r(f[0])}, {text: 'Kos guaman', at: r(f[1])}, {text: 'Pinjaman lulus', at: r(f[2])}]} />},
     {from: k[0] - 0.35, to: E('kerja') + 0.05, render: (d, r) => <ChecklistCard dur={d} label="Kerja anda pula" rows={[{text: 'Cari penyewa', at: r(k[0]), bad: true}, {text: 'Kejar sewa lambat', at: r(k[1]), bad: true}, {text: 'Paip bocor pukul 2 pagi', at: r(k[2]), bad: true}]} />},
     {from: at('lama', 'perlu') - 0.05, to: E('lama') + 0.05, render: (d) => <TitleCard dur={d} icon={<IconHouse size={80} />} label="Untuk kumpul 10 buah rumah" title="10 HINGGA 15 TAHUN" size={60} />},
-    emas(t), cta(t, t.sectionEnd('cta') + 0.05), next(t, 3, 'SIMPANAN + DIVIDEN', <IconCoin size={86} />)], ticks: [...f, ...k, at('cta', 'komen')], coins: [at('kira', '10') + 0.3]};
+    rahsia(t), cta(t, t.sectionEnd('cta') + 0.05), next(t, 3, 'SIMPANAN + DIVIDEN', <IconCoin size={86} />)], ticks: [...f, ...k, at('cta', 'komen')], coins: [at('kira', '10') + 0.3]};
 });
 
 /* 4 — simpanan RM1.2 juta */
@@ -103,7 +104,7 @@ export const TT4 = make(e72, c72, {part: 'PART 3', tag: 'Simpanan + dividen', li
     {from: b6 - 0.1, to: E('simpan') + 0.1, render: (d, r) => <BigStat dur={d} label="Simpan RM2,000 setiap bulan" value={600} suffix=" BULAN" sub="iaitu 50 tahun" subAt={r(y50)} icon={<IconClock size={84} />} />},
     {from: S('semula') + 0.05, to: E('semula') + 0.1, render: (d, r) => <TitleCard dur={d} icon={<IconRepeat size={80} />} label="Kalau dividen" title="DISIMPAN SEMULA" size={60} sub="masih perlu lebih kurang 25 tahun" subAt={r(at('semula', '25'))} />},
     {from: at('jauh', 'selamat') - 0.15, to: E('jauh') + 0.1, render: (d, r) => <Choices dur={d} items={[{top: 'Jalan ini', main: 'SELAMAT', at: 3, good: true}, {top: 'Tapi', main: 'TERLALU JAUH', at: r(at('jauh', 'terlalu')), bad: true}]} />},
-    emas(t), cta(t, t.sectionEnd('cta') + 0.05), next(t, 4, 'JALAN KEEMPAT', <IconTarget size={84} />)], ticks: [b6, y50, at('semula', '25'), at('jauh', 'terlalu'), at('cta', 'komen')], coins: [j]};
+    rahsia(t), cta(t, t.sectionEnd('cta') + 0.05), next(t, 4, 'JALAN KEEMPAT', <IconTarget size={84} />)], ticks: [b6, y50, at('semula', '25'), at('jauh', 'terlalu'), at('cta', 'komen')], coins: [j]};
 });
 
 /* 5 — formula bisnes simpanan emas */

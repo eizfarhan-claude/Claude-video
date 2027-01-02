@@ -47,7 +47,7 @@ export const COVERS: Record<string, CoverBProps> = {
   v68: {id: 'v68p', frame: 12075, shiftY: -30, kicker: '4 jalan', white: 'PENDAPATAN PASIF', gold: 'RM5,000 SEBULAN', sub: 'No. 4 ramai tak tahu'},
   // TikTok cut-downs of v68 (frames of public/v68t/source/video.mp4)
   v69: {id: 'v69', frame: 2669, shiftY: -20, kicker: 'Pendapatan pasif', white: '4 JALAN UNTUK', gold: 'RM5,000 SEBULAN', sub: 'No. 4 ramai tak tahu'},
-  v70: {id: 'v70', frame: 300, shiftY: -20, kicker: 'PART 1 · 4 jalan bina', white: 'PENDAPATAN PASIF', gold: 'RM5,000 SEBULAN?', sub: 'Pencen, hartanah, ASB, dealer emas'},
+  v70: {id: 'v70', frame: 300, shiftY: -20, kicker: 'PART 1 · 4 jalan bina', white: 'PENDAPATAN PASIF', gold: 'RM5,000 SEBULAN?', sub: 'No. 4 ramai belum tahu'},
   v71: {id: 'v71', frame: 3629, shiftY: -20, kicker: 'PART 2 · Hartanah', white: 'NAK RM5,000 SEBULAN?', gold: 'BERAPA RUMAH?', sub: 'Kira untung sewa bersih'},
   v72: {id: 'v72', frame: 5505, shiftY: -20, kicker: 'PART 3 · Simpanan + dividen', white: 'NAK RM5,000 SEBULAN?', gold: 'SIMPAN BERAPA?', sub: 'Kiraan dividen 5% setahun'},
   v73: {id: 'v73', frame: 8162, shiftY: -20, kicker: 'PART 4 · Bisnes simpanan emas', white: 'RAMAI NAK EMAS,', gold: 'TAK TAHU NAK MULA', sub: 'Apa tugas seorang dealer?'},
