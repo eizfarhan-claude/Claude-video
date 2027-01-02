@@ -1,6 +1,6 @@
 {
  "fps": 30,
- "durationInFrames": 1110,
+ "durationInFrames": 1109,
  "clips": [
   {
    "section": "hook",
@@ -58,15 +58,15 @@
   },
   {
    "section": "cta",
-   "srcFrom": 14644,
-   "durationInFrames": 12,
+   "srcFrom": 14645,
+   "durationInFrames": 11,
    "outFrom": 978
   },
   {
    "section": "cta",
    "srcFrom": 14659,
    "durationInFrames": 120,
-   "outFrom": 990
+   "outFrom": 989
   }
  ],
  "words": [
@@ -546,68 +546,68 @@
   },
   {
    "text": "Kalau",
-   "start": 32.728,
-   "end": 33.146,
+   "start": 32.694,
+   "end": 33.112,
    "section": "cta"
   },
   {
    "text": "anda",
-   "start": 33.148,
-   "end": 33.606,
+   "start": 33.114,
+   "end": 33.572,
    "section": "cta"
   },
   {
    "text": "berminat,",
-   "start": 33.608,
-   "end": 34.266,
+   "start": 33.574,
+   "end": 34.232,
    "section": "cta"
   },
   {
    "text": "nak",
-   "start": 34.268,
-   "end": 34.546,
+   "start": 34.234,
+   "end": 34.512,
    "section": "cta"
   },
   {
    "text": "tahu",
-   "start": 34.548,
-   "end": 34.806,
+   "start": 34.514,
+   "end": 34.772,
    "section": "cta"
   },
   {
    "text": "lebih",
-   "start": 34.808,
-   "end": 35.106,
+   "start": 34.774,
+   "end": 35.072,
    "section": "cta"
   },
   {
    "text": "lanjut,",
-   "start": 35.108,
-   "end": 35.566,
+   "start": 35.074,
+   "end": 35.532,
    "section": "cta"
   },
   {
    "text": "komen",
-   "start": 35.568,
-   "end": 35.826,
+   "start": 35.534,
+   "end": 35.792,
    "section": "cta"
   },
   {
    "text": "berminat",
-   "start": 35.828,
-   "end": 36.326,
+   "start": 35.794,
+   "end": 36.292,
    "section": "cta"
   },
   {
    "text": "di",
-   "start": 36.328,
-   "end": 36.426,
+   "start": 36.294,
+   "end": 36.392,
    "section": "cta"
   },
   {
    "text": "bawah.",
-   "start": 36.428,
-   "end": 36.786,
+   "start": 36.394,
+   "end": 36.752,
    "section": "cta"
   }
  ]

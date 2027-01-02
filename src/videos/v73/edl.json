@@ -1,6 +1,6 @@
 {
  "fps": 30,
- "durationInFrames": 1708,
+ "durationInFrames": 1707,
  "clips": [
   {
    "section": "hook",
@@ -52,15 +52,15 @@
   },
   {
    "section": "cta",
-   "srcFrom": 14644,
-   "durationInFrames": 12,
+   "srcFrom": 14645,
+   "durationInFrames": 11,
    "outFrom": 1521
   },
   {
    "section": "cta",
    "srcFrom": 14659,
    "durationInFrames": 175,
-   "outFrom": 1533
+   "outFrom": 1532
   }
  ],
  "words": [
@@ -720,92 +720,92 @@
   },
   {
    "text": "Kalau",
-   "start": 50.828,
-   "end": 51.246,
+   "start": 50.794,
+   "end": 51.212,
    "section": "cta"
   },
   {
    "text": "anda",
-   "start": 51.248,
-   "end": 51.706,
+   "start": 51.214,
+   "end": 51.672,
    "section": "cta"
   },
   {
    "text": "berminat,",
-   "start": 51.708,
-   "end": 52.366,
+   "start": 51.674,
+   "end": 52.332,
    "section": "cta"
   },
   {
    "text": "nak",
-   "start": 52.368,
-   "end": 52.646,
+   "start": 52.334,
+   "end": 52.612,
    "section": "cta"
   },
   {
    "text": "tahu",
-   "start": 52.648,
-   "end": 52.906,
+   "start": 52.614,
+   "end": 52.872,
    "section": "cta"
   },
   {
    "text": "lebih",
-   "start": 52.908,
-   "end": 53.206,
+   "start": 52.874,
+   "end": 53.172,
    "section": "cta"
   },
   {
    "text": "lanjut,",
-   "start": 53.208,
-   "end": 53.666,
+   "start": 53.174,
+   "end": 53.632,
    "section": "cta"
   },
   {
    "text": "komen",
-   "start": 53.668,
-   "end": 53.926,
+   "start": 53.634,
+   "end": 53.892,
    "section": "cta"
   },
   {
    "text": "berminat",
-   "start": 53.928,
-   "end": 54.426,
+   "start": 53.894,
+   "end": 54.392,
    "section": "cta"
   },
   {
    "text": "di",
-   "start": 54.428,
-   "end": 54.526,
+   "start": 54.394,
+   "end": 54.492,
    "section": "cta"
   },
   {
    "text": "bawah.",
-   "start": 54.528,
-   "end": 54.886,
+   "start": 54.494,
+   "end": 54.852,
    "section": "cta"
   },
   {
    "text": "Atau",
-   "start": 55.168,
-   "end": 55.466,
+   "start": 55.134,
+   "end": 55.432,
    "section": "cta"
   },
   {
    "text": "DM",
-   "start": 55.468,
-   "end": 55.646,
+   "start": 55.434,
+   "end": 55.612,
    "section": "cta"
   },
   {
    "text": "saya",
-   "start": 55.648,
-   "end": 56.206,
+   "start": 55.614,
+   "end": 56.172,
    "section": "cta"
   },
   {
    "text": "terus.",
-   "start": 56.208,
-   "end": 56.626,
+   "start": 56.174,
+   "end": 56.592,
    "section": "cta"
   }
  ]
