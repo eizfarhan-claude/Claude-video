@@ -78,4 +78,8 @@ Owner's timestamps ("0.58", "1.01") are m.ss on the delivered video = output sec
 # TikTok cut-downs of a landscape video (v69–v74 from v68, Januari 2027 — owner: "cut buat TT content, tunjuk muka dan tulisan bergerak")
 - Word ranges of the parent's captions in `data/<parent>/tt.json` → `scripts/tt-cuts.py` (EDL + captions; `edges` = hand-set cut points); check every short with ASR.
 - Portrait source `public/<parent>t/source/video.mp4`: `TT=data/<id>/tt.json scripts/studio-bg.py …` in 3 shards (plate moved so the gold-bar shelf sits behind the speaker).
-- Moving text = `Kinetic` (`src/engine/kinetic.tsx`), cards in the top band, `NamePill` when no card is on; all six in `src/videos/tt68/index.tsx`.
+- Moving text = `Kinetic` (`src/engine/kinetic.tsx`), cards in the top band, NO name pill (owner); all six in `src/videos/tt68/index.tsx`.
+- Intro = the owner's chosen style: glowing line around the body + blur + zoom in (`outline: true, introZoom: 0.1, introShift: 48`).
+- Series: `part: 'PART n'` in the title, last section `sambung` = his own line leading into the next part + card "Bersambung di PART n".
+- Original room instead of the studio: `scripts/tt-room.sh <id>` then `--props='{"room":true}'`. Render one video at a time (two at once = out of memory).
+- New batches also go into the "Video Editor" artifact as jobs (preview, covers TT/IG, caption); its storage is 1 GB — ask the owner before deleting anything there.

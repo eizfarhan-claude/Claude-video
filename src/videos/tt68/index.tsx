@@ -6,7 +6,7 @@ import {BigStat, IntroFlash, TitleIntro} from '../../engine/kit2';
 import {Edl, makeTimeline, Timeline, Word} from '../../engine/timeline';
 import {CalcCard, ChecklistCard, Choices, GItem, IconChat, IconGift, IconHouse, IconRepeat, IconShield, Schedule, StepCard, TitleCard} from '../../engine/kit';
 import {IconClock, IconCoin, IconTarget} from '../../engine/ui';
-import {Kinetic, KineticShade, NamePill} from '../../engine/kinetic';
+import {Kinetic, KineticShade} from '../../engine/kinetic';
 import {HOT} from './hot';
 import e69 from '../v69/edl.json'; import c69 from '../v69/captions.json';
 import e70 from '../v70/edl.json'; import c70 from '../v70/captions.json';
@@ -15,10 +15,10 @@ import e72 from '../v72/edl.json'; import c72 from '../v72/captions.json';
 import e73 from '../v73/edl.json'; import c73 from '../v73/captions.json';
 import e74 from '../v74/edl.json'; import c74 from '../v74/captions.json';
 
-type Title = {tag: string; line1: string; line2: string};
+type Title = {part?: string; tag: string; line1: string; line2: string};
 type Cards = {items: GItem[]; ticks: number[]; coins?: number[]};
 const make = (edl: unknown, caps: unknown, title: Title, music: number, build: (t: Timeline) => Cards): {def: VideoDef; C: React.FC<EditProps>} => {
-  const tl = makeTimeline({...(edl as Edl), words: caps as Word[]}, 20);
+  const tl = makeTimeline({...(edl as Edl), words: caps as Word[]}, 30);
   const {items, ticks, coins = []} = build(tl);
   const hookEnd = tl.edl.clips.find((c) => c.section !== 'hook')!.outFrom / 30;      // exactly on the cut: cut-outs exist for the hook frames only
   const all: GItem[] = [{from: 0, to: hookEnd, render: (d) => <TitleIntro dur={d} {...title} l2At={14} />}, ...items];
@@ -26,19 +26,18 @@ const make = (edl: unknown, caps: unknown, title: Title, music: number, build: (
     {t: 0, f: 'whoosh_impact', v: 0.26}, {t: 0.1, f: 'tech_slide', v: 0.12}, {t: 0.2, f: 'zoom_impact', v: 0.18}, {t: 0.47, f: 'impact_deep', v: 0.13}, {t: 0.7, f: 'sparkle', v: 0.12},
     ...items.map((i) => ({t: i.from, f: 'whoosh_small', v: 0.2})), ...ticks.map((t) => ({t, f: 'pop_msg', v: 0.2})), ...coins.map((t) => ({t, f: 'coin_notif', v: 0.2})),
   ];
-  const busy = all.map((i) => [i.from, Math.min(i.to, tl.total / 30)] as [number, number]);
   const Overlays: React.FC<{hq: boolean}> = () => (
     <>
       <KineticShade />
       <IntroFlash />
       <Schedule items={all} total={tl.total} />
-      <NamePill busy={busy} total={tl.total} name="Izzat Farhan" role="Dealer Public Gold" />
       <Kinetic words={tl.words} hot={HOT} total={tl.total} />
     </>
   );
   const zoom: Record<string, number[]> = {hook: [1]};
   [...new Set(tl.words.map((w) => w.section))].slice(1).forEach((s, i) => { zoom[s] = i % 2 ? [1, 1.05] : [1.06, 1.0]; });
-  const def: VideoDef = {id: 'v68t', tl, Overlays, sfx, punches: [...ticks, ...coins], zoom, music: {file: 'bgm.mp3', startAt: music, gain: 0.5}, focus: {to: hookEnd}};
+  const def: VideoDef = {id: 'v68t', tl, Overlays, sfx, punches: [...ticks, ...coins], zoom, music: {file: 'bgm.mp3', startAt: music, gain: 0.5}, focus: {to: hookEnd},
+    outline: true, introZoom: 0.1, introShift: 48};      // owner: line around the body + blur + zoom in, no name on top
   // props {"room": true} = the original room (scripts/tt-room.sh) instead of the studio plate
   const roomDef: VideoDef = {...def, id: 'v68r'};
   return {def, C: (p) => <Edit def={(p as EditProps & {room?: boolean}).room ? roomDef : def} {...p} />};
@@ -46,6 +45,9 @@ const make = (edl: unknown, caps: unknown, title: Title, music: number, build: (
 
 const cta = (t: Timeline, until = 9999): GItem => ({from: t.sectionStart('cta') + 0.05, to: until, render: (d, r) => (
   <TitleCard dur={d} icon={<IconChat size={80} />} label="Nak tahu lebih lanjut?" title={'KOMEN “BERMINAT”'} size={56} sub="atau DM saya terus" subAt={r(t.at('cta', 'komen')) + 12} />)});
+/** series: last seconds lead into the next part (his own line from the long video + card) */
+const next = (t: Timeline, n: number, title: string, icon: React.ReactNode): GItem => ({from: t.sectionStart('sambung') + 0.05, to: 9999, render: (d) => (
+  <TitleCard dur={d} icon={icon} label={`Bersambung di PART ${n}`} title={title} size={60} sub="follow supaya tak terlepas" subAt={14} shine />)});
 const emas = (t: Timeline): GItem => ({from: t.sectionStart('emas') + 0.05, to: t.sectionEnd('emas') + 0.1, render: (d, r) => (
   <TitleCard dur={d} icon={<IconCoin size={86} />} label="Ada jalan lain" title="SIMPAN EMAS" size={68} sub="sambil jana pendapatan pasif" subAt={r(t.at('emas', 'jana'))} shine />)});
 
@@ -63,17 +65,17 @@ export const TT1 = make(e69, c69, {tag: 'Pendapatan pasif', line1: '4 JALAN UNTU
 });
 
 /* 2 — pencen */
-export const TT2 = make(e70, c70, {tag: 'Jalan pencen', line1: 'NAK RM5,000 SEBULAN?', line2: 'TUNGGU 30 TAHUN'}, 30, (t) => {
+export const TT2 = make(e70, c70, {part: 'PART 1', tag: 'Jalan pencen', line1: 'NAK RM5,000 SEBULAN?', line2: 'TUNGGU 30 TAHUN'}, 30, (t) => {
   const {at, sectionStart: S, sectionEnd: E} = t;
   return {items: [
     {from: at('pencen', 'purata') - 0.1, to: E('pencen') + 0.05, render: (d, r) => <BigStat dur={d} label="Pencen purata sebulan" value={5000} prefix="RM" sub="perlu 30 tahun berkhidmat" subAt={r(at('pencen', '30'))} icon={<IconCoin size={92} />} />},
     {from: at('maksud', 'anda') - 0.1, to: E('maksud') + 0.05, render: (d) => <TitleCard dur={d} icon={<IconClock size={84} />} label="Mula umur 25 + 30 tahun" title="UMUR 55" size={84} />},
     {from: at('pasif', 'tapi'), to: E('pasif') + 0.1, render: (d) => <TitleCard dur={d} icon={<IconRepeat size={80} />} label="Harganya" title="30 TAHUN HIDUP ANDA" size={54} gold={false} />},
-    emas(t), cta(t)], ticks: [at('pencen', '30'), at('pasif', '30'), at('cta', 'komen')], coins: [at('pencen', 'rm5,000')]};
+    emas(t), cta(t, t.sectionEnd('cta') + 0.05), next(t, 2, 'HARTANAH', <IconHouse size={84} />)], ticks: [at('pencen', '30'), at('pasif', '30'), at('cta', 'komen')], coins: [at('pencen', 'rm5,000')]};
 });
 
 /* 3 — hartanah */
-export const TT3 = make(e71, c71, {tag: 'Hartanah', line1: 'NAK RM5,000 SEBULAN?', line2: 'PERLU BERAPA RUMAH?'}, 60, (t) => {
+export const TT3 = make(e71, c71, {part: 'PART 2', tag: 'Hartanah', line1: 'NAK RM5,000 SEBULAN?', line2: 'PERLU BERAPA RUMAH?'}, 60, (t) => {
   const {at, sectionStart: S, sectionEnd: E} = t;
   const f = [at('fikir', 'deposit'), at('fikir', 'guaman'), at('fikir', 'pinjaman')], k = [at('kerja', 'cari'), at('kerja', 'kejar'), at('kerja', 'baiki')];
   return {items: [
@@ -82,11 +84,11 @@ export const TT3 = make(e71, c71, {tag: 'Hartanah', line1: 'NAK RM5,000 SEBULAN?
     {from: f[0] - 0.35, to: E('fikir') + 0.05, render: (d, r) => <ChecklistCard dur={d} label="Setiap rumah perlu" rows={[{text: 'Duit deposit', at: r(f[0])}, {text: 'Kos guaman', at: r(f[1])}, {text: 'Pinjaman lulus', at: r(f[2])}]} />},
     {from: k[0] - 0.35, to: E('kerja') + 0.05, render: (d, r) => <ChecklistCard dur={d} label="Kerja anda pula" rows={[{text: 'Cari penyewa', at: r(k[0]), bad: true}, {text: 'Kejar sewa lambat', at: r(k[1]), bad: true}, {text: 'Paip bocor pukul 2 pagi', at: r(k[2]), bad: true}]} />},
     {from: at('lama', 'perlu') - 0.05, to: E('lama') + 0.05, render: (d) => <TitleCard dur={d} icon={<IconHouse size={80} />} label="Untuk kumpul 10 buah rumah" title="10 HINGGA 15 TAHUN" size={60} />},
-    emas(t), cta(t)], ticks: [...f, ...k, at('cta', 'komen')], coins: [at('kira', '10') + 0.3]};
+    emas(t), cta(t, t.sectionEnd('cta') + 0.05), next(t, 3, 'SIMPANAN + DIVIDEN', <IconCoin size={86} />)], ticks: [...f, ...k, at('cta', 'komen')], coins: [at('kira', '10') + 0.3]};
 });
 
 /* 4 — simpanan RM1.2 juta */
-export const TT4 = make(e72, c72, {tag: 'Simpanan + dividen', line1: 'NAK RM5,000 SEBULAN?', line2: 'SIMPAN BERAPA?'}, 90, (t) => {
+export const TT4 = make(e72, c72, {part: 'PART 3', tag: 'Simpanan + dividen', line1: 'NAK RM5,000 SEBULAN?', line2: 'SIMPAN BERAPA?'}, 90, (t) => {
   const {at, sectionStart: S, sectionEnd: E} = t;
   const j = at('dividen', 'rm1.2'), b6 = at('simpan', '600'), y50 = at('simpan', '50');
   return {items: [
@@ -95,11 +97,11 @@ export const TT4 = make(e72, c72, {tag: 'Simpanan + dividen', line1: 'NAK RM5,00
     {from: b6 - 0.1, to: E('simpan') + 0.1, render: (d, r) => <BigStat dur={d} label="Simpan RM2,000 setiap bulan" value={600} suffix=" BULAN" sub="iaitu 50 tahun" subAt={r(y50)} icon={<IconClock size={84} />} />},
     {from: S('semula') + 0.05, to: E('semula') + 0.1, render: (d, r) => <TitleCard dur={d} icon={<IconRepeat size={80} />} label="Kalau dividen" title="DISIMPAN SEMULA" size={60} sub="masih perlu lebih kurang 25 tahun" subAt={r(at('semula', '25'))} />},
     {from: at('jauh', 'selamat') - 0.15, to: E('jauh') + 0.1, render: (d, r) => <Choices dur={d} items={[{top: 'Jalan ini', main: 'SELAMAT', at: 3, good: true}, {top: 'Tapi', main: 'TERLALU JAUH', at: r(at('jauh', 'terlalu')), bad: true}]} />},
-    emas(t), cta(t)], ticks: [b6, y50, at('semula', '25'), at('jauh', 'terlalu'), at('cta', 'komen')], coins: [j]};
+    emas(t), cta(t, t.sectionEnd('cta') + 0.05), next(t, 4, 'JALAN KEEMPAT', <IconTarget size={84} />)], ticks: [b6, y50, at('semula', '25'), at('jauh', 'terlalu'), at('cta', 'komen')], coins: [j]};
 });
 
 /* 5 — formula bisnes simpanan emas */
-export const TT5 = make(e73, c73, {tag: 'Bisnes simpanan emas', line1: 'RAMAI NAK EMAS,', line2: 'TAK TAHU NAK MULA'}, 120, (t) => {
+export const TT5 = make(e73, c73, {part: 'PART 4', tag: 'Bisnes simpanan emas', line1: 'RAMAI NAK EMAS,', line2: 'TAK TAHU NAK MULA'}, 120, (t) => {
   const {at, sectionStart: S, sectionEnd: E} = t;
   const q = at('formula', 'rm250'), p2 = at('formula', '2%'), rr = at('formula', 'rm5,000');
   return {items: [
@@ -108,11 +110,11 @@ export const TT5 = make(e73, c73, {tag: 'Bisnes simpanan emas', line1: 'RAMAI NA
     {from: q - 0.15, to: E('formula') + 0.1, render: (d, r) => <CalcCard dur={d} label="Contoh kiraan sebulan" a="1,000 × RM250" aAt={4} b="2%" bAt={r(p2)} result={5000} rAt={r(rr)} sub="pelanggan aktif × simpanan × insentif" subAt={r(p2) + 20} />},
     {from: at('ramai', '1,000') - 0.1, to: at('ramai', 'kalau') - 0.05, render: (d, r) => <TitleCard dur={d} icon={<IconTarget size={84} />} label="Kalau buat secara serius" title="1,000 PELANGGAN" size={64} sub="sasaran dalam 24 bulan" subAt={r(at('ramai', '24'))} />},
     {from: at('ramai', 'lebih') - 0.1, to: E('ramai') + 0.1, render: (d) => <TitleCard dur={d} icon={<IconTarget size={84} />} label="Dibahagi sama rata" title="42 ORANG SEBULAN" size={60} />},
-    cta(t)], ticks: [at('tugas', 'bantu'), at('tugas', 'teman'), at('insentif', 'insentif'), p2, at('ramai', '42'), at('cta', 'komen')], coins: [rr]};
+    cta(t, t.sectionEnd('cta') + 0.05), next(t, 5, 'TANPA STOK, TANPA KEDAI', <IconGift size={84} />)], ticks: [at('tugas', 'bantu'), at('tugas', 'teman'), at('insentif', 'insentif'), p2, at('ramai', '42'), at('cta', 'komen')], coins: [rr]};
 });
 
 /* 6 — tanpa stok, 4 ganjaran */
-export const TT6 = make(e74, c74, {tag: 'Bisnes emas', line1: 'TAK PERLU STOK', line2: 'TAK PERLU KEDAI'}, 150, (t) => {
+export const TT6 = make(e74, c74, {part: 'PART 5', tag: 'Bisnes emas', line1: 'TAK PERLU STOK', line2: 'TAK PERLU KEDAI'}, 150, (t) => {
   const {at, sectionStart: S, sectionEnd: E} = t;
   const k = [at('tiada', 'yuran'), at('tiada', 'stok'), at('tiada', '100%')];
   return {items: [

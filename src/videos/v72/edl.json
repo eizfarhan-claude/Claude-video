@@ -1,6 +1,6 @@
 {
  "fps": 30,
- "durationInFrames": 1590,
+ "durationInFrames": 1714,
  "clips": [
   {
    "section": "hook",
@@ -85,6 +85,12 @@
    "srcFrom": 14659,
    "durationInFrames": 120,
    "outFrom": 1470
+  },
+  {
+   "section": "sambung",
+   "srcFrom": 6858,
+   "durationInFrames": 124,
+   "outFrom": 1590
   }
  ],
  "words": [
@@ -777,6 +783,66 @@
    "start": 52.428,
    "end": 52.786,
    "section": "cta"
+  },
+  {
+   "text": "Jadi",
+   "start": 53.0,
+   "end": 53.178,
+   "section": "sambung"
+  },
+  {
+   "text": "sekarang",
+   "start": 53.127,
+   "end": 53.425,
+   "section": "sambung"
+  },
+  {
+   "text": "jalan",
+   "start": 53.427,
+   "end": 53.905,
+   "section": "sambung"
+  },
+  {
+   "text": "keempat,",
+   "start": 53.907,
+   "end": 54.565,
+   "section": "sambung"
+  },
+  {
+   "text": "jalan",
+   "start": 54.567,
+   "end": 55.085,
+   "section": "sambung"
+  },
+  {
+   "text": "ini",
+   "start": 55.087,
+   "end": 55.345,
+   "section": "sambung"
+  },
+  {
+   "text": "saya",
+   "start": 55.347,
+   "end": 55.605,
+   "section": "sambung"
+  },
+  {
+   "text": "sendiri",
+   "start": 55.607,
+   "end": 55.925,
+   "section": "sambung"
+  },
+  {
+   "text": "sedang",
+   "start": 55.927,
+   "end": 56.685,
+   "section": "sambung"
+  },
+  {
+   "text": "lalui.",
+   "start": 56.687,
+   "end": 57.025,
+   "section": "sambung"
   }
  ]
 }

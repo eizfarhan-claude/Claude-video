@@ -1,6 +1,6 @@
 {
  "fps": 30,
- "durationInFrames": 1367,
+ "durationInFrames": 1510,
  "clips": [
   {
    "section": "hook",
@@ -79,6 +79,12 @@
    "srcFrom": 14659,
    "durationInFrames": 120,
    "outFrom": 1247
+  },
+  {
+   "section": "sambung",
+   "srcFrom": 5122,
+   "durationInFrames": 143,
+   "outFrom": 1367
   }
  ],
  "words": [
@@ -789,6 +795,78 @@
    "start": 44.994,
    "end": 45.352,
    "section": "cta"
+  },
+  {
+   "text": "Jalan",
+   "start": 45.567,
+   "end": 45.805,
+   "section": "sambung"
+  },
+  {
+   "text": "ketiga,",
+   "start": 45.768,
+   "end": 46.226,
+   "section": "sambung"
+  },
+  {
+   "text": "simpan",
+   "start": 46.288,
+   "end": 46.866,
+   "section": "sambung"
+  },
+  {
+   "text": "duit",
+   "start": 46.868,
+   "end": 47.146,
+   "section": "sambung"
+  },
+  {
+   "text": "dan",
+   "start": 47.148,
+   "end": 47.366,
+   "section": "sambung"
+  },
+  {
+   "text": "biar",
+   "start": 47.368,
+   "end": 47.886,
+   "section": "sambung"
+  },
+  {
+   "text": "dividen",
+   "start": 47.888,
+   "end": 48.346,
+   "section": "sambung"
+  },
+  {
+   "text": "yang",
+   "start": 48.348,
+   "end": 48.506,
+   "section": "sambung"
+  },
+  {
+   "text": "bayar",
+   "start": 48.508,
+   "end": 48.966,
+   "section": "sambung"
+  },
+  {
+   "text": "anda",
+   "start": 48.968,
+   "end": 49.126,
+   "section": "sambung"
+  },
+  {
+   "text": "setiap",
+   "start": 49.128,
+   "end": 49.906,
+   "section": "sambung"
+  },
+  {
+   "text": "bulan.",
+   "start": 49.908,
+   "end": 50.266,
+   "section": "sambung"
   }
  ]
 }

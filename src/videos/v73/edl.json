@@ -1,6 +1,6 @@
 {
  "fps": 30,
- "durationInFrames": 1707,
+ "durationInFrames": 1756,
  "clips": [
   {
    "section": "hook",
@@ -61,6 +61,12 @@
    "srcFrom": 14659,
    "durationInFrames": 175,
    "outFrom": 1532
+  },
+  {
+   "section": "sambung",
+   "srcFrom": 13881,
+   "durationInFrames": 49,
+   "outFrom": 1707
   }
  ],
  "words": [
@@ -807,6 +813,36 @@
    "start": 56.174,
    "end": 56.592,
    "section": "cta"
+  },
+  {
+   "text": "Tapi",
+   "start": 56.9,
+   "end": 57.158,
+   "section": "sambung"
+  },
+  {
+   "text": "saya",
+   "start": 57.047,
+   "end": 57.405,
+   "section": "sambung"
+  },
+  {
+   "text": "belum",
+   "start": 57.407,
+   "end": 57.725,
+   "section": "sambung"
+  },
+  {
+   "text": "habis",
+   "start": 57.727,
+   "end": 58.025,
+   "section": "sambung"
+  },
+  {
+   "text": "cerita.",
+   "start": 58.027,
+   "end": 58.405,
+   "section": "sambung"
   }
  ]
 }

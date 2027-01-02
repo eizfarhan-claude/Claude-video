@@ -47,11 +47,11 @@ export const COVERS: Record<string, CoverBProps> = {
   v68: {id: 'v68p', frame: 12075, shiftY: -30, kicker: '4 jalan', white: 'PENDAPATAN PASIF', gold: 'RM5,000 SEBULAN', sub: 'No. 4 ramai tak tahu'},
   // TikTok cut-downs of v68 (frames of public/v68t/source/video.mp4)
   v69: {id: 'v69', frame: 2669, shiftY: -20, kicker: 'Pendapatan pasif', white: '4 JALAN UNTUK', gold: 'RM5,000 SEBULAN', sub: 'No. 4 ramai tak tahu'},
-  v70: {id: 'v70', frame: 1842, shiftY: -20, kicker: 'Jalan pencen', white: 'NAK RM5,000 SEBULAN?', gold: 'TUNGGU 30 TAHUN', sub: 'Pencen bukan untuk semua'},
-  v71: {id: 'v71', frame: 3629, shiftY: -20, kicker: 'Hartanah', white: 'NAK RM5,000 SEBULAN?', gold: 'BERAPA RUMAH?', sub: 'Kira untung sewa bersih'},
-  v72: {id: 'v72', frame: 5505, shiftY: -20, kicker: 'Simpanan + dividen', white: 'NAK RM5,000 SEBULAN?', gold: 'SIMPAN BERAPA?', sub: 'Kiraan dividen 5% setahun'},
-  v73: {id: 'v73', frame: 8162, shiftY: -20, kicker: 'Bisnes simpanan emas', white: 'RAMAI NAK EMAS,', gold: 'TAK TAHU NAK MULA', sub: 'Apa tugas seorang dealer?'},
-  v74: {id: 'v74', frame: 13455, shiftY: -20, kicker: 'Bisnes emas', white: 'TAK PERLU STOK', gold: 'TAK PERLU KEDAI', sub: '100% online'},
+  v70: {id: 'v70', frame: 1842, shiftY: -20, kicker: 'PART 1 · Jalan pencen', white: 'NAK RM5,000 SEBULAN?', gold: 'TUNGGU 30 TAHUN', sub: 'Pencen bukan untuk semua'},
+  v71: {id: 'v71', frame: 3629, shiftY: -20, kicker: 'PART 2 · Hartanah', white: 'NAK RM5,000 SEBULAN?', gold: 'BERAPA RUMAH?', sub: 'Kira untung sewa bersih'},
+  v72: {id: 'v72', frame: 5505, shiftY: -20, kicker: 'PART 3 · Simpanan + dividen', white: 'NAK RM5,000 SEBULAN?', gold: 'SIMPAN BERAPA?', sub: 'Kiraan dividen 5% setahun'},
+  v73: {id: 'v73', frame: 8162, shiftY: -20, kicker: 'PART 4 · Bisnes simpanan emas', white: 'RAMAI NAK EMAS,', gold: 'TAK TAHU NAK MULA', sub: 'Apa tugas seorang dealer?'},
+  v74: {id: 'v74', frame: 13455, shiftY: -20, kicker: 'PART 5 · Bisnes emas', white: 'TAK PERLU STOK', gold: 'TAK PERLU KEDAI', sub: '100% online'},
 };
 
 /** YouTube thumbnail 1920×1080: blurred room, cut-out speaker (public/covers/<id>_fg.webp) left, 3 text lines right */

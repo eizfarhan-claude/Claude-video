@@ -1,6 +1,6 @@
 {
  "fps": 30,
- "durationInFrames": 1109,
+ "durationInFrames": 1163,
  "clips": [
   {
    "section": "hook",
@@ -67,6 +67,12 @@
    "srcFrom": 14659,
    "durationInFrames": 120,
    "outFrom": 989
+  },
+  {
+   "section": "sambung",
+   "srcFrom": 2651,
+   "durationInFrames": 54,
+   "outFrom": 1109
   }
  ],
  "words": [
@@ -609,6 +615,24 @@
    "start": 36.394,
    "end": 36.752,
    "section": "cta"
+  },
+  {
+   "text": "Jalan",
+   "start": 36.967,
+   "end": 37.225,
+   "section": "sambung"
+  },
+  {
+   "text": "kedua,",
+   "start": 37.135,
+   "end": 37.673,
+   "section": "sambung"
+  },
+  {
+   "text": "hartanah.",
+   "start": 37.715,
+   "end": 38.573,
+   "section": "sambung"
   }
  ]
 }
