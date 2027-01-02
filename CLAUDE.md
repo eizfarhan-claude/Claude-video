@@ -76,7 +76,7 @@ Owner's timestamps ("0.58", "1.01") are m.ss on the delivered video = output sec
   Test stills on hands-up / chair-visible frames first; `SKIN` lines in the log = face or hand was cut.
 
 # Teks bergerak (kinetic text, from the audio of old videos)
-- Owner: same look as the skill `video-teks-bergerak-emas` (header + brown/gold text + real gold clips, no cartoon icons, no gold dust) but on PLAIN WHITE. Two versions: TikTok 9:16 and YouTube 16:9.
+- Owner: same look as the skill `video-teks-bergerak-emas` (header + brown/gold text + real gold clips, without cartoon icons or gold dust: our reading of "follow skills sebelum ini… background plain putih je", not his own words) but on PLAIN WHITE. Two versions: TikTok 9:16 and YouTube 16:9.
 - `masa.py` (word times from the video's REAL audio) -> `data/teks/<id>.txt` -> `bina.py` -> `semak.py` (lines on screen too briefly) -> `teks_bergerak.py … test` -> `siap.sh` (both formats at -15 LUFS), all in `scripts/teks-bergerak/`.
   The skill `video-teks-bergerak-emas` v2.0.0 holds the same files: keep the two in step.
 
