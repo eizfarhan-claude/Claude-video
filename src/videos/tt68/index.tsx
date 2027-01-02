@@ -4,7 +4,7 @@ import React from 'react';
 import {Edit, EditProps, Sfx, VideoDef} from '../../engine/Edit';
 import {BigStat, IntroFlash, TitleIntro} from '../../engine/kit2';
 import {Edl, makeTimeline, Timeline, Word} from '../../engine/timeline';
-import {CalcCard, ChecklistCard, Choices, GItem, IconChat, IconGift, IconHouse, IconRepeat, IconShield, Schedule, StepCard, TitleCard} from '../../engine/kit';
+import {CalcCard, ChecklistCard, Choices, GItem, IconChat, IconGift, IconHouse, IconRepeat, IconShield, IconWallet, JourneyCard, Schedule, StepCard, TitleCard} from '../../engine/kit';
 import {IconClock, IconCoin, IconTarget} from '../../engine/ui';
 import {Kinetic, KineticShade} from '../../engine/kinetic';
 import {HOT} from './hot';
@@ -15,7 +15,7 @@ import e72 from '../v72/edl.json'; import c72 from '../v72/captions.json';
 import e73 from '../v73/edl.json'; import c73 from '../v73/captions.json';
 import e74 from '../v74/edl.json'; import c74 from '../v74/captions.json';
 
-type Title = {part?: string; tag: string; line1: string; line2: string};
+type Title = {part?: string; line0?: string; tag: string; line1: string; line2: string};
 type Cards = {items: GItem[]; ticks: number[]; coins?: number[]};
 const make = (edl: unknown, caps: unknown, title: Title, music: number, build: (t: Timeline) => Cards): {def: VideoDef; C: React.FC<EditProps>} => {
   const tl = makeTimeline({...(edl as Edl), words: caps as Word[]}, 30);
@@ -65,13 +65,19 @@ export const TT1 = make(e69, c69, {tag: 'Pendapatan pasif', line1: '4 JALAN UNTU
 });
 
 /* 2 — pencen */
-export const TT2 = make(e70, c70, {part: 'PART 1', tag: 'Jalan pencen', line1: 'NAK RM5,000 SEBULAN?', line2: 'TUNGGU 30 TAHUN'}, 30, (t) => {
+export const TT2 = make(e70, c70, {part: 'PART 1', tag: 'Pencen', line0: '4 JALAN BINA', line1: 'PENDAPATAN PASIF', line2: 'RM5,000 SEBULAN?'}, 30, (t) => {
   const {at, sectionStart: S, sectionEnd: E} = t;
+  const q = [at('topik', 'nak'), at('topik', 'bawa'), at('topik', 'tengok'), at('topik', 'empat')];
+  const ic = (I: React.FC<{size?: number}>) => <I size={54} />;
   return {items: [
+    // the four topics stay on screen until he starts with the first one
+    {from: q[0] - 0.3, to: E('topik') + 0.05, render: (d, r) => <JourneyCard dur={d} inset={125} label="4 jalan bina pendapatan pasif" nodes={[
+      {text: 'PENCEN', icon: ic(IconClock), at: r(q[0])}, {text: 'HARTANAH', icon: ic(IconHouse), at: r(q[1]) }, {text: 'ASB', icon: ic(IconWallet), at: r(q[2])}, {text: 'DEALER EMAS', icon: ic(IconCoin), at: r(q[3])}]} />},
+    {from: S('j1') + 0.05, to: E('j1') + 0.05, render: (d, r) => <StepCard dur={d} n={1} total={4} title="PENCEN" sub="jalan paling biasa kita dengar" subAt={r(at('j1', 'paling'))} />},
     {from: at('pencen', 'purata') - 0.1, to: E('pencen') + 0.05, render: (d, r) => <BigStat dur={d} label="Pencen purata sebulan" value={5000} prefix="RM" sub="perlu 30 tahun berkhidmat" subAt={r(at('pencen', '30'))} icon={<IconCoin size={92} />} />},
     {from: at('maksud', 'anda') - 0.1, to: E('maksud') + 0.05, render: (d) => <TitleCard dur={d} icon={<IconClock size={84} />} label="Mula umur 25 + 30 tahun" title="UMUR 55" size={84} />},
     {from: at('pasif', 'tapi'), to: E('pasif') + 0.1, render: (d) => <TitleCard dur={d} icon={<IconRepeat size={80} />} label="Harganya" title="30 TAHUN HIDUP ANDA" size={54} gold={false} />},
-    emas(t), cta(t, t.sectionEnd('cta') + 0.05), next(t, 2, 'HARTANAH', <IconHouse size={84} />)], ticks: [at('pencen', '30'), at('pasif', '30'), at('cta', 'komen')], coins: [at('pencen', 'rm5,000')]};
+    emas(t), cta(t, t.sectionEnd('cta') + 0.05), next(t, 2, 'HARTANAH', <IconHouse size={84} />)], ticks: [...q, at('pencen', '30'), at('pasif', '30'), at('cta', 'komen')], coins: [at('pencen', 'rm5,000')]};
 });
 
 /* 3 — hartanah */

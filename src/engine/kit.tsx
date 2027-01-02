@@ -636,18 +636,18 @@ export const QuoteStack: React.FC<{dur: number; label: string; quotes: {text: st
 };
 
 /** Life checkpoints along a road: progress line fills to each node as it is mentioned */
-export const JourneyCard: React.FC<{dur: number; label: string; nodes: {text: string; icon: React.ReactNode; at: number}[]}> = ({dur, label, nodes}) => {
+export const JourneyCard: React.FC<{dur: number; label: string; nodes: {text: string; icon: React.ReactNode; at: number}[]; inset?: number}> = ({dur, label, nodes, inset = 80}) => {
   const {v, frame} = useEnvelope(dur);
   const n = nodes.length;
   const reached = nodes.reduce((k, nd, i) => (frame >= nd.at ? i : k), -1);
   const prevAt = reached >= 0 ? nodes[reached].at : 0;
   const seg = interpolate(frame - prevAt, [0, 10], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
   const fill = reached < 0 ? 0 : Math.max(0, (reached - 1 + seg)) / (n - 1);
-  const W = 700, step = W / (n - 1);
+  const W = 860 - 2 * inset, step = W / (n - 1);
   return (
     <TopBand v={v}>
-      <Card style={{width: 860, padding: '14px 80px 16px', boxSizing: 'border-box'}}>
-        <Label size={22} color={GOLD_SOLID} style={{marginLeft: -50}}>{label}</Label>
+      <Card style={{width: 860, padding: `14px ${inset}px 16px`, boxSizing: 'border-box'}}>
+        <Label size={22} color={GOLD_SOLID} style={{marginLeft: 30 - inset}}>{label}</Label>
         <div style={{position: 'relative', height: 150, marginTop: 6}}>
           <div style={{position: 'absolute', left: 0, right: 0, top: 44, height: 8, borderRadius: 4, background: 'rgba(255,255,255,0.15)'}} />
           <div style={{position: 'absolute', left: 0, width: `${fill * 100}%`, top: 44, height: 8, borderRadius: 4, background: 'linear-gradient(90deg,#B07A1F,#F7D774)', boxShadow: '0 0 16px rgba(247,215,116,0.8)'}} />
@@ -663,7 +663,7 @@ export const JourneyCard: React.FC<{dur: number; label: string; nodes: {text: st
                   boxShadow: cur ? '0 0 26px rgba(247,215,116,0.9)' : 'none'}}>
                   <div style={{opacity: on ? 1 : 0.35}}>{nd.icon}</div>
                 </div>
-                <div style={{fontWeight: 900, fontSize: 24, marginTop: 6, color: on ? 'white' : 'rgba(255,255,255,0.4)', whiteSpace: 'nowrap'}}>{nd.text}</div>
+                <div style={{fontWeight: 900, fontSize: 24, marginTop: 6, color: on ? 'white' : 'rgba(255,255,255,0.4)', whiteSpace: 'nowrap', display: 'flex', justifyContent: 'center'}}><span>{nd.text}</span></div>
               </div>
             );
           })}

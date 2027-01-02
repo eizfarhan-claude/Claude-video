@@ -124,7 +124,7 @@ if mode=='still':
         print('skin lost',n,clean.lost,'laptop',lap_track.p.round(1),round(lap_track.v,2)); cv2.imwrite(f'{sys.argv[4]}/s{n:06d}.png',port(im) if TT else im)
     print('s/frame',(time.time()-T)/9/len(sys.argv[5:])); sys.exit()
 k,N,out=int(mode),int(sys.argv[4]),sys.argv[5]
-clips=json.load(open(f'src/videos/{vid}/edl.json'))['clips']; total=int(cap.get(cv2.CAP_PROP_FRAME_COUNT))
+clips=json.load(open(f'src/videos/{vid}/edl.json'))['clips']; total=int(os.environ.get('END',cap.get(cv2.CAP_PROP_FRAME_COUNT)))   # END=frame: stop early (add frames to an existing source)
 use=np.zeros(total,bool); focus=set(range(0,140))|{12075}   # intro cut-outs + thumbnail frame
 if TT:
     clips=[]; focus=set()

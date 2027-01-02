@@ -143,7 +143,7 @@ export const PillRow: React.FC<{dur: number; label: string; pills: {text: string
 
 /* ---------- title intro: cinematic hook title for the first seconds (top band, never over the face) ---------- */
 /** Flash + gold line sweep, tag drops in, line 1 slams in (blur→sharp), line 2 (gold) slams in, shine, gentle float. */
-export const TitleIntro: React.FC<{dur: number; tag: string; line1: string; line2: string; l2At?: number; part?: string}> = ({dur, tag, line1, line2, l2At = 14, part}) => {
+export const TitleIntro: React.FC<{dur: number; tag: string; line1: string; line2: string; l2At?: number; part?: string; line0?: string}> = ({dur, tag, line1, line2, l2At = 14, part, line0}) => {
   const {v, frame} = useEnvelope(dur, 10);
   const ease = (a: number, b: number) => interpolate(frame, [a, b], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
   const line = ease(0, 10);
@@ -163,7 +163,8 @@ export const TitleIntro: React.FC<{dur: number; tag: string; line1: string; line
         <div style={{position: 'absolute', left: '50%', top: -10, height: 6, borderRadius: 3, width: 900 * line, transform: 'translateX(-50%)', background: 'linear-gradient(90deg,transparent,#F7D774,#FFF1B8,#F7D774,transparent)', boxShadow: '0 0 24px rgba(247,215,116,0.9)'}} />
         <Card style={{padding: "14px 26px 16px", textAlign: 'center', position: 'relative', overflow: 'hidden', boxShadow: `0 18px 50px rgba(0,0,0,0.45), 0 0 ${60 * glow}px rgba(247,215,116,${0.55 * glow})`}}>
           <div style={{display: 'inline-block', background: GOLD_SOLID, color: '#2a1a00', borderRadius: 14, padding: '4px 16px', fontFamily: FONT2, fontWeight: 700, fontSize: 24, letterSpacing: 2, textTransform: 'uppercase', ...popStyle(tagP)}}>{part && <span style={{fontFamily: FONT, fontWeight: 900, fontSize: 36, letterSpacing: 1, marginRight: 14, verticalAlign: -3}}>{part}</span>}{tag}</div>
-          <div style={{fontFamily: FONT, fontWeight: 900, fontSize: fit(line1, 80), lineHeight: 1.05, color: 'white', marginTop: 8, whiteSpace: 'nowrap', ...slam(6)}}>{line1}</div>
+          {line0 && <div style={{fontFamily: FONT, fontWeight: 900, fontSize: fit(line0, 60), lineHeight: 1.05, color: 'white', marginTop: 8, whiteSpace: 'nowrap', ...slam(5)}}>{line0}</div>}
+          <div style={{fontFamily: FONT, fontWeight: 900, fontSize: fit(line1, 80), lineHeight: 1.05, color: 'white', marginTop: line0 ? 2 : 8, whiteSpace: 'nowrap', ...slam(6)}}>{line1}</div>
           <div style={{marginTop: 2, ...slam(l2At)}}><GoldText size={fit(line2, 96)} style={{whiteSpace: 'nowrap'}}>{line2}</GoldText></div>
           <Shine progress={sh} />
         </Card>
