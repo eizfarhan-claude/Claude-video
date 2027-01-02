@@ -1,0 +1,614 @@
+{
+ "fps": 30,
+ "durationInFrames": 1110,
+ "clips": [
+  {
+   "section": "hook",
+   "srcFrom": 1654,
+   "durationInFrames": 116,
+   "outFrom": 0
+  },
+  {
+   "section": "kerja",
+   "srcFrom": 1770,
+   "durationInFrames": 146,
+   "outFrom": 116
+  },
+  {
+   "section": "pencen",
+   "srcFrom": 1916,
+   "durationInFrames": 107,
+   "outFrom": 262
+  },
+  {
+   "section": "pencen",
+   "srcFrom": 2033,
+   "durationInFrames": 79,
+   "outFrom": 369
+  },
+  {
+   "section": "maksud",
+   "srcFrom": 2175,
+   "durationInFrames": 130,
+   "outFrom": 448
+  },
+  {
+   "section": "pasif",
+   "srcFrom": 2313,
+   "durationInFrames": 47,
+   "outFrom": 578
+  },
+  {
+   "section": "pasif",
+   "srcFrom": 2370,
+   "durationInFrames": 121,
+   "outFrom": 625
+  },
+  {
+   "section": "tanya",
+   "srcFrom": 2491,
+   "durationInFrames": 82,
+   "outFrom": 746
+  },
+  {
+   "section": "emas",
+   "srcFrom": 12649,
+   "durationInFrames": 150,
+   "outFrom": 828
+  },
+  {
+   "section": "cta",
+   "srcFrom": 14644,
+   "durationInFrames": 12,
+   "outFrom": 978
+  },
+  {
+   "section": "cta",
+   "srcFrom": 14659,
+   "durationInFrames": 120,
+   "outFrom": 990
+  }
+ ],
+ "words": [
+  {
+   "text": "Katakan",
+   "start": 0.0,
+   "end": 0.478,
+   "section": "hook"
+  },
+  {
+   "text": "anda",
+   "start": 0.375,
+   "end": 0.693,
+   "section": "hook"
+  },
+  {
+   "text": "dah",
+   "start": 0.695,
+   "end": 0.953,
+   "section": "hook"
+  },
+  {
+   "text": "mula",
+   "start": 0.955,
+   "end": 1.353,
+   "section": "hook"
+  },
+  {
+   "text": "kerja",
+   "start": 1.355,
+   "end": 1.693,
+   "section": "hook"
+  },
+  {
+   "text": "kerajaan",
+   "start": 1.695,
+   "end": 2.233,
+   "section": "hook"
+  },
+  {
+   "text": "pada",
+   "start": 2.235,
+   "end": 2.453,
+   "section": "hook"
+  },
+  {
+   "text": "umur",
+   "start": 2.455,
+   "end": 2.753,
+   "section": "hook"
+  },
+  {
+   "text": "25",
+   "start": 2.755,
+   "end": 2.993,
+   "section": "hook"
+  },
+  {
+   "text": "tahun,",
+   "start": 2.995,
+   "end": 3.553,
+   "section": "hook"
+  },
+  {
+   "text": "bangun",
+   "start": 3.867,
+   "end": 4.285,
+   "section": "kerja"
+  },
+  {
+   "text": "pagi,",
+   "start": 4.175,
+   "end": 4.573,
+   "section": "kerja"
+  },
+  {
+   "text": "redah",
+   "start": 4.575,
+   "end": 4.913,
+   "section": "kerja"
+  },
+  {
+   "text": "jam,",
+   "start": 4.915,
+   "end": 5.113,
+   "section": "kerja"
+  },
+  {
+   "text": "balik",
+   "start": 5.235,
+   "end": 5.573,
+   "section": "kerja"
+  },
+  {
+   "text": "petang,",
+   "start": 5.575,
+   "end": 6.033,
+   "section": "kerja"
+  },
+  {
+   "text": "hari",
+   "start": 6.035,
+   "end": 6.433,
+   "section": "kerja"
+  },
+  {
+   "text": "demi",
+   "start": 6.435,
+   "end": 6.793,
+   "section": "kerja"
+  },
+  {
+   "text": "hari,",
+   "start": 6.795,
+   "end": 7.053,
+   "section": "kerja"
+  },
+  {
+   "text": "tahun",
+   "start": 7.275,
+   "end": 7.613,
+   "section": "kerja"
+  },
+  {
+   "text": "demi",
+   "start": 7.615,
+   "end": 7.873,
+   "section": "kerja"
+  },
+  {
+   "text": "tahun.",
+   "start": 7.875,
+   "end": 8.233,
+   "section": "kerja"
+  },
+  {
+   "text": "Untuk",
+   "start": 8.733,
+   "end": 9.071,
+   "section": "pencen"
+  },
+  {
+   "text": "dapatkan",
+   "start": 9.055,
+   "end": 9.473,
+   "section": "pencen"
+  },
+  {
+   "text": "pencen",
+   "start": 9.475,
+   "end": 9.813,
+   "section": "pencen"
+  },
+  {
+   "text": "secara",
+   "start": 9.815,
+   "end": 10.533,
+   "section": "pencen"
+  },
+  {
+   "text": "purata",
+   "start": 10.535,
+   "end": 11.013,
+   "section": "pencen"
+  },
+  {
+   "text": "RM5,000",
+   "start": 11.015,
+   "end": 11.773,
+   "section": "pencen"
+  },
+  {
+   "text": "sebulan,",
+   "start": 11.775,
+   "end": 12.233,
+   "section": "pencen"
+  },
+  {
+   "text": "anda",
+   "start": 12.235,
+   "end": 12.433,
+   "section": "pencen"
+  },
+  {
+   "text": "perlu",
+   "start": 12.435,
+   "end": 12.713,
+   "section": "pencen"
+  },
+  {
+   "text": "berkhidmat",
+   "start": 12.715,
+   "end": 13.233,
+   "section": "pencen"
+  },
+  {
+   "text": "lebih",
+   "start": 13.235,
+   "end": 13.433,
+   "section": "pencen"
+  },
+  {
+   "text": "kurang",
+   "start": 13.435,
+   "end": 13.833,
+   "section": "pencen"
+  },
+  {
+   "text": "30",
+   "start": 13.835,
+   "end": 14.333,
+   "section": "pencen"
+  },
+  {
+   "text": "tahun.",
+   "start": 14.335,
+   "end": 14.793,
+   "section": "pencen"
+  },
+  {
+   "text": "Maksudnya",
+   "start": 14.933,
+   "end": 15.351,
+   "section": "maksud"
+  },
+  {
+   "text": "bila",
+   "start": 15.321,
+   "end": 15.559,
+   "section": "maksud"
+  },
+  {
+   "text": "duit",
+   "start": 15.561,
+   "end": 15.859,
+   "section": "maksud"
+  },
+  {
+   "text": "itu",
+   "start": 15.861,
+   "end": 15.979,
+   "section": "maksud"
+  },
+  {
+   "text": "dah",
+   "start": 15.981,
+   "end": 16.119,
+   "section": "maksud"
+  },
+  {
+   "text": "masuk,",
+   "start": 16.121,
+   "end": 16.479,
+   "section": "maksud"
+  },
+  {
+   "text": "anda",
+   "start": 16.621,
+   "end": 16.959,
+   "section": "maksud"
+  },
+  {
+   "text": "dah",
+   "start": 16.961,
+   "end": 17.279,
+   "section": "maksud"
+  },
+  {
+   "text": "sampai",
+   "start": 17.281,
+   "end": 17.659,
+   "section": "maksud"
+  },
+  {
+   "text": "hujung",
+   "start": 17.661,
+   "end": 18.319,
+   "section": "maksud"
+  },
+  {
+   "text": "usia",
+   "start": 18.321,
+   "end": 18.659,
+   "section": "maksud"
+  },
+  {
+   "text": "bekerja.",
+   "start": 18.661,
+   "end": 19.179,
+   "section": "maksud"
+  },
+  {
+   "text": "Pendapatan",
+   "start": 19.267,
+   "end": 19.605,
+   "section": "pasif"
+  },
+  {
+   "text": "pasif?",
+   "start": 19.548,
+   "end": 19.926,
+   "section": "pasif"
+  },
+  {
+   "text": "Yes.",
+   "start": 20.028,
+   "end": 20.466,
+   "section": "pasif"
+  },
+  {
+   "text": "Tapi",
+   "start": 20.688,
+   "end": 20.986,
+   "section": "pasif"
+  },
+  {
+   "text": "anda",
+   "start": 20.988,
+   "end": 21.266,
+   "section": "pasif"
+  },
+  {
+   "text": "tukar",
+   "start": 21.268,
+   "end": 21.746,
+   "section": "pasif"
+  },
+  {
+   "text": "30",
+   "start": 21.748,
+   "end": 22.006,
+   "section": "pasif"
+  },
+  {
+   "text": "tahun",
+   "start": 22.008,
+   "end": 22.406,
+   "section": "pasif"
+  },
+  {
+   "text": "hidup",
+   "start": 22.408,
+   "end": 22.726,
+   "section": "pasif"
+  },
+  {
+   "text": "anda",
+   "start": 22.728,
+   "end": 22.946,
+   "section": "pasif"
+  },
+  {
+   "text": "untuk",
+   "start": 22.948,
+   "end": 23.666,
+   "section": "pasif"
+  },
+  {
+   "text": "dapatkannya.",
+   "start": 23.668,
+   "end": 24.346,
+   "section": "pasif"
+  },
+  {
+   "text": "Dan",
+   "start": 24.867,
+   "end": 25.025,
+   "section": "tanya"
+  },
+  {
+   "text": "bukan",
+   "start": 24.968,
+   "end": 25.266,
+   "section": "tanya"
+  },
+  {
+   "text": "semua",
+   "start": 25.268,
+   "end": 25.826,
+   "section": "tanya"
+  },
+  {
+   "text": "orang",
+   "start": 25.828,
+   "end": 26.226,
+   "section": "tanya"
+  },
+  {
+   "text": "kerja",
+   "start": 26.228,
+   "end": 26.726,
+   "section": "tanya"
+  },
+  {
+   "text": "kerajaan",
+   "start": 26.728,
+   "end": 27.246,
+   "section": "tanya"
+  },
+  {
+   "text": "kan?",
+   "start": 27.248,
+   "end": 27.406,
+   "section": "tanya"
+  },
+  {
+   "text": "Anda",
+   "start": 27.6,
+   "end": 27.778,
+   "section": "emas"
+  },
+  {
+   "text": "simpan",
+   "start": 27.721,
+   "end": 28.159,
+   "section": "emas"
+  },
+  {
+   "text": "emas",
+   "start": 28.161,
+   "end": 28.519,
+   "section": "emas"
+  },
+  {
+   "text": "dan",
+   "start": 28.521,
+   "end": 28.859,
+   "section": "emas"
+  },
+  {
+   "text": "dalam",
+   "start": 28.861,
+   "end": 29.279,
+   "section": "emas"
+  },
+  {
+   "text": "masa",
+   "start": 29.281,
+   "end": 29.499,
+   "section": "emas"
+  },
+  {
+   "text": "yang",
+   "start": 29.501,
+   "end": 29.719,
+   "section": "emas"
+  },
+  {
+   "text": "sama",
+   "start": 29.721,
+   "end": 29.939,
+   "section": "emas"
+  },
+  {
+   "text": "anda",
+   "start": 29.941,
+   "end": 30.519,
+   "section": "emas"
+  },
+  {
+   "text": "jana",
+   "start": 30.521,
+   "end": 31.199,
+   "section": "emas"
+  },
+  {
+   "text": "pendapatan",
+   "start": 31.581,
+   "end": 32.159,
+   "section": "emas"
+  },
+  {
+   "text": "pasif.",
+   "start": 32.161,
+   "end": 32.539,
+   "section": "emas"
+  },
+  {
+   "text": "Kalau",
+   "start": 32.728,
+   "end": 33.146,
+   "section": "cta"
+  },
+  {
+   "text": "anda",
+   "start": 33.148,
+   "end": 33.606,
+   "section": "cta"
+  },
+  {
+   "text": "berminat,",
+   "start": 33.608,
+   "end": 34.266,
+   "section": "cta"
+  },
+  {
+   "text": "nak",
+   "start": 34.268,
+   "end": 34.546,
+   "section": "cta"
+  },
+  {
+   "text": "tahu",
+   "start": 34.548,
+   "end": 34.806,
+   "section": "cta"
+  },
+  {
+   "text": "lebih",
+   "start": 34.808,
+   "end": 35.106,
+   "section": "cta"
+  },
+  {
+   "text": "lanjut,",
+   "start": 35.108,
+   "end": 35.566,
+   "section": "cta"
+  },
+  {
+   "text": "komen",
+   "start": 35.568,
+   "end": 35.826,
+   "section": "cta"
+  },
+  {
+   "text": "berminat",
+   "start": 35.828,
+   "end": 36.326,
+   "section": "cta"
+  },
+  {
+   "text": "di",
+   "start": 36.328,
+   "end": 36.426,
+   "section": "cta"
+  },
+  {
+   "text": "bawah.",
+   "start": 36.428,
+   "end": 36.786,
+   "section": "cta"
+  }
+ ]
+}

@@ -2,7 +2,9 @@
 RobustVideoMatting (raw/rvm.onnx) on a crop around the speaker; only frames used by the EDL are processed, frame numbers
 stay identical to source/video.mp4, so the edit/graphics need no change. Writes shard files; join with ffmpeg concat.
 usage: studio-bg.py <id> <plate.png> <shard> <nshards> <outdir> | studio-bg.py <id> <plate> still <outdir> <frame>...
-Frames outside the EDL are written as the bare plate."""
+Frames outside the EDL are written as the bare plate.
+TT=data/<id>/tt.json: TikTok version -> 1080x1920 (x window TTX, plate moved TTS px left so the shelf sits behind the speaker),
+only the frames of those shorts; cut-outs for their hooks in public/<id>t/fg."""
 import os,sys,json,subprocess,numpy as np,cv2,onnxruntime as ort
 vid,plate,mode=sys.argv[1:4]
 W,H=1920,1080; X0,X1,Y0,Y1=352,1408,216,1080                    # crop fed to the matting net
@@ -14,6 +16,10 @@ LOOK={'A':dict(wood=('wood_table_worn',0,1.25),rim=(52,110,165),glow=.30,desk=(5
       'C':dict(wood=('wood_table_worn',0,.95),crop=(.17,0,.99,.82),rim=(150,110,80),glow=.12,desk=(38,56,84)),
       'D':dict(wood=('oak_veneer_01',1,1.12),rim=(70,78,84),glow=.0,gain=.90,desk=(110,150,188),sh=.34),
       'E':dict(wood=('wood_table_001',1,.85),crop=(.03,0,.97,.94),rim=(50,120,200),glow=.38,desk=(30,36,46))}
+TT=os.environ.get('TT'); TTX=int(os.environ.get('TTX',560)); TTS=int(os.environ.get('TTS',580))
+def port(im):                                            # portrait window, upscaled + lightly sharpened
+    q=cv2.resize(im[:,TTX:TTX+608],(1080,1920),interpolation=cv2.INTER_LANCZOS4).astype(np.float32); c=q[...,:3]; q[...,:3]=c+.35*(c-cv2.GaussianBlur(c,(0,0),2.0))
+    return q.clip(0,255).astype(np.uint8)
 LK=dict(crop=None,gain=1.0,sh=.20,gamma=1.0,sat=1.0,key=1.0); LK.update(LOOK.get(plate.rsplit('.',1)[0][-1],LOOK['A'])); LK.update(json.loads(os.environ.get('LOOK','{}')))
 def desk_plate():
     f,rot,g=LK['wood']; t=cv2.imread(f'data/desk/{f}.jpg'); t=cv2.rotate(t,cv2.ROTATE_90_CLOCKWISE) if rot else t
@@ -29,6 +35,7 @@ def plate_img():
     p=cv2.resize(p,(W,int(p.shape[0]*W/p.shape[1])),interpolation=cv2.INTER_AREA); o=(p.shape[0]-H)//2; p=p[o:o+H] if o>=0 else cv2.resize(p,(W,H))
     q=p.astype(np.float32); p=np.clip(q+.55*(q-cv2.GaussianBlur(q,(0,0),1.6)),0,255)   # owner wants the background SHARP: no depth-of-field blur
     p=255*(p/255)**LK['gamma']; l=p.mean(2,keepdims=True); p=np.clip(l+(p-l)*LK['sat'],0,255)      # brighter / richer plate
+    if TT: p=np.hstack([p[:,TTS:],p[:,:TTS]])
     yy,xx=np.mgrid[0:H,0:W].astype(np.float32)
     glow=np.exp(-(((xx-800)/620)**2+((yy-430)/430)**2))[...,None]            # background light behind the speaker
     p=p*LK['gain']*(1.02+LK['glow']*glow)+np.array([10,20,30],np.float32)*glow*(LK['glow']>0)
@@ -114,28 +121,33 @@ if mode=='still':
     for n in map(int,sys.argv[5:]):
         rec=zero()
         for k in range(n-8,n+1): im,m,rec=frame(read(k),rec)
-        print('skin lost',n,clean.lost,'laptop',lap_track.p.round(1),round(lap_track.v,2)); cv2.imwrite(f'{sys.argv[4]}/s{n:06d}.png',im)
+        print('skin lost',n,clean.lost,'laptop',lap_track.p.round(1),round(lap_track.v,2)); cv2.imwrite(f'{sys.argv[4]}/s{n:06d}.png',port(im) if TT else im)
     print('s/frame',(time.time()-T)/9/len(sys.argv[5:])); sys.exit()
 k,N,out=int(mode),int(sys.argv[4]),sys.argv[5]
 clips=json.load(open(f'src/videos/{vid}/edl.json'))['clips']; total=int(cap.get(cv2.CAP_PROP_FRAME_COUNT))
-use=np.zeros(total,bool)
+use=np.zeros(total,bool); focus=set(range(0,140))|{12075}   # intro cut-outs + thumbnail frame
+if TT:
+    clips=[]; focus=set()
+    for v in json.load(open(TT))['videos']:
+        q=json.load(open(f'src/videos/{v}/edl.json'))['clips']; clips+=q; h=[c for c in q if c['section']=='hook']
+        for c in h: focus|=set(range(c['srcFrom'],c['srcFrom']+c['durationInFrames']+10))
+DST=f'public/{vid}t' if TT else f'public/{vid}'; os.makedirs(DST+'/fg',exist_ok=True)
 for i,c in enumerate(clips): use[max(0,c['srcFrom']-2):c['srcFrom']+c['durationInFrames']+(50 if i==len(clips)-1 else 3)]=True
 cs=np.cumsum(use); a=int(np.searchsorted(cs,cs[-1]*k/N)) if k else 0; b=int(np.searchsorted(cs,cs[-1]*(k+1)/N)) if k<N-1 else total
 a=(a//15)*15; b=(b//15)*15 if k<N-1 else total
-p=subprocess.Popen(['ffmpeg','-y','-v','error','-f','rawvideo','-pix_fmt','bgr24','-s','1920x1080','-r','30','-i','-','-an','-c:v','libx264','-preset','veryfast','-crf','17','-g','15','-threads','2','-pix_fmt','yuv420p',f'{out}/bg{k}.mp4'],stdin=subprocess.PIPE)
-rec=zero(); BGu=BG.clip(0,255).astype(np.uint8).tobytes(); done=0
-focus=set(range(0,140))|{12075}   # intro cut-outs + thumbnail frame
+p=subprocess.Popen(['ffmpeg','-y','-v','error','-f','rawvideo','-pix_fmt','bgr24','-s','1080x1920' if TT else '1920x1080','-r','30','-i','-','-an','-c:v','libx264','-preset','veryfast','-crf','17','-g','15','-threads','2','-pix_fmt','yuv420p',f'{out}/bg{k}.mp4'],stdin=subprocess.PIPE)
+rec=zero(); BGu=BG.clip(0,255).astype(np.uint8); BGu=(port(BGu) if TT else BGu).tobytes(); done=0
 for n in range(a,b):
     if not use[n]: p.stdin.write(BGu); rec=zero() if n and use[n-1] else rec; continue
     f=read(n)
     if n==a or not use[n-1]:
         for _ in range(4): _,_,rec=frame(f,rec)                              # warm up the recurrent state
-    im,m,rec=frame(f,rec); p.stdin.write(im.tobytes()); done+=1
+    im,m,rec=frame(f,rec); p.stdin.write((port(im) if TT else im).tobytes()); done+=1
     e=max(m[:,:3].max(),m[:,-3:].max(),m[:3].max())
     if clean.lost>25: print('SKIN',n,int(clean.lost),flush=True)
     if e>.5: print('EDGE',n,round(float(e),2),flush=True)
     if n in focus:                                                            # cut-out for the intro focus (speaker + desk)
         al=np.zeros((H,W),np.float32); al[Y0:Y1,X0:X1]=m; al[DESK:]=1   # speaker + laptop + desk
-        cv2.imwrite(f'public/{vid}/fg/{n}.webp',np.dstack([im,(al*255).astype(np.uint8)]),[cv2.IMWRITE_WEBP_QUALITY,92])
+        rgba=np.dstack([im,(al*255).astype(np.uint8)]); cv2.imwrite(f'{DST}/fg/{n}.webp',port(rgba) if TT else rgba,[cv2.IMWRITE_WEBP_QUALITY,92])
     if done%300==0: print(k,done,n,flush=True)
 p.stdin.close(); p.wait(); print(k,'done',done,flush=True)

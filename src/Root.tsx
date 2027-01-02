@@ -25,6 +25,7 @@ import {AkaunGap, v26} from './videos/v26';
 import {ZakatEmas, v27} from './videos/v27';
 import {DividenAsb, v28} from './videos/v28';
 import {EmpatJalan, v68} from './videos/v68';
+import {TT1, TT2, TT3, TT4, TT5, TT6} from './videos/tt68';
 
 const defaults: EditProps = {preview: false, showSafeZones: false, hq: false};
 const common = {width: 1080, height: 1920, fps: 30, defaultProps: defaults};
@@ -55,5 +56,8 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="ZakatEmas" component={ZakatEmas} durationInFrames={v27.tl.total} {...common} />
     <Composition id="DividenAsb" component={DividenAsb} durationInFrames={v28.tl.total} {...common} />
     <Composition id="EmpatJalan" component={EmpatJalan} durationInFrames={v68.tl.total} {...common} width={1920} height={1080} />
+    {([['TTEmpatJalan', TT1], ['TTPencen', TT2], ['TTHartanah', TT3], ['TTSimpanan', TT4], ['TTFormula', TT5], ['TTTanpaStok', TT6]] as const).map(([id, t]) => (
+      <Composition key={id} id={id} component={t.C} durationInFrames={t.def.tl.total} {...common} />
+    ))}
   </>
 );
