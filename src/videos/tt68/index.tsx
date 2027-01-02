@@ -39,7 +39,9 @@ const make = (edl: unknown, caps: unknown, title: Title, music: number, build: (
   const zoom: Record<string, number[]> = {hook: [1]};
   [...new Set(tl.words.map((w) => w.section))].slice(1).forEach((s, i) => { zoom[s] = i % 2 ? [1, 1.05] : [1.06, 1.0]; });
   const def: VideoDef = {id: 'v68t', tl, Overlays, sfx, punches: [...ticks, ...coins], zoom, music: {file: 'bgm.mp3', startAt: music, gain: 0.5}, focus: {to: hookEnd}};
-  return {def, C: (p) => <Edit def={def} {...p} />};
+  // props {"room": true} = the original room (scripts/tt-room.sh) instead of the studio plate
+  const roomDef: VideoDef = {...def, id: 'v68r'};
+  return {def, C: (p) => <Edit def={(p as EditProps & {room?: boolean}).room ? roomDef : def} {...p} />};
 };
 
 const cta = (t: Timeline, until = 9999): GItem => ({from: t.sectionStart('cta') + 0.05, to: until, render: (d, r) => (
