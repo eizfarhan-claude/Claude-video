@@ -20,7 +20,7 @@ type Cards = {items: GItem[]; ticks: number[]; coins?: number[]};
 const make = (edl: unknown, caps: unknown, title: Title, music: number, build: (t: Timeline) => Cards): {def: VideoDef; C: React.FC<EditProps>} => {
   const tl = makeTimeline({...(edl as Edl), words: caps as Word[]}, 20);
   const {items, ticks, coins = []} = build(tl);
-  const hookEnd = tl.sectionEnd('hook') + 0.1;
+  const hookEnd = tl.edl.clips.find((c) => c.section !== 'hook')!.outFrom / 30;      // exactly on the cut: cut-outs exist for the hook frames only
   const all: GItem[] = [{from: 0, to: hookEnd, render: (d) => <TitleIntro dur={d} {...title} l2At={14} />}, ...items];
   const sfx: Sfx[] = [
     {t: 0, f: 'whoosh_impact', v: 0.26}, {t: 0.1, f: 'tech_slide', v: 0.12}, {t: 0.2, f: 'zoom_impact', v: 0.18}, {t: 0.47, f: 'impact_deep', v: 0.13}, {t: 0.7, f: 'sparkle', v: 0.12},

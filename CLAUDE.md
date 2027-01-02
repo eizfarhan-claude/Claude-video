@@ -74,3 +74,8 @@ Owner's timestamps ("0.58", "1.01") are m.ss on the delivered video = output sec
   look in `LOOK`); desk = photo wood in `data/desk` (Poly Haven, CC0); the real laptop is kept in front (tracked polygon on `laptop_ref.png`).
   Background and cut-out must be SHARP (owner: "sharpkan"). Offer background choices as labelled still images first.
   Test stills on hands-up / chair-visible frames first; `SKIN` lines in the log = face or hand was cut.
+
+# TikTok cut-downs of a landscape video (v69–v74 from v68, Januari 2027 — owner: "cut buat TT content, tunjuk muka dan tulisan bergerak")
+- Word ranges of the parent's captions in `data/<parent>/tt.json` → `scripts/tt-cuts.py` (EDL + captions; `edges` = hand-set cut points); check every short with ASR.
+- Portrait source `public/<parent>t/source/video.mp4`: `TT=data/<id>/tt.json scripts/studio-bg.py …` in 3 shards (plate moved so the gold-bar shelf sits behind the speaker).
+- Moving text = `Kinetic` (`src/engine/kinetic.tsx`), cards in the top band, `NamePill` when no card is on; all six in `src/videos/tt68/index.tsx`.

@@ -96,7 +96,7 @@ export const Kinetic: React.FC<{words: Word[]; hot: RegExp; total: number}> = ({
 
 /** dark fade behind the moving text (chest and below), face untouched */
 export const KineticShade: React.FC = () => (
-  <div style={{position: 'absolute', inset: 0, background: 'linear-gradient(180deg, rgba(6,7,12,0) 57%, rgba(6,7,12,0.62) 66%, rgba(6,7,12,0.72) 78%, rgba(6,7,12,0.82) 100%)'}} />
+  <div style={{position: 'absolute', inset: 0, background: 'linear-gradient(180deg, rgba(6,7,12,0) 57%, rgba(6,7,12,0.30) 66%, rgba(6,7,12,0.32) 78%, rgba(6,7,12,0.45) 100%)'}} />
 );
 
 /** small name pill in the top band, only while no card is there */
