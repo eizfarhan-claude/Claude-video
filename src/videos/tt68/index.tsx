@@ -62,7 +62,7 @@ export const TT1 = make(e69, c69, {tag: 'Pendapatan pasif', line1: '4 JALAN UNTU
 });
 
 /* 2 — pencen */
-export const TT2 = make(e70, c70, {part: 'PART 1', tag: 'Pencen', line0: '4 JALAN BINA', line1: 'PENDAPATAN PASIF', line2: 'RM5,000 SEBULAN?'}, 30, (t) => {
+export const TT2 = make(e70, c70, {part: 'PART 1', tag: '4 jalan pendapatan pasif', line0: 'NAK RM5,000 SEBULAN?', line1: 'JALAN PERTAMA', line2: 'PENCEN'}, 30, (t) => {
   const {at, sectionStart: S, sectionEnd: E} = t;
   // tile 4 is only a "?" (owner: ramai belum tahu)
   const q = at('topik', 'empat');
@@ -79,7 +79,7 @@ export const TT2 = make(e70, c70, {part: 'PART 1', tag: 'Pencen', line0: '4 JALA
 });
 
 /* 3 — hartanah */
-export const TT3 = make(e71, c71, {part: 'PART 2', tag: 'Hartanah', line1: 'NAK RM5,000 SEBULAN?', line2: 'PERLU BERAPA RUMAH?'}, 60, (t) => {
+export const TT3 = make(e71, c71, {part: 'PART 2', tag: '4 jalan pendapatan pasif', line0: 'NAK RM5,000 SEBULAN?', line1: 'JALAN KEDUA', line2: 'HARTANAH'}, 60, (t) => {
   const {at, sectionStart: S, sectionEnd: E} = t;
   const f = [at('fikir', 'deposit'), at('fikir', 'guaman'), at('fikir', 'pinjaman')], k = [at('kerja', 'cari'), at('kerja', 'kejar'), at('kerja', 'baiki')];
   return {items: [
@@ -92,10 +92,11 @@ export const TT3 = make(e71, c71, {part: 'PART 2', tag: 'Hartanah', line1: 'NAK 
 });
 
 /* 4 — simpanan RM1.2 juta */
-export const TT4 = make(e72, c72, {part: 'PART 3', tag: 'Simpanan + dividen', line1: 'NAK RM5,000 SEBULAN?', line2: 'SIMPAN BERAPA?'}, 90, (t) => {
+export const TT4 = make(e72, c72, {part: 'PART 3', tag: '4 jalan pendapatan pasif', line0: 'NAK RM5,000 SEBULAN?', line1: 'JALAN KETIGA', line2: 'ASB'}, 90, (t) => {
   const {at, sectionStart: S, sectionEnd: E} = t;
   const j = at('dividen', 'rm1.2'), b6 = at('simpan', '600'), y50 = at('simpan', '50');
   return {items: [
+    {from: at('jom', 'rm5,000') - 0.1, to: E('jom') + 0.05, render: (d, r) => <CalcCard dur={d} label="Perlu dalam setahun" a="RM5,000" aAt={2} b="12 bulan" bAt={r(at('jom', 'sebulan'))} result={60000} rAt={r(at('jom', 'rm60,000'))} />},
     {from: S('dividen') + 0.05, to: j - 0.15, render: (d) => <TitleCard dur={d} icon={<IconCoin size={84} />} label="RM60,000 setahun, dividen 5%" title="PERLU SIMPAN BERAPA?" gold={false} size={52} />},
     {from: j - 0.15, to: E('dividen') + 0.1, render: (d) => <BigStat dur={d} label="Jawapannya" value={1200000} prefix="RM" sub="RM1.2 juta" subAt={30} icon={<IconCoin size={92} />} />},
     {from: b6 - 0.1, to: E('simpan') + 0.1, render: (d, r) => <BigStat dur={d} label="Simpan RM2,000 setiap bulan" value={600} suffix=" BULAN" sub="iaitu 50 tahun" subAt={r(y50)} icon={<IconClock size={84} />} />},
@@ -105,10 +106,13 @@ export const TT4 = make(e72, c72, {part: 'PART 3', tag: 'Simpanan + dividen', li
 });
 
 /* 5 — formula bisnes simpanan emas */
-export const TT5 = make(e73, c73, {part: 'PART 4', tag: 'Bisnes simpanan emas', line1: 'RAMAI NAK EMAS,', line2: 'TAK TAHU NAK MULA'}, 120, (t) => {
+export const TT5 = make(e73, c73, {part: 'PART 4', tag: '4 jalan pendapatan pasif', line0: 'RAMAI BELUM TAHU', line1: 'JALAN KEEMPAT', line2: '?'}, 120, (t) => {
   const {at, sectionStart: S, sectionEnd: E} = t;
   const q = at('formula', 'rm250'), p2 = at('formula', '2%'), rr = at('formula', 'rm5,000');
   return {items: [
+    // the answer appears only when he says it (title and cover keep the "?")
+    {from: S('jawab') + 0.05, to: E('jawab') + 0.1, render: (d, r) => <StepCard dur={d} n={4} total={4} solo="Jalan 4" title="BISNES SIMPANAN EMAS" sub="bersama Public Gold" subAt={r(at('jawab', 'public'))} />},
+    {from: S('nak') + 0.05, to: E('nak') + 0.05, render: (d) => <TitleCard dur={d} icon={<IconCoin size={84} />} label="Ramai nak emas, tapi" title="TAK TAHU NAK MULA" size={56} />},
     {from: at('tugas', 'dealer') - 0.1, to: E('tugas') + 0.05, render: (d, r) => <ChecklistCard dur={d} label="Tugas dealer" rows={[{text: 'Bantu mereka mula', at: r(at('tugas', 'bantu'))}, {text: 'Teman terus menyimpan', at: r(at('tugas', 'teman'))}]} />},
     {from: at('insentif', 'public') - 0.05, to: E('insentif') + 0.1, render: (d, r) => <TitleCard dur={d} icon={<IconGift size={84} />} label="Pelanggan beli emas" title="DEALER DAPAT INSENTIF" size={50} sub="setiap kali mereka menyimpan" subAt={r(at('insentif', 'setiap', 1))} />},
     {from: q - 0.15, to: E('formula') + 0.1, render: (d, r) => <CalcCard dur={d} label="Contoh kiraan sebulan" a="1,000 × RM250" aAt={4} b="2%" bAt={r(p2)} result={5000} rAt={r(rr)} sub="pelanggan aktif × simpanan × insentif" subAt={r(p2) + 20} />},

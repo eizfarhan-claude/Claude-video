@@ -77,7 +77,8 @@ Owner's timestamps ("0.58", "1.01") are m.ss on the delivered video = output sec
 
 # Teks bergerak (kinetic text, from the audio of old videos)
 - Owner: same look as the skill `video-teks-bergerak-emas` (header + brown/gold text + real gold clips, no cartoon icons, no gold dust) but on PLAIN WHITE. Two versions: TikTok 9:16 and YouTube 16:9.
-- `data/teks/<id>.txt` -> `scripts/teks-bergerak/bina.py` (word times from the video's captions.json) -> `teks_bergerak.py … render` (`WIDE=1` = 16:9), then raise the audio to -15 LUFS.
+- `masa.py` (word times from the video's REAL audio) -> `data/teks/<id>.txt` -> `bina.py` -> `semak.py` (lines on screen too briefly) -> `teks_bergerak.py … test` -> `siap.sh` (both formats at -15 LUFS), all in `scripts/teks-bergerak/`.
+  The skill `video-teks-bergerak-emas` v2.0.0 holds the same files: keep the two in step.
 
 # TikTok cut-downs of a landscape video (v69–v74 from v68, Januari 2027 — owner: "cut buat TT content, tunjuk muka dan tulisan bergerak")
 - Word ranges of the parent's captions in `data/<parent>/tt.json` → `scripts/tt-cuts.py` (EDL + captions; `edges` = hand-set cut points); check every short with ASR.
@@ -89,4 +90,7 @@ Owner's timestamps ("0.58", "1.01") are m.ss on the delivered video = output sec
 - PART 1 opens with the original hook ("Cuba bayangkan setiap bulan masuk RM5,000…") and names the topic: 4 jalan bina pendapatan pasif RM5,000 sebulan
   (pencen, hartanah, ASB, dealer emas). They are 4 SEPARATE ways (owner), not one journey: `PathsCard`, never a connected line or a filling progress bar.
 - Original room instead of the studio: `scripts/tt-room.sh <id>` then `--props='{"room":true}'`. Render one video at a time (two at once = out of memory).
+- EVERY part says and shows which way it is (owner: "kenapa tiada jalan pertama, kedua…"): open on his own words "Jalan kedua, hartanah", title + cover `JALAN KEDUA / HARTANAH`.
+  Part 4 = `JALAN KEEMPAT / ?` in title, cover and caption; the answer card appears only when he says it.
+- Fast head/hand moves in the intro: `scripts/cutout-rvm.py` (no halo) instead of `cutout.py`.
 - New batches also go into the "Video Editor" artifact as jobs (preview, covers TT/IG, caption); its storage is 1 GB — ask the owner before deleting anything there.

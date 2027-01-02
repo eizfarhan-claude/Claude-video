@@ -1,625 +1,703 @@
 {
  "fps": 30,
- "durationInFrames": 1309,
+ "durationInFrames": 1451,
  "clips": [
   {
    "section": "hook",
+   "srcFrom": 5122,
+   "durationInFrames": 142,
+   "outFrom": 0
+  },
+  {
+   "section": "jom",
    "srcFrom": 5305,
    "durationInFrames": 188,
-   "outFrom": 0
+   "outFrom": 142
   },
   {
    "section": "dividen",
    "srcFrom": 5493,
    "durationInFrames": 139,
-   "outFrom": 188
+   "outFrom": 330
   },
   {
    "section": "dividen",
    "srcFrom": 5639,
    "durationInFrames": 157,
-   "outFrom": 327
+   "outFrom": 469
   },
   {
    "section": "cari",
    "srcFrom": 5796,
    "durationInFrames": 14,
-   "outFrom": 484
+   "outFrom": 626
   },
   {
    "section": "cari",
    "srcFrom": 5833,
    "durationInFrames": 61,
-   "outFrom": 498
+   "outFrom": 640
   },
   {
    "section": "simpan",
    "srcFrom": 5953,
    "durationInFrames": 133,
-   "outFrom": 559
+   "outFrom": 701
   },
   {
    "section": "simpan",
    "srcFrom": 6181,
    "durationInFrames": 88,
-   "outFrom": 692
+   "outFrom": 834
   },
   {
    "section": "semula",
    "srcFrom": 6269,
    "durationInFrames": 185,
-   "outFrom": 780
+   "outFrom": 922
   },
   {
    "section": "miss",
    "srcFrom": 6454,
    "durationInFrames": 26,
-   "outFrom": 965
+   "outFrom": 1107
   },
   {
    "section": "miss",
    "srcFrom": 6524,
    "durationInFrames": 154,
-   "outFrom": 991
+   "outFrom": 1133
   },
   {
    "section": "jauh",
    "srcFrom": 6678,
    "durationInFrames": 164,
-   "outFrom": 1145
+   "outFrom": 1287
   }
  ],
  "words": [
   {
-   "text": "Jom",
+   "text": "Jalan",
    "start": 0.0,
-   "end": 0.099,
+   "end": 0.238,
    "section": "hook"
+  },
+  {
+   "text": "ketiga,",
+   "start": 0.201,
+   "end": 0.659,
+   "section": "hook"
+  },
+  {
+   "text": "simpan",
+   "start": 0.721,
+   "end": 1.299,
+   "section": "hook"
+  },
+  {
+   "text": "duit",
+   "start": 1.301,
+   "end": 1.579,
+   "section": "hook"
+  },
+  {
+   "text": "dan",
+   "start": 1.581,
+   "end": 1.799,
+   "section": "hook"
+  },
+  {
+   "text": "biar",
+   "start": 1.801,
+   "end": 2.319,
+   "section": "hook"
+  },
+  {
+   "text": "dividen",
+   "start": 2.321,
+   "end": 2.779,
+   "section": "hook"
+  },
+  {
+   "text": "yang",
+   "start": 2.781,
+   "end": 2.939,
+   "section": "hook"
+  },
+  {
+   "text": "bayar",
+   "start": 2.941,
+   "end": 3.399,
+   "section": "hook"
+  },
+  {
+   "text": "anda",
+   "start": 3.401,
+   "end": 3.559,
+   "section": "hook"
+  },
+  {
+   "text": "setiap",
+   "start": 3.561,
+   "end": 4.339,
+   "section": "hook"
+  },
+  {
+   "text": "bulan.",
+   "start": 4.341,
+   "end": 4.699,
+   "section": "hook"
+  },
+  {
+   "text": "Jom",
+   "start": 4.733,
+   "end": 4.832,
+   "section": "jom"
   },
   {
    "text": "kita",
-   "start": 0.0,
-   "end": 0.099,
-   "section": "hook"
+   "start": 4.733,
+   "end": 4.832,
+   "section": "jom"
   },
   {
    "text": "kira",
-   "start": 0.08,
-   "end": 0.758,
-   "section": "hook"
+   "start": 4.814,
+   "end": 5.492,
+   "section": "jom"
   },
   {
    "text": "sama-sama.",
-   "start": 0.76,
-   "end": 1.618,
-   "section": "hook"
+   "start": 5.494,
+   "end": 6.352,
+   "section": "jom"
   },
   {
    "text": "RM5,000",
-   "start": 1.62,
-   "end": 2.578,
-   "section": "hook"
+   "start": 6.354,
+   "end": 7.312,
+   "section": "jom"
   },
   {
    "text": "sebulan",
-   "start": 2.58,
-   "end": 3.098,
-   "section": "hook"
+   "start": 7.314,
+   "end": 7.832,
+   "section": "jom"
   },
   {
    "text": "bermaksud",
-   "start": 3.1,
-   "end": 3.758,
-   "section": "hook"
+   "start": 7.834,
+   "end": 8.492,
+   "section": "jom"
   },
   {
    "text": "sekitar",
-   "start": 3.76,
-   "end": 4.258,
-   "section": "hook"
+   "start": 8.494,
+   "end": 8.992,
+   "section": "jom"
   },
   {
    "text": "RM60,000",
-   "start": 4.26,
-   "end": 5.018,
-   "section": "hook"
+   "start": 8.994,
+   "end": 9.752,
+   "section": "jom"
   },
   {
    "text": "untuk",
-   "start": 5.02,
-   "end": 5.318,
-   "section": "hook"
+   "start": 9.754,
+   "end": 10.052,
+   "section": "jom"
   },
   {
    "text": "setahun.",
-   "start": 5.32,
-   "end": 5.938,
-   "section": "hook"
+   "start": 10.054,
+   "end": 10.672,
+   "section": "jom"
   },
   {
    "text": "Dan",
-   "start": 6.267,
-   "end": 6.365,
+   "start": 11.0,
+   "end": 11.098,
    "section": "dividen"
   },
   {
    "text": "dividen",
-   "start": 6.34,
-   "end": 6.778,
+   "start": 11.074,
+   "end": 11.512,
    "section": "dividen"
   },
   {
    "text": "5%",
-   "start": 6.78,
-   "end": 7.258,
+   "start": 11.514,
+   "end": 11.992,
    "section": "dividen"
   },
   {
    "text": "setahun,",
-   "start": 7.26,
-   "end": 7.878,
+   "start": 11.994,
+   "end": 12.612,
    "section": "dividen"
   },
   {
    "text": "berapa",
-   "start": 7.88,
-   "end": 8.418,
+   "start": 12.614,
+   "end": 13.152,
    "section": "dividen"
   },
   {
    "text": "yang",
-   "start": 8.42,
-   "end": 8.578,
+   "start": 13.154,
+   "end": 13.312,
    "section": "dividen"
   },
   {
    "text": "anda",
-   "start": 8.58,
-   "end": 8.778,
+   "start": 13.314,
+   "end": 13.512,
    "section": "dividen"
   },
   {
    "text": "perlu",
-   "start": 8.78,
-   "end": 8.958,
+   "start": 13.514,
+   "end": 13.692,
    "section": "dividen"
   },
   {
    "text": "simpan",
-   "start": 8.96,
-   "end": 9.318,
+   "start": 13.694,
+   "end": 14.052,
    "section": "dividen"
   },
   {
    "text": "untuk",
-   "start": 9.32,
-   "end": 9.458,
+   "start": 14.054,
+   "end": 14.192,
    "section": "dividen"
   },
   {
    "text": "dapat",
-   "start": 9.46,
-   "end": 9.638,
+   "start": 14.194,
+   "end": 14.372,
    "section": "dividen"
   },
   {
    "text": "RM60,000?",
-   "start": 9.64,
-   "end": 10.458,
+   "start": 14.374,
+   "end": 15.192,
    "section": "dividen"
   },
   {
    "text": "Jawapannya",
-   "start": 10.6,
-   "end": 11.298,
+   "start": 15.334,
+   "end": 16.032,
    "section": "dividen"
   },
   {
    "text": "adalah",
-   "start": 11.3,
-   "end": 11.658,
+   "start": 16.034,
+   "end": 16.392,
    "section": "dividen"
   },
   {
    "text": "RM1.2",
-   "start": 11.66,
-   "end": 13.138,
+   "start": 16.394,
+   "end": 17.872,
    "section": "dividen"
   },
   {
    "text": "juta.",
-   "start": 13.14,
-   "end": 13.678,
+   "start": 17.874,
+   "end": 18.412,
    "section": "dividen"
   },
   {
    "text": "RM1.2",
-   "start": 13.74,
-   "end": 15.558,
+   "start": 18.474,
+   "end": 20.292,
    "section": "dividen"
   },
   {
    "text": "juta.",
-   "start": 15.56,
-   "end": 16.133,
+   "start": 20.294,
+   "end": 20.867,
    "section": "dividen"
   },
   {
    "text": "Macam",
-   "start": 16.34,
-   "end": 16.778,
+   "start": 21.074,
+   "end": 21.512,
    "section": "cari"
   },
   {
    "text": "mana",
-   "start": 16.78,
-   "end": 16.878,
+   "start": 21.514,
+   "end": 21.612,
    "section": "cari"
   },
   {
    "text": "nak",
-   "start": 16.88,
-   "end": 17.018,
+   "start": 21.614,
+   "end": 21.752,
    "section": "cari"
   },
   {
    "text": "cari",
-   "start": 17.02,
-   "end": 17.358,
+   "start": 21.754,
+   "end": 22.092,
    "section": "cari"
   },
   {
    "text": "RM1.2",
-   "start": 17.36,
-   "end": 17.958,
+   "start": 22.094,
+   "end": 22.692,
    "section": "cari"
   },
   {
    "text": "juta",
-   "start": 17.96,
-   "end": 18.318,
+   "start": 22.694,
+   "end": 23.052,
    "section": "cari"
   },
   {
    "text": "ni?",
-   "start": 18.32,
-   "end": 18.398,
+   "start": 23.054,
+   "end": 23.132,
    "section": "cari"
   },
   {
    "text": "Katakan",
-   "start": 18.64,
-   "end": 18.958,
+   "start": 23.374,
+   "end": 23.692,
    "section": "simpan"
   },
   {
    "text": "anda",
-   "start": 18.96,
-   "end": 19.198,
+   "start": 23.694,
+   "end": 23.932,
    "section": "simpan"
   },
   {
    "text": "sangat",
-   "start": 19.2,
-   "end": 19.538,
+   "start": 23.934,
+   "end": 24.272,
    "section": "simpan"
   },
   {
    "text": "berdisiplin",
-   "start": 19.54,
-   "end": 20.158,
+   "start": 24.274,
+   "end": 24.892,
    "section": "simpan"
   },
   {
    "text": "boleh",
-   "start": 20.16,
-   "end": 20.398,
+   "start": 24.894,
+   "end": 25.132,
    "section": "simpan"
   },
   {
    "text": "simpan",
-   "start": 20.4,
-   "end": 20.898,
+   "start": 25.134,
+   "end": 25.632,
    "section": "simpan"
   },
   {
    "text": "RM2,000",
-   "start": 20.9,
-   "end": 21.438,
+   "start": 25.634,
+   "end": 26.172,
    "section": "simpan"
   },
   {
    "text": "setiap",
-   "start": 21.44,
-   "end": 21.858,
+   "start": 26.174,
+   "end": 26.592,
    "section": "simpan"
   },
   {
    "text": "bulan",
-   "start": 21.86,
-   "end": 22.098,
+   "start": 26.594,
+   "end": 26.832,
    "section": "simpan"
   },
   {
    "text": "tanpa",
-   "start": 22.1,
-   "end": 22.578,
+   "start": 26.834,
+   "end": 27.312,
    "section": "simpan"
   },
   {
    "text": "miss.",
-   "start": 22.58,
-   "end": 22.798,
+   "start": 27.314,
+   "end": 27.532,
    "section": "simpan"
   },
   {
    "text": "Perlu",
-   "start": 22.94,
-   "end": 23.318,
+   "start": 27.674,
+   "end": 28.052,
    "section": "simpan"
   },
   {
    "text": "600",
-   "start": 23.32,
-   "end": 23.763,
+   "start": 28.054,
+   "end": 28.497,
    "section": "simpan"
   },
   {
    "text": "bulan",
-   "start": 23.764,
-   "end": 24.207,
+   "start": 28.498,
+   "end": 28.941,
    "section": "simpan"
   },
   {
    "text": "iaitu",
-   "start": 24.208,
-   "end": 24.65,
+   "start": 28.942,
+   "end": 29.384,
    "section": "simpan"
   },
   {
    "text": "50",
-   "start": 24.651,
-   "end": 25.094,
+   "start": 29.385,
+   "end": 29.828,
    "section": "simpan"
   },
   {
    "text": "tahun.",
-   "start": 25.095,
-   "end": 25.538,
+   "start": 29.829,
+   "end": 30.272,
    "section": "simpan"
   },
   {
    "text": "Katakan",
-   "start": 26.0,
-   "end": 26.718,
+   "start": 30.733,
+   "end": 31.451,
    "section": "semula"
   },
   {
    "text": "pula",
-   "start": 26.62,
-   "end": 26.998,
+   "start": 31.354,
+   "end": 31.732,
    "section": "semula"
   },
   {
    "text": "dividen",
-   "start": 27.0,
-   "end": 27.478,
+   "start": 31.734,
+   "end": 32.212,
    "section": "semula"
   },
   {
    "text": "itu",
-   "start": 27.48,
-   "end": 27.638,
+   "start": 32.214,
+   "end": 32.372,
    "section": "semula"
   },
   {
    "text": "anda",
-   "start": 27.64,
-   "end": 27.918,
+   "start": 32.374,
+   "end": 32.652,
    "section": "semula"
   },
   {
    "text": "simpan",
-   "start": 27.92,
-   "end": 28.458,
+   "start": 32.654,
+   "end": 33.192,
    "section": "semula"
   },
   {
    "text": "semula",
-   "start": 28.46,
-   "end": 28.998,
+   "start": 33.194,
+   "end": 33.732,
    "section": "semula"
   },
   {
    "text": "setiap",
-   "start": 29.0,
-   "end": 29.478,
+   "start": 33.734,
+   "end": 34.212,
    "section": "semula"
   },
   {
    "text": "bulan",
-   "start": 29.48,
-   "end": 29.818,
+   "start": 34.214,
+   "end": 34.552,
    "section": "semula"
   },
   {
    "text": "masih",
-   "start": 29.82,
-   "end": 30.298,
+   "start": 34.554,
+   "end": 35.032,
    "section": "semula"
   },
   {
    "text": "perlu",
-   "start": 30.3,
-   "end": 30.658,
+   "start": 35.034,
+   "end": 35.392,
    "section": "semula"
   },
   {
    "text": "lebih",
-   "start": 30.66,
-   "end": 30.878,
+   "start": 35.394,
+   "end": 35.612,
    "section": "semula"
   },
   {
    "text": "kurang",
-   "start": 30.88,
-   "end": 31.232,
+   "start": 35.614,
+   "end": 35.966,
    "section": "semula"
   },
   {
    "text": "25",
-   "start": 31.233,
-   "end": 31.585,
+   "start": 35.967,
+   "end": 36.319,
    "section": "semula"
   },
   {
    "text": "tahun.",
-   "start": 31.586,
-   "end": 31.938,
+   "start": 36.32,
+   "end": 36.672,
    "section": "semula"
   },
   {
    "text": "Dan",
-   "start": 32.46,
-   "end": 33.078,
+   "start": 37.194,
+   "end": 37.812,
    "section": "miss"
   },
   {
    "text": "itu",
-   "start": 33.08,
-   "end": 33.378,
+   "start": 37.814,
+   "end": 38.112,
    "section": "miss"
   },
   {
    "text": "pun",
-   "start": 33.38,
-   "end": 33.538,
+   "start": 38.114,
+   "end": 38.272,
    "section": "miss"
   },
   {
    "text": "kalau",
-   "start": 33.54,
-   "end": 33.798,
+   "start": 38.274,
+   "end": 38.532,
    "section": "miss"
   },
   {
    "text": "anda",
-   "start": 33.8,
-   "end": 34.158,
+   "start": 38.534,
+   "end": 38.892,
    "section": "miss"
   },
   {
    "text": "tak",
-   "start": 34.16,
-   "end": 34.498,
+   "start": 38.894,
+   "end": 39.232,
    "section": "miss"
   },
   {
    "text": "pernah",
-   "start": 34.5,
-   "end": 34.758,
+   "start": 39.234,
+   "end": 39.492,
    "section": "miss"
   },
   {
    "text": "miss",
-   "start": 34.76,
-   "end": 35.038,
+   "start": 39.494,
+   "end": 39.772,
    "section": "miss"
   },
   {
    "text": "RM2,000",
-   "start": 35.26,
-   "end": 35.998,
+   "start": 39.994,
+   "end": 40.732,
    "section": "miss"
   },
   {
    "text": "sebulan",
-   "start": 36.0,
-   "end": 36.578,
+   "start": 40.734,
+   "end": 41.312,
    "section": "miss"
   },
   {
    "text": "selama",
-   "start": 36.58,
-   "end": 37.098,
+   "start": 41.314,
+   "end": 41.832,
    "section": "miss"
   },
   {
    "text": "25",
-   "start": 37.1,
-   "end": 37.378,
+   "start": 41.834,
+   "end": 42.112,
    "section": "miss"
   },
   {
    "text": "tahun.",
-   "start": 37.38,
-   "end": 37.938,
+   "start": 42.114,
+   "end": 42.672,
    "section": "miss"
   },
   {
    "text": "Jalan",
-   "start": 38.167,
-   "end": 38.765,
+   "start": 42.9,
+   "end": 43.498,
    "section": "jauh"
   },
   {
    "text": "ini",
-   "start": 38.66,
-   "end": 38.898,
+   "start": 43.394,
+   "end": 43.632,
    "section": "jauh"
   },
   {
    "text": "selamat.",
-   "start": 38.9,
-   "end": 39.418,
+   "start": 43.634,
+   "end": 44.152,
    "section": "jauh"
   },
   {
    "text": "Tetapi",
-   "start": 39.58,
-   "end": 40.298,
+   "start": 44.314,
+   "end": 45.032,
    "section": "jauh"
   },
   {
    "text": "untuk",
-   "start": 40.3,
-   "end": 40.518,
+   "start": 45.034,
+   "end": 45.252,
    "section": "jauh"
   },
   {
    "text": "kebanyakan",
-   "start": 40.52,
-   "end": 41.118,
+   "start": 45.254,
+   "end": 45.852,
    "section": "jauh"
   },
   {
    "text": "kita,",
-   "start": 41.12,
-   "end": 41.438,
+   "start": 45.854,
+   "end": 46.172,
    "section": "jauh"
   },
   {
    "text": "jalan",
-   "start": 41.62,
-   "end": 42.218,
+   "start": 46.354,
+   "end": 46.952,
    "section": "jauh"
   },
   {
    "text": "ini",
-   "start": 42.22,
-   "end": 42.458,
+   "start": 46.954,
+   "end": 47.192,
    "section": "jauh"
   },
   {
    "text": "terlalu",
-   "start": 42.46,
-   "end": 43.218,
+   "start": 47.194,
+   "end": 47.952,
    "section": "jauh"
   },
   {
    "text": "jauh.",
-   "start": 43.22,
-   "end": 43.578,
+   "start": 47.954,
+   "end": 48.312,
    "section": "jauh"
   }
  ]

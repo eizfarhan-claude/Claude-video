@@ -1,5 +1,5 @@
-"""Video teks bergerak 9:16 ikut suara, versi ANIMASI (ikon, huruf melantun, kilauan, percikan, header).
-Asas: skill video-teks-bergerak-emas. Tambahan dalam skrip.json: "header": [baris1, baris2]; baris {"anim": nama, "t": s, "cue": [s, ...], "nilai": "10"} (ikon.py).
+"""Video teks bergerak ikut suara, latar PUTIH kosong. Lalai 9:16 (TikTok); WIDE=1 = 16:9 (YouTube).
+Tambahan dalam skrip.json: "header": [baris1, baris2]. Lama dan tidak lagi digunakan: "bg": "krim", "gaya": "animasi", baris {"anim": nama, "t": s, "cue": [s, ...], "nilai": "10"} (ikon.py).
   python3 teks_bergerak.py skrip.json SUMBER.mp4 WORKDIR test            -> WORKDIR/test.jpg (akhir setiap blok)
   python3 teks_bergerak.py skrip.json SUMBER.mp4 WORKDIR render OUT.mp4  -> video + audio asal
 """
@@ -10,7 +10,8 @@ HERE=os.environ.get('TEKS_SKILL') or os.path.dirname(os.path.dirname(os.path.abs
 if not os.path.isdir(HERE+'/clips'): HERE=next(iter(glob.glob(os.path.expanduser('~/.claude/plugins/synced/*/video-teks-bergerak-emas/skills/video-teks-bergerak-emas'))),None) or sys.exit('Folder skill tak dijumpai (set TEKS_SKILL)')
 F=HERE+'/fonts'
 cv2.setNumThreads(1)  # sebelum fork: thread OpenCV + Pool = tersangkut
-import ikon; ikon.FONT=F+'/Poppins-ExtraBold.ttf'
+try: import ikon; ikon.FONT=F+'/Poppins-ExtraBold.ttf'
+except ImportError: ikon=None  # ikon kartun tak digunakan lagi (pemilik)
 if len(sys.argv)<5: sys.exit(__doc__)
 SPEC=json.load(open(sys.argv[1])); SRC=os.path.abspath(sys.argv[2]); WD=sys.argv[3]; os.makedirs(WD,exist_ok=True)
 WIDE=bool(os.environ.get('WIDE'))  # WIDE=1 -> 1920x1080 (YouTube): ikon di kiri, teks di kanan, header kecil di atas
