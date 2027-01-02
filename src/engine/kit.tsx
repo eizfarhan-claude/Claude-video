@@ -116,8 +116,8 @@ export const TitleCard: React.FC<{
 };
 
 /** Numbered step with a stepper (1..total) underneath */
-export const StepCard: React.FC<{dur: number; n: number; total: number; title: string; sub?: React.ReactNode; subAt?: number; icon?: React.ReactNode}> = ({
-  dur, n, total, title, sub, subAt = 0, icon,
+export const StepCard: React.FC<{dur: number; n: number; total: number; title: string; sub?: React.ReactNode; subAt?: number; icon?: React.ReactNode; solo?: string}> = ({
+  dur, n, total, title, sub, subAt = 0, icon, solo,
 }) => {
   const {v} = useEnvelope(dur);
   const p = usePop(0, 10);
@@ -129,11 +129,11 @@ export const StepCard: React.FC<{dur: number; n: number; total: number; title: s
           {n}
         </div>
         <div style={{flex: 1, minWidth: 0}}>
-          <div style={{display: 'flex', gap: 8, marginBottom: 8}}>
+          {solo ? <Label size={22} color={GOLD_SOLID}>{solo}</Label> : <div style={{display: 'flex', gap: 8, marginBottom: 8}}>
             {Array.from({length: total}).map((_, i) => (
               <div key={i} style={{height: 8, flex: 1, borderRadius: 4, background: i < n ? GOLD_SOLID : 'rgba(255,255,255,0.18)'}} />
             ))}
-          </div>
+          </div>}
           <div style={{fontWeight: 900, fontSize: title.length > 20 ? 38 : 44, lineHeight: 1.08, whiteSpace: 'nowrap'}}>{title}</div>
           {sub && (
             <div style={{display: 'flex', alignItems: 'center', gap: 10, fontFamily: FONT2, fontWeight: 700, fontSize: 30, color: GOLD_SOLID, marginTop: 4, ...popStyle(s), transformOrigin: 'left center'}}>
@@ -143,6 +143,31 @@ export const StepCard: React.FC<{dur: number; n: number; total: number; title: s
         </div>
         {icon && <div style={{flexShrink: 0, ...popStyle(p)}}>{icon}</div>}
       </Card>
+    </TopBand>
+  );
+};
+
+/** Separate options side by side: one tile each, its own arrow to the same goal. No line between them (not steps of one journey) */
+export const PathsCard: React.FC<{dur: number; goal: string; items: {text: string; icon: React.ReactNode; at: number}[]}> = ({dur, goal, items}) => {
+  const {v, frame} = useEnvelope(dur);
+  return (
+    <TopBand v={v}>
+      <div style={{display: 'flex', gap: 18}}>
+        {items.map((it, i) => {
+          const p = interpolate(frame - it.at, [0, 10], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.back(1.8))});
+          const g = interpolate(frame - it.at, [7, 15], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
+          return (
+            <div key={i} style={{opacity: Math.min(1, Math.max(0, p) * 1.6), transform: `translateY(${40 * (1 - p)}px) scale(${0.8 + 0.2 * p})`}}>
+              <Card style={{width: 204, height: 226, padding: '16px 0 14px', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'space-between'}}>
+                <div style={{width: 78, height: 78, borderRadius: 24, background: 'linear-gradient(180deg,#FFF1B8,#F2C14E 50%,#B07A1F)', display: 'flex', alignItems: 'center', justifyContent: 'center'}}>{it.icon}</div>
+                <div style={{fontWeight: 900, fontSize: it.text.length > 9 ? 22 : 25, whiteSpace: 'nowrap'}}>{it.text}</div>
+                <svg width="26" height="26" viewBox="0 0 26 26" style={{opacity: g, transform: `translateY(${-10 * (1 - g)}px)`}}><path d="M13 2v19M5 14l8 8 8-8" stroke={GOLD_SOLID} strokeWidth="4" fill="none" strokeLinecap="round" strokeLinejoin="round" /></svg>
+                <div style={{fontWeight: 900, fontSize: 30, color: GOLD_SOLID, whiteSpace: 'nowrap', opacity: g}}>{goal}</div>
+              </Card>
+            </div>
+          );
+        })}
+      </div>
     </TopBand>
   );
 };

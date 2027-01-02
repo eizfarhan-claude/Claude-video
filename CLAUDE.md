@@ -81,5 +81,7 @@ Owner's timestamps ("0.58", "1.01") are m.ss on the delivered video = output sec
 - Moving text = `Kinetic` (`src/engine/kinetic.tsx`), cards in the top band, NO name pill (owner); all six in `src/videos/tt68/index.tsx`.
 - Intro = the owner's chosen style: glowing line around the body + blur + zoom in (`outline: true, introZoom: 0.1, introShift: 48`).
 - Series: `part: 'PART n'` in the title, last section `sambung` = his own line leading into the next part + card "Bersambung di PART n".
+- PART 1 opens with the original hook ("Cuba bayangkan setiap bulan masuk RM5,000…") and names the topic: 4 jalan bina pendapatan pasif RM5,000 sebulan
+  (pencen, hartanah, ASB, dealer emas). They are 4 SEPARATE ways (owner), not one journey: `PathsCard`, never a connected line or a filling progress bar.
 - Original room instead of the studio: `scripts/tt-room.sh <id>` then `--props='{"room":true}'`. Render one video at a time (two at once = out of memory).
 - New batches also go into the "Video Editor" artifact as jobs (preview, covers TT/IG, caption); its storage is 1 GB — ask the owner before deleting anything there.
