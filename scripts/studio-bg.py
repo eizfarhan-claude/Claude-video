@@ -126,13 +126,14 @@ if mode=='still':
 k,N,out=int(mode),int(sys.argv[4]),sys.argv[5]
 clips=json.load(open(f'src/videos/{vid}/edl.json'))['clips']; total=int(os.environ.get('END',cap.get(cv2.CAP_PROP_FRAME_COUNT)))   # END=frame: stop early (add frames to an existing source)
 use=np.zeros(total,bool); focus=set(range(0,140))|{12075}   # intro cut-outs + thumbnail frame
+ends={len(clips)-1}                                                       # last clip of every video is held ~1.5 s longer
 if TT:
-    clips=[]; focus=set()
+    clips=[]; focus=set(); ends=set()
     for v in json.load(open(TT))['videos']:
-        q=json.load(open(f'src/videos/{v}/edl.json'))['clips']; clips+=q; h=[c for c in q if c['section']=='hook']
+        q=json.load(open(f'src/videos/{v}/edl.json'))['clips']; clips+=q; ends.add(len(clips)-1); h=[c for c in q if c['section']=='hook']
         for c in h: focus|=set(range(c['srcFrom'],c['srcFrom']+c['durationInFrames']+10))
 DST=f'public/{vid}t' if TT else f'public/{vid}'; os.makedirs(DST+'/fg',exist_ok=True)
-for i,c in enumerate(clips): use[max(0,c['srcFrom']-2):c['srcFrom']+c['durationInFrames']+(50 if i==len(clips)-1 else 3)]=True
+for i,c in enumerate(clips): use[max(0,c['srcFrom']-2):c['srcFrom']+c['durationInFrames']+(50 if i in ends else 3)]=True
 cs=np.cumsum(use); a=int(np.searchsorted(cs,cs[-1]*k/N)) if k else 0; b=int(np.searchsorted(cs,cs[-1]*(k+1)/N)) if k<N-1 else total
 a=(a//15)*15; b=(b//15)*15 if k<N-1 else total
 p=subprocess.Popen(['ffmpeg','-y','-v','error','-f','rawvideo','-pix_fmt','bgr24','-s','1080x1920' if TT else '1920x1080','-r','30','-i','-','-an','-c:v','libx264','-preset','veryfast','-crf','17','-g','15','-threads','2','-pix_fmt','yuv420p',f'{out}/bg{k}.mp4'],stdin=subprocess.PIPE)
